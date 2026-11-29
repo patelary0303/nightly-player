@@ -1,0 +1,457 @@
+{
+ "id": "2026-11-28",
+ "title": "Nightly Brief - Sat, Nov 28",
+ "date": "Sat, Nov 28",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "The day in three lines",
+   "i": 11
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 15
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 34
+  },
+  {
+   "title": "Companies",
+   "i": 39
+  },
+  {
+   "title": "Industry Trends",
+   "i": 51
+  },
+  {
+   "title": "Markets",
+   "i": 88
+  },
+  {
+   "title": "Wrap-up",
+   "i": 96
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Here is a question for your Saturday night: if you add more lanes to a jammed highway, does the traffic go away?"
+  },
+  {
+   "speaker": "B",
+   "text": "Obviously yes. More road, fewer cars per lane. That is just math."
+  },
+  {
+   "speaker": "A",
+   "text": "Wrong, Theo. Spectacularly, expensively wrong. And tonight we have the numbers to prove it."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, now I am annoyed and curious, which is my favorite combination."
+  },
+  {
+   "speaker": "A",
+   "text": "Welcome to Nightly Brief, the show where we take the day's business and money news and make it make sense. I am Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I am Theo. It is Saturday, November twenty-eighth, the long holiday weekend, so a lot of you are either stuck in traffic or hiding from it."
+  },
+  {
+   "speaker": "A",
+   "text": "Quick note on tonight's show. It is a quiet weekend news day. Markets are closed, and the usual business newsletters did not land today. So we are working from two sources: The Economist's weekend edition, and a special weekend issue of Morning Brew that is entirely about traffic."
+  },
+  {
+   "speaker": "B",
+   "text": "Which sounds like a niche topic until you realize it is secretly about money, cities, and the cars we all drive."
+  },
+  {
+   "speaker": "A",
+   "text": "Here is what is on tonight's show. First, a geopolitics story about satellites, drones, and a very public blame game involving Elon Musk. Then a company story about the world's biggest snack maker and the weight-loss drug boom. Then a look at a country enjoying an unlikely economic boom in the middle of a war."
+  },
+  {
+   "speaker": "B",
+   "text": "Then the main event: the traffic special, with induced demand, giant cars, congestion pricing, and one New Jersey city that did something remarkable. After that, a quick walk through the markets, and a three-point recap."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "Before we dive in, here is the whole night in three lines. One: Ukraine's drone effort has been hampered since mid-October by disruptions to a satellite network from SpaceX, and Elon Musk and American officials are pointing in different directions about who is responsible."
+  },
+  {
+   "speaker": "B",
+   "text": "Two: Mars, the maker of some of the world's most famous snacks, is looking for new ways to satisfy our appetites as weight-loss drugs and health fads change how people eat."
+  },
+  {
+   "speaker": "A",
+   "text": "And three: building more road capacity usually does not fix traffic, because more road invites more cars. Cities that charge drivers or redesign streets are getting real results."
+  },
+  {
+   "speaker": "B",
+   "text": "Three lines, lots of ground. Let's start with the geopolitics."
+  },
+  {
+   "speaker": "A",
+   "text": "The Economist's daily edition leads with a story that mixes technology, war, and one of the most famous businesspeople on earth."
+  },
+  {
+   "speaker": "B",
+   "text": "Here is the setup. Starshield is a communication network from SpaceX, the company Elon Musk controls. In Ukraine, it is used for the country's drone operations. Think of it like the invisible internet connection that lets operators steer and coordinate drones from far away."
+  },
+  {
+   "speaker": "A",
+   "text": "And since mid-October, The Economist says, Ukraine's efforts in its war with Russia have been severely hampered by disruptions to that network."
+  },
+  {
+   "speaker": "B",
+   "text": "So what happened? Musk has insisted that he is not responsible. But American government officials have suggested that the company is to blame."
+  },
+  {
+   "speaker": "A",
+   "text": "Wait, so the company that runs the network says it did not cause the problem, and the officials say it did?"
+  },
+  {
+   "speaker": "B",
+   "text": "That is the tension. And there is a plot twist about the person at the center of it. The Economist notes that Mr. Musk was once a supporter of the Ukrainian cause, and has now become a vocal critic."
+  },
+  {
+   "speaker": "A",
+   "text": "The Economist also has an editor's pick on this with a great headline: who pulled the kill switch? The sub-headline says Mr. Musk shifts the blame for throttling Starshield in Ukraine, but that it strains belief that anyone else could limit Ukrainian drones."
+  },
+  {
+   "speaker": "B",
+   "text": "Let me translate that. A kill switch is a way to shut something off remotely. Throttling means slowing something down on purpose, like when your phone company slows your data after you go over your limit. The Economist's argument, as the headline frames it, is that it is hard to believe anyone other than the network's owner could be limiting those drones."
+  },
+  {
+   "speaker": "A",
+   "text": "We only have the headlines and a short teaser from the newsletter, so we are not going to pretend to know the technical details, or exactly what happened inside the company. What we can say is what the newsletter says: the disruptions began in mid-October, they hurt Ukraine's drone operation, and the blame game is on."
+  },
+  {
+   "speaker": "B",
+   "text": "Why does this matter for a regular person, even if you do not follow the war? Because it shows how much modern military power now depends on private companies. A single business can hold a piece of national security infrastructure in its hands."
+  },
+  {
+   "speaker": "A",
+   "text": "That is a big deal for investors too. When a company becomes critical to a government, it can be both a huge opportunity and a huge risk. Contracts get bigger, but so does the political heat."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. And it is the kind of geopolitical story that can move markets, because it affects how governments think about relying on any single supplier, whether that is satellites, minerals, or oil."
+  },
+  {
+   "speaker": "A",
+   "text": "Speaking of oil and wars. The Economist has another editor's pick with the title: the unlikely winner from war in the Gulf."
+  },
+  {
+   "speaker": "B",
+   "text": "The sub-headline says that amid the conflict, one Middle Eastern country is enjoying a fragile economic boom. And I want to be careful here. The newsletter does not name the country in the teaser, and we only have the headline, so we are not going to guess."
+  },
+  {
+   "speaker": "A",
+   "text": "But the idea is interesting. When there is a war in a region, most economies suffer. Trade routes get risky, insurance gets expensive, investors get nervous. But sometimes one country ends up benefiting, maybe because it is seen as a safe place to do business, or because trade shifts toward it."
+  },
+  {
+   "speaker": "B",
+   "text": "The key word in the headline is fragile. A boom that exists because of a conflict can disappear as soon as the conflict changes. It is like a restaurant that gets busy because the place next door is closed for repairs. Great while it lasts, but it is not exactly a business plan."
+  },
+  {
+   "speaker": "A",
+   "text": "The headline also uses the phrase beyond the dire strait. Fun fact for beginners: a strait is a narrow waterway, and some of them, like the ones in the Gulf region, are chokepoints for the world's oil shipping. So any trouble nearby can ripple through energy prices everywhere."
+  },
+  {
+   "speaker": "B",
+   "text": "That connects to the energy world in a big way. We did not get oil price numbers in tonight's newsletters, so we will not quote any. But the general rule is simple: when shipping lanes in oil-producing regions feel risky, energy prices tend to feel it, and that eventually shows up in what you pay for gas and groceries."
+  },
+  {
+   "speaker": "A",
+   "text": "So the takeaway for this section: technology, war, and commerce are tangled together, and tonight's two stories show it from two angles. One company's network can decide how a drone war goes, and one country's economy can rise precisely because its neighbors are in trouble."
+  },
+  {
+   "speaker": "A",
+   "text": "Now, deals and capital markets. Honest note: there were no deals, buyouts, or stock offerings in tonight's newsletters."
+  },
+  {
+   "speaker": "B",
+   "text": "Which is normal for a holiday Saturday. Deal announcements tend to cluster on weekdays, especially Monday mornings."
+  },
+  {
+   "speaker": "A",
+   "text": "Let me explain that for beginners, because it is a fun fact. Companies often announce big mergers on Monday, before the stock market opens, so that the news has the whole weekend to be negotiated in private and then lands cleanly before trading begins."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, a merger is when two companies combine. An acquisition is when one buys another. And an initial public offering, or I P O, is when a private company first sells its shares to the public. All of those are what we usually cover in this section."
+  },
+  {
+   "speaker": "A",
+   "text": "Tonight we have nothing to report there, and we are not going to make something up. So we will just say: if the newsletters bring us deals on Monday, you will hear about them here."
+  },
+  {
+   "speaker": "A",
+   "text": "On to the companies, and tonight's story is a good one. The Economist's long read from its magazine 1843 asks: can the world's biggest snack firm survive the Ozempic revolution?"
+  },
+  {
+   "speaker": "B",
+   "text": "The company in question is Mars. The sub-headline says weight-loss drugs and health fads are changing how we eat, and that Mars is looking for new ways to satisfy our appetites."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, let's explain the drugs first. Ozempic is a brand name of a medicine that was first made for diabetes, and drugs like it have become hugely popular for weight loss. One effect people report is that they feel less hungry, and they tend to snack less."
+  },
+  {
+   "speaker": "B",
+   "text": "And if you sell snacks for a living, that is a scary sentence. Think about it. A snack company makes money when people reach for a treat. If a medicine reduces cravings across millions of people, that is a threat to the whole business model."
+  },
+  {
+   "speaker": "A",
+   "text": "Add to that the health fads, the sub-headline says. More people reading labels, cutting sugar, counting protein. So the snack giants are fighting on two fronts."
+  },
+  {
+   "speaker": "B",
+   "text": "Here is the business lesson. When a big shift in habits arrives, even a giant company has to adapt. It might change its products, make smaller portions, add healthier options, or look for entirely different things to sell."
+  },
+  {
+   "speaker": "A",
+   "text": "And that is the phrase from the sub-headline that stuck with me: looking for new ways to satisfy our appetites. It is a clever line, because it could mean new snacks, or it could mean entirely new kinds of products."
+  },
+  {
+   "speaker": "B",
+   "text": "Again, we only have the headline and a teaser here, so we cannot tell you the specifics of what Mars is doing. But the big question the Economist is asking is a classic investing question: what happens to a company when the world changes how it behaves?"
+  },
+  {
+   "speaker": "A",
+   "text": "This is something investors think about a lot. A company can look rock solid for decades, and then a change in culture or technology shakes the ground under it. The stock market tries to price in that risk early."
+  },
+  {
+   "speaker": "B",
+   "text": "For a regular person it is also a fun reminder that food companies, drug companies, and even fitness companies are all connected. A breakthrough in one industry can quietly rewrite the business of another."
+  },
+  {
+   "speaker": "A",
+   "text": "We have one more company-adjacent story, although it is about an entire legal fight rather than one firm. The Economist also has a piece asking: do Americans have a right to own assault rifles? The sub-headline says the Supreme Court is poised to rule on state bans."
+  },
+  {
+   "speaker": "B",
+   "text": "That is a legal and political story more than a market story, and the newsletter only gives us a headline. So we will mention it for completeness and leave it there. But it is a reminder that big court rulings can have business effects, especially for companies that make and sell the products involved."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the main event. Industry trends, and tonight the whole topic is transportation, thanks to Morning Brew's special traffic edition."
+  },
+  {
+   "speaker": "B",
+   "text": "Let's start with the idea in the headline: the most obvious traffic fix does not actually work. If a main road is jammed, the obvious thing is to widen it or build another road nearby."
+  },
+  {
+   "speaker": "A",
+   "text": "And it feels so logical. The newsletter compares it to printing more money to pay off the national debt. It sounds great, until you think about it for a second."
+  },
+  {
+   "speaker": "B",
+   "text": "Here is the problem. Spending billions on new lanes can reduce traffic in the short term. But in the long term, research shows congestion, and the air pollution that goes with it, typically ends up just as bad or worse."
+  },
+  {
+   "speaker": "A",
+   "text": "Here is the surprising number. For every one percent increase in road capacity, the number of cars on the road also goes up by about one percent in metropolitan areas. That is from a two thousand nine study by economists at the University of Toronto, as Morning Brew describes it."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, really? So if you make the road one percent bigger, you get one percent more cars?"
+  },
+  {
+   "speaker": "A",
+   "text": "Really. The name for it is induced demand. It is when adding more road capacity encourages people to drive more. When a road gets faster, more people decide it is worth driving, and the new space fills right back up."
+  },
+  {
+   "speaker": "B",
+   "text": "It is like buying bigger pants after a big holiday meal. You feel great for a week. And then you just eat more."
+  },
+  {
+   "speaker": "A",
+   "text": "That is exactly it. And the examples are wild. Los Angeles spent one billion dollars to widen the I four oh five, one of the most bottlenecked highways in the country. Rush hour traffic briefly eased, then rebounded."
+  },
+  {
+   "speaker": "B",
+   "text": "And in Houston, the Katy Freeway is one of the widest highways in the world, with twenty-six lanes. Peak travel times there actually got longer within five years of its last expansion in two thousand eight."
+  },
+  {
+   "speaker": "A",
+   "text": "To be fair, the newsletter notes that some transportation officials reject the idea. Texas officials, for example, have said that widening roads helps manage new travel demand."
+  },
+  {
+   "speaker": "B",
+   "text": "There is also a human cost. Morning Brew cites a Los Angeles Times report from two thousand twenty-one saying road expansions over the past thirty years pushed more than two hundred thousand people from their homes, with Black and Latino areas disproportionately affected."
+  },
+  {
+   "speaker": "A",
+   "text": "So if more roads are not the answer, what is? The newsletter points to more public transit and better pedestrian infrastructure. And then it gets to the most interesting tool: congestion pricing."
+  },
+  {
+   "speaker": "B",
+   "text": "Let me explain that. Congestion pricing means charging drivers a fee to enter a busy zone of a city. The idea is that the price nudges some people to take transit or another route, which leaves the roads clearer for everyone else."
+  },
+  {
+   "speaker": "A",
+   "text": "New York started it in two thousand twenty-five, in the zone below Central Park in Manhattan. According to state data, traffic fell twelve percent in the first year."
+  },
+  {
+   "speaker": "B",
+   "text": "And money-wise, the governor's office says the toll brought in more than five hundred fifty million dollars in its first year, and shortened commute times. That revenue is meant to pay for more transit and pedestrian projects."
+  },
+  {
+   "speaker": "A",
+   "text": "London did this back in two thousand three, and Stockholm in two thousand seven. Public opposition to both programs faded after people saw how it made driving less nightmarish."
+  },
+  {
+   "speaker": "B",
+   "text": "There is a number here that I love. A research firm called INRIX estimates that traffic costs the average American driver ninety-seven hours a year, or about thirteen hundred forty-eight dollars in lost productivity."
+  },
+  {
+   "speaker": "A",
+   "text": "Ninety-seven hours. That is more than four full days of your life sitting still. So even a fee can be a bargain if it gives you that time back."
+  },
+  {
+   "speaker": "B",
+   "text": "Now, one honest caveat from the newsletter. New York is also testing what it calls low traffic zones. They use plastic bollards, speed bumps, and wider sidewalks to steer drivers away from using residential neighborhoods as shortcuts. But some New Yorkers complain that the traffic just flows into other quiet streets."
+  },
+  {
+   "speaker": "A",
+   "text": "Which is a classic problem in city planning. Squeeze a balloon in one place, and it bulges out somewhere else. And many cities are trying a simpler idea: banning cars from select streets entirely. Walkers get more room, and local shops benefit from window shoppers."
+  },
+  {
+   "speaker": "B",
+   "text": "Let's move to the next story: big cars. The newsletter's headline says the US roads have a big problem, and it means that literally."
+  },
+  {
+   "speaker": "A",
+   "text": "Here is the shift. According to Bloomberg, SUVs and pickup trucks made up less than twenty-five percent of new car sales in the nineteen seventies. By twenty twenty-five, it was closer to eighty percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, from a quarter to four out of five? That is a massive change in what we drive."
+  },
+  {
+   "speaker": "A",
+   "text": "And bigger vehicles take up more room, and they are heavier, so drivers need more space to brake. Research published in the journal Transportmetrica A found that from nineteen ninety-five to twenty nineteen, SUVs in Minnesota's Twin Cities were responsible for a nine point five percent decrease in the maximum number of vehicles that could move through a lane in an hour."
+  },
+  {
+   "speaker": "B",
+   "text": "So the lane did not get smaller. The vehicles got bigger. And that quietly shrinks the road's capacity."
+  },
+  {
+   "speaker": "A",
+   "text": "There is more. Bigger vehicles tend to produce more emissions, contribute to road wear, and take up more street parking. And on safety, the newsletter says bigger cars are a little safer for the people inside them, but much less safe for everyone else."
+  },
+  {
+   "speaker": "B",
+   "text": "It cites a New York Times analysis this year that says bigger cars caused about two hundred to four hundred more pedestrian deaths a year than would have occurred if cars had not grown larger over the past twenty-five years. The reasons include bigger blind spots and higher hoods that can worsen injuries."
+  },
+  {
+   "speaker": "A",
+   "text": "The business angle is real. Automakers earn more on larger vehicles, so this trend has been a profit engine. But it is also pushing cities and regulators to think harder about size, safety, and road space."
+  },
+  {
+   "speaker": "B",
+   "text": "Now for the feel-good part. The newsletter asks how one city ended pedestrian traffic deaths. It is Hoboken, New Jersey, which has gone nearly nine years without a reported traffic death."
+  },
+  {
+   "speaker": "A",
+   "text": "Hoboken adopted a plan called Vision Zero, which started in Sweden in nineteen ninety-seven. The goal is to eliminate pedestrian deaths by improving infrastructure."
+  },
+  {
+   "speaker": "B",
+   "text": "What did they actually do? They extended sidewalk curbs closer to intersections, which forces cars to slow down and lets pedestrians see traffic before stepping out. They gave walkers a seven-second head start when the lights change. They cut the speed limit from twenty-five miles an hour to twenty in two thousand twenty-two. And they enforced a rule against parking within twenty-five feet of intersections, which improves visibility."
+  },
+  {
+   "speaker": "A",
+   "text": "And the result: the newsletter says the revamp led to a sixty-two percent reduction in serious injuries from twenty twenty-two to twenty twenty-three."
+  },
+  {
+   "speaker": "B",
+   "text": "So smarter design beats more pavement. That is the theme of the whole night, really."
+  },
+  {
+   "speaker": "A",
+   "text": "And just for fun, the newsletter rounds out the edition with the best Los Angeles traffic scenes in movies. La La Land opens with a dance number on stalled cars. Drive has Ryan Gosling blending into traffic during a getaway. And there is a famous episode of Curb Your Enthusiasm about the carpool lane."
+  },
+  {
+   "speaker": "B",
+   "text": "A good reminder that traffic is also a culture story. Why does it matter for the economy? Because moving people and goods efficiently is a huge part of what makes cities productive."
+  },
+  {
+   "speaker": "A",
+   "text": "Quick note on what we are skipping tonight. The Economist's edition also had pieces on how the manosphere makes money from male insecurity, and on whether some salts are healthier than others. Fun reads, but not really money news, so we are leaving those for your weekend."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for our markets walk. And here is an honest note: it is a Saturday, markets are closed, and tonight's newsletters did not include market levels. So we do not have fresh numbers, and we are not going to make any up."
+  },
+  {
+   "speaker": "B",
+   "text": "Instead, let's quickly refresh what we normally watch, so the numbers make sense when they return on Monday."
+  },
+  {
+   "speaker": "A",
+   "text": "The S and P five hundred is an index of about five hundred of the biggest American public companies. It is the go-to scoreboard for how the stock market is doing."
+  },
+  {
+   "speaker": "B",
+   "text": "The Dow Jones Industrial Average tracks thirty big companies. The Nasdaq leans toward technology, so if tech has a great day, the Nasdaq usually shows it first."
+  },
+  {
+   "speaker": "A",
+   "text": "The ten-year Treasury yield is what the government pays to borrow for ten years. When it rises, loans like mortgages tend to get more expensive. And changes in yields are measured in basis points, where one basis point is one hundredth of one percent."
+  },
+  {
+   "speaker": "B",
+   "text": "So a move of twenty-five basis points is a quarter of a percentage point. It sounds small, but it is big for bonds."
+  },
+  {
+   "speaker": "A",
+   "text": "Brent oil is the global benchmark price for crude oil. Gold is the classic safe place investors run to when they are nervous. And Bitcoin, the most famous cryptocurrency, trades every day of the year, even on holidays."
+  },
+  {
+   "speaker": "B",
+   "text": "So tonight's markets takeaway is simply: no fresh numbers, nothing to react to. Check back after the weekend."
+  },
+  {
+   "speaker": "A",
+   "text": "Alright, our three-point recap. Number one: Ukraine's drone effort has been hampered since mid-October by disruptions to SpaceX's Starshield network, and Elon Musk denies responsibility while American officials point at the company."
+  },
+  {
+   "speaker": "B",
+   "text": "Number two: Mars and the snack industry are facing a new reality, as weight-loss drugs and health fads change what people want to eat."
+  },
+  {
+   "speaker": "A",
+   "text": "Number three: more roads usually bring more cars, which is why cities are turning to congestion pricing, better transit, and smarter street design. New York's toll cut traffic by twelve percent and Hoboken has gone nearly nine years without a traffic death."
+  },
+  {
+   "speaker": "B",
+   "text": "What to watch tomorrow? It is Sunday, so no market action. But Morning Brew says it will have a Sunday special, and then return with a regular newsletter on Monday morning. So Monday is when the full parade of business news comes back."
+  },
+  {
+   "speaker": "A",
+   "text": "And if you are driving back from a holiday trip tonight, remember: the road did not get smaller. The cars just got bigger."
+  },
+  {
+   "speaker": "B",
+   "text": "That is Nightly Brief for Saturday, November twenty-eighth. I am Theo."
+  },
+  {
+   "speaker": "A",
+   "text": "And I am Maya. Thanks for listening, drive safe, and we will see you next time."
+  }
+ ]
+}
