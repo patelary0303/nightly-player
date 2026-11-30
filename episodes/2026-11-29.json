@@ -1,0 +1,553 @@
+{
+ "id": "2026-11-29",
+ "title": "Nightly Brief - Sun, Nov 29",
+ "date": "Sun, Nov 29",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 10
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 36
+  },
+  {
+   "title": "Companies",
+   "i": 60
+  },
+  {
+   "title": "Industry Trends",
+   "i": 72
+  },
+  {
+   "title": "Markets",
+   "i": 109
+  },
+  {
+   "title": "Wrap-up",
+   "i": 117
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Hey, you made it. It's Sunday night, the weekend is almost over, and the news did not take the day off."
+  },
+  {
+   "speaker": "B",
+   "text": "Not even a little. We have a chief executive who got his job back, a Russian billionaire in a glass cage, and a gold price that apparently now trades like a tech stock."
+  },
+  {
+   "speaker": "A",
+   "text": "Wait, gold trades like a tech stock? That's the part that got me. We'll get there."
+  },
+  {
+   "speaker": "B",
+   "text": "I'm Theo, and I'm the one who gets to explain what all the jargon means."
+  },
+  {
+   "speaker": "A",
+   "text": "And I'm Maya, and I'm the one who will interrupt you when you use it without explaining. Welcome to Nightly Brief."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick note before we start. It's a Sunday, so the markets were closed and the newsletters were lighter than usual. We're only using what actually landed in the inbox today, and we'll be honest about what we don't have."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, macro and rates: why everything is suddenly an AI trade, and who is taking over the European Central Bank."
+  },
+  {
+   "speaker": "B",
+   "text": "Then energy and geopolitics: Russia grabbing private companies, Taiwan's local elections, and a drug-trafficking highway hidden in the Amazon."
+  },
+  {
+   "speaker": "A",
+   "text": "After that, companies: Nvidia and its very eventful boss. Then industry trends: hybrid cars, visa rules, a mysterious blue goo in airplane engines, and energy drinks."
+  },
+  {
+   "speaker": "B",
+   "text": "And we finish with the markets table, a three-point recap, and what to watch tomorrow. Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, Theo, start with the gold thing, because I have been thinking about it all afternoon."
+  },
+  {
+   "speaker": "B",
+   "text": "So here's the setup. The Wall Street Journal columnist James Mackintosh wrote that the AI trade has become all-consuming. A trade just means a bet that investors pile into, and he argues we're at the stage of a bubble where you can't escape it. If you're not in it, you're effectively betting against it."
+  },
+  {
+   "speaker": "A",
+   "text": "Which is a weird position for a normal person who just wants a diversified portfolio."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. Diversified means spreading your money across things that don't all move together, so one bad day doesn't sink you. The problem is that things that used to move on their own logic now seem to move with the AI mood."
+  },
+  {
+   "speaker": "A",
+   "text": "And that's where gold and copper come in."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. Gold and copper are usually a read on financial stress and on how the economy is doing. Gold is the safe place people run to when they're nervous. Copper is used in wiring and construction, so it rises when the economy is humming."
+  },
+  {
+   "speaker": "A",
+   "text": "So they're normally pointing in different directions."
+  },
+  {
+   "speaker": "B",
+   "text": "Normally, yes. But last Monday, in the minutes after Jensen Huang was reappointed as Nvidia's chief executive, copper jumped almost six percent and gold jumped more than two percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Wait, really? Gold, the boring safety blanket, jumped two percent because of one executive's job news?"
+  },
+  {
+   "speaker": "B",
+   "text": "That's the wild part. Mackintosh says those moves may now be more of a gauge of the AI-on, AI-off bets than a signal about the real economy."
+  },
+  {
+   "speaker": "A",
+   "text": "And the line that stuck with me is that fund managers who hold gold for security increasingly worry it's just another way to bet on the Nasdaq."
+  },
+  {
+   "speaker": "B",
+   "text": "Which is the tech-heavy stock index. So if you bought gold to protect yourself from a tech crash, and gold moves with tech, your protection might not protect you."
+  },
+  {
+   "speaker": "A",
+   "text": "So what does that mean for a regular person?"
+  },
+  {
+   "speaker": "B",
+   "text": "It means it's worth checking what's actually inside your investments. If your retirement fund, your gold holding and your tech stocks are all secretly leaning on the same story, that's concentration, even if the labels look different."
+  },
+  {
+   "speaker": "A",
+   "text": "Got it. Okay, next up in macro: Europe."
+  },
+  {
+   "speaker": "B",
+   "text": "Yes. This one is from The Economist. Two things. First, the euro zone publishes its inflation figures on Tuesday. Inflation is just how fast prices are rising. The Economist says European price rises have accelerated this year, and a further increase is expected in November."
+  },
+  {
+   "speaker": "A",
+   "text": "So prices rising faster, not slower."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, and that matters because central banks, the institutions that set interest rates, watch inflation closely. When prices climb too fast, they tend to keep borrowing costs high, which affects mortgages, car loans and business investment."
+  },
+  {
+   "speaker": "A",
+   "text": "And that brings us to the person who will be watching those numbers."
+  },
+  {
+   "speaker": "B",
+   "text": "Pablo Hernández de Cos. The Economist says he won the race this week to succeed Christine Lagarde as president of the European Central Bank."
+  },
+  {
+   "speaker": "A",
+   "text": "The European Central Bank, the ECB, is the one that sets interest rates for the countries that share the euro."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. So the person who runs it affects the cost of money for hundreds of millions of people. And his first big test is a pile of inflation data that's heading the wrong way."
+  },
+  {
+   "speaker": "A",
+   "text": "No pressure, new boss."
+  },
+  {
+   "speaker": "B",
+   "text": "None at all. Now, an on-deck note for the week. Tuesday, euro-zone inflation. Also Tuesday and Thursday, Nvidia's boss in front of a Senate committee, and we'll get to that. And Wednesday, a big Supreme Court ruling we'll mention in a moment."
+  },
+  {
+   "speaker": "A",
+   "text": "Noted. And we don't have any earnings or US data releases in tonight's newsletters, so we won't make any up."
+  },
+  {
+   "speaker": "B",
+   "text": "Correct. We only report what's in the newsletters."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's move to geopolitics. Theo, Russia."
+  },
+  {
+   "speaker": "B",
+   "text": "This is a Wall Street Journal story and it's a striking one. It's about how Russia is seizing more private businesses, and how even people loyal to the Kremlin are no longer safe."
+  },
+  {
+   "speaker": "A",
+   "text": "The example is a man named Vadim Moshkovich."
+  },
+  {
+   "speaker": "B",
+   "text": "Yes. A former senator who became one of Russia's richest men. For decades he made a show of loyalty. He even met Vladimir Putin in the Kremlin on the very day of the twenty twenty two invasion of Ukraine, and he was sanctioned for it."
+  },
+  {
+   "speaker": "A",
+   "text": "Sanctioned means other countries imposed penalties on him, like freezing assets abroad."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. And still, about seven billion dollars of his assets were swept up in the latest wave of nationalizations."
+  },
+  {
+   "speaker": "A",
+   "text": "Nationalization is when the government takes over a private company."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. In July he appeared in a glass cage in a Moscow courthouse, and he now faces up to fifteen years in jail. The Journal says he's one of a number of businessmen who have had to hand over portions of their fortunes to the state, as Putin and his inner circle accelerate a push to take over private businesses."
+  },
+  {
+   "speaker": "A",
+   "text": "Why does an investor or a regular person care?"
+  },
+  {
+   "speaker": "B",
+   "text": "Because property rights, the idea that what you own stays yours, are the foundation of a functioning economy. When even the loyal can lose everything, outside investors get nervous, and so do the businesses inside the country."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, from Moscow to Taiwan. The Economist has a note on local elections."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. Taiwan's ruling party gained ground in local elections, which The Economist calls a setback for China, and a reverse for the opposition, which favours closer links with China."
+  },
+  {
+   "speaker": "A",
+   "text": "So voters nudged in the direction Beijing doesn't love."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the read. Taiwan matters to markets because of its role in technology and in tensions with China, so any sign of where the politics are heading gets noticed."
+  },
+  {
+   "speaker": "A",
+   "text": "One more in this section, and it's a darker one. The Wall Street Journal on the Amazon."
+  },
+  {
+   "speaker": "B",
+   "text": "Yes. Along Brazil's border with Colombia and Peru, there's a maze of jungle waterways that carries cocaine toward Brazil's Atlantic ports and on to Europe and beyond. The same rivers move illegal gold, timber and illegally caught protected fish."
+  },
+  {
+   "speaker": "A",
+   "text": "And more than thirty armed groups are competing for territory."
+  },
+  {
+   "speaker": "B",
+   "text": "With Brazilian gangs among the most powerful. The Journal says even the Brazilian army admits its forces are stretched dangerously thin."
+  },
+  {
+   "speaker": "A",
+   "text": "It's a reminder that big, remote areas with little government presence become magnets for crime."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, and the story is less about markets and more about how criminal networks scale up when nobody is watching."
+  },
+  {
+   "speaker": "A",
+   "text": "Now deals and capital markets. Theo, anything from the inbox tonight?"
+  },
+  {
+   "speaker": "B",
+   "text": "Honestly, no. It's Sunday, and none of tonight's newsletters had mergers, public offerings or funding rounds that were new today. Axios Pro Rata and the Financial Times newsletter didn't show up."
+  },
+  {
+   "speaker": "A",
+   "text": "So we skip it rather than invent anything. Respect."
+  },
+  {
+   "speaker": "B",
+   "text": "Always. Quick reminder in case you're new: an IPO, an initial public offering, is when a private company first sells shares to the public. We'll cover them the moment there's one to cover."
+  },
+  {
+   "speaker": "A",
+   "text": "Companies, then, and the biggest name tonight is Nvidia."
+  },
+  {
+   "speaker": "B",
+   "text": "Nvidia, the chip company at the center of the AI boom. We told you the Journal said Jensen Huang was reappointed as chief executive last Monday. The Economist calls him the reinstated boss of Nvidia."
+  },
+  {
+   "speaker": "A",
+   "text": "And he's headed to Washington."
+  },
+  {
+   "speaker": "B",
+   "text": "He is. According to The Economist, he's expected to give testimony to a Senate committee on Tuesday, over two days, behind closed doors, about his affair with a suspected Chinese agent and the smuggling of Nvidia products to China. He's also due to speak to the committee on Thursday, in public."
+  },
+  {
+   "speaker": "A",
+   "text": "That is a lot of drama for a semiconductor company."
+  },
+  {
+   "speaker": "B",
+   "text": "It really is. And it ties directly back to the first story, because if the AI trade moves gold and copper, then headlines about Nvidia's boss can move a lot more than just one stock."
+  },
+  {
+   "speaker": "A",
+   "text": "Right. Why does smuggling matter here?"
+  },
+  {
+   "speaker": "B",
+   "text": "Because the United States restricts what advanced technology can be sold to China. Smuggling is getting around those rules, which is why a Senate committee wants answers."
+  },
+  {
+   "speaker": "A",
+   "text": "We'll watch for what comes out, but we only know what's in tonight's newsletters, which is the schedule and the topics."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. No guessing on what he'll say."
+  },
+  {
+   "speaker": "A",
+   "text": "Also in companies, there's the Boeing angle, and we'll tuck that into the immigration story coming up."
+  },
+  {
+   "speaker": "B",
+   "text": "Good call, because it connects."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends. Let's go industry by industry. Theo, start us off with autos."
+  },
+  {
+   "speaker": "B",
+   "text": "Industrials and autos first. The Journal reports that automakers poured billions into electric vehicles, and now they're racing to build hybrids."
+  },
+  {
+   "speaker": "A",
+   "text": "Explain hybrids for me."
+  },
+  {
+   "speaker": "B",
+   "text": "A hybrid pairs a gasoline engine with an electric battery, for better fuel economy and, in some cases, more power. Unlike a fully electric car, you don't plug it in, at least with the conventional kind."
+  },
+  {
+   "speaker": "A",
+   "text": "And why the rush?"
+  },
+  {
+   "speaker": "B",
+   "text": "Higher gas prices. The Journal says American buyers are increasingly picking the hybrid option when one is available, and car companies without a hybrid are losing sales."
+  },
+  {
+   "speaker": "A",
+   "text": "What's the number?"
+  },
+  {
+   "speaker": "B",
+   "text": "Analysts at the Japanese bank Nomura expect conventional hybrids' share of the US market to more than triple, to around sixty percent by twenty thirty four. And many hybrids now cost only a couple of thousand dollars more than their gas-only twins."
+  },
+  {
+   "speaker": "A",
+   "text": "So if you're car shopping, the hybrid premium is shrinking."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, and it tells you that billions of dollars spent on one bet are being rebalanced toward another."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, aerospace and safety, which is a wild story."
+  },
+  {
+   "speaker": "B",
+   "text": "It is. An eighteen year old student pilot took her flight school's plane up to practice takeoffs and landings. Moments after lifting off, the engine lost power, the plane dropped, and it hit the ground."
+  },
+  {
+   "speaker": "A",
+   "text": "Scary."
+  },
+  {
+   "speaker": "B",
+   "text": "And then mechanics got involved. The plane was a Cessna one seventy two S, a staple of flight schools worldwide. They found a gooey, dark-blue residue inside critical engine components, and the Journal says the same malfunction had affected some eight thousand aircraft around the world."
+  },
+  {
+   "speaker": "A",
+   "text": "Eight thousand. From one clue."
+  },
+  {
+   "speaker": "B",
+   "text": "From one weird residue. It's a great example of how a safety flaw can hide in plain sight until careful mechanics start asking why."
+  },
+  {
+   "speaker": "A",
+   "text": "Now policy and the labor market, with a tie to tech, healthcare and aircraft."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. The Journal says President Trump's efforts to curb work visas are creating headaches for American businesses. A work visa is the permission that lets a foreign worker take a job in the country."
+  },
+  {
+   "speaker": "A",
+   "text": "Who feels it?"
+  },
+  {
+   "speaker": "B",
+   "text": "Boeing, for one. The new rules are complicating its aircraft sales. Technology companies are struggling to keep skilled workers. And in rural Iowa, a hospital system worries it won't be able to afford the doctors it needs."
+  },
+  {
+   "speaker": "A",
+   "text": "Who's driving this?"
+  },
+  {
+   "speaker": "B",
+   "text": "Stephen Miller, who the Journal calls Trump's new chief of staff, and who has long wanted to narrow legal immigration. The administration says the measures protect American workers and curb abuses of visa programs."
+  },
+  {
+   "speaker": "A",
+   "text": "So there are two sides to it."
+  },
+  {
+   "speaker": "B",
+   "text": "There are, and the Journal's reporting is about the cost on one side: a talent pipeline that businesses and universities spent decades building is being squeezed."
+  },
+  {
+   "speaker": "A",
+   "text": "Lightning round for consumer trends. Energy drinks."
+  },
+  {
+   "speaker": "B",
+   "text": "The number of the day is fifty eight percent. That's the share of new energy-drink consumers who were women, according to a Citi survey of people who started drinking them in the past year."
+  },
+  {
+   "speaker": "A",
+   "text": "And the marketing is changing to match."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. Pastel cans, fruity flavors, zero-sugar promises. Energy drinks used to be pitched at athletes and gamers, and now they're being sold as lifestyle products for women."
+  },
+  {
+   "speaker": "A",
+   "text": "Plus one more from the Economist's Sunday edition, about the big picture for the year ahead."
+  },
+  {
+   "speaker": "B",
+   "text": "Yes. The Economist's annual future-gazing issue, The World Ahead twenty twenty seven, argues that Donald Trump is on the way out and that AI is on an unstoppable rise, and that this could cause a mighty clash. With Democrats in control of Congress, more regulation of the technology is inevitable, though it may do little to change AI's trajectory."
+  },
+  {
+   "speaker": "A",
+   "text": "And there's a Democratic power struggle coming."
+  },
+  {
+   "speaker": "B",
+   "text": "Senator Chris Van Hollen, from the left, is challenging Chuck Schumer, who has led Senate Democrats for almost a decade, for the role of majority leader. The Economist says Van Hollen will probably lose next week, but it's the first clash in what could be a bigger fight over the party's presidential nomination."
+  },
+  {
+   "speaker": "A",
+   "text": "And then there's Wednesday."
+  },
+  {
+   "speaker": "B",
+   "text": "On Wednesday, America's Supreme Court is set to rule on whether state bans on AR-15s and other semiautomatic assault weapons violate the Second Amendment. That's not new, we mentioned it last night, but the new part is the ruling date, and The Economist says the outcome could reshape gun rights in America."
+  },
+  {
+   "speaker": "A",
+   "text": "Good. And one last item in the Economist, on food and health: El Niño."
+  },
+  {
+   "speaker": "B",
+   "text": "The Economist says El Niño spells famine for the Horn of Africa, with climate, conflict and callousness pushing the region toward disaster. El Niño is a periodic warming of Pacific waters that shifts weather patterns around the world."
+  },
+  {
+   "speaker": "A",
+   "text": "A sobering one to end on."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the markets table. Theo, how did stocks do?"
+  },
+  {
+   "speaker": "B",
+   "text": "Here's the honest answer. It's the weekend, so none of today's newsletters had market levels. That means the table in the email shows not available for today's level and for the changes."
+  },
+  {
+   "speaker": "A",
+   "text": "So no S and P, Dow or Nasdaq numbers tonight."
+  },
+  {
+   "speaker": "B",
+   "text": "Correct. And the rows we track are the S and P five hundred, the Dow, the Nasdaq, the US ten-year Treasury yield, Brent oil, gold and Bitcoin."
+  },
+  {
+   "speaker": "A",
+   "text": "Remind us what a Treasury yield is."
+  },
+  {
+   "speaker": "B",
+   "text": "It's the interest rate the US government pays to borrow money for ten years. When the yield goes up, borrowing gets more expensive across the economy. We'll report it again when there's a real number from a real newsletter."
+  },
+  {
+   "speaker": "A",
+   "text": "Never guess a number. That's the rule."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the rule."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, three-point recap. Theo?"
+  },
+  {
+   "speaker": "B",
+   "text": "One, the AI trade has become so big that gold and copper may now react to AI news, not just to stress and growth, which could weaken the diversification they offered."
+  },
+  {
+   "speaker": "A",
+   "text": "Two, Russia is seizing private assets even from loyalists, and Europe has a new central bank boss facing accelerating inflation."
+  },
+  {
+   "speaker": "B",
+   "text": "And three, Washington is about to get busy: Nvidia's boss in front of the Senate on Tuesday and Thursday, and a major Supreme Court gun ruling on Wednesday."
+  },
+  {
+   "speaker": "A",
+   "text": "What do we watch tomorrow?"
+  },
+  {
+   "speaker": "B",
+   "text": "Monday, markets reopen, so we'll look for fresh levels. And through the week, the euro-zone inflation figures on Tuesday, the Nvidia testimony, and the Supreme Court decision."
+  },
+  {
+   "speaker": "A",
+   "text": "Also, a bonus fun fact for the road."
+  },
+  {
+   "speaker": "B",
+   "text": "The Journal's number of the day. Fifty eight percent of new energy-drink buyers are women."
+  },
+  {
+   "speaker": "A",
+   "text": "That's our show. Thanks for listening, and we'll be back tomorrow night."
+  },
+  {
+   "speaker": "B",
+   "text": "Sleep well, and check your portfolio for hidden AI bets."
+  },
+  {
+   "speaker": "A",
+   "text": "See you then."
+  }
+ ]
+}
