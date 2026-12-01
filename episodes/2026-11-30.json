@@ -1,0 +1,645 @@
+{
+ "id": "2026-11-30",
+ "title": "Nightly Brief - Mon, Nov 30",
+ "date": "Mon, Nov 30",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 11
+  },
+  {
+   "title": "Energy & Geopolitics",
+   "i": 37
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 71
+  },
+  {
+   "title": "Companies",
+   "i": 91
+  },
+  {
+   "title": "Industry Trends",
+   "i": 115
+  },
+  {
+   "title": "Markets",
+   "i": 133
+  },
+  {
+   "title": "Wrap-up",
+   "i": 141
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Tonight, the Federal Reserve might raise interest rates next week, Spain's far right is about to walk into government for the first time in over fifty years, and an artificial intelligence lab may have found a crack in the math that protects your bank account."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, hold on. Raise rates? I thought everyone was waiting for cuts."
+  },
+  {
+   "speaker": "A",
+   "text": "That's exactly why we're doing this show. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo, the one who explains the jargon so Maya doesn't have to interrupt me. Which she will anyway."
+  },
+  {
+   "speaker": "A",
+   "text": "Welcome to Nightly Brief. It's Monday, November thirtieth."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick note on how we work. We only use newsletters that landed in the inbox today. If something was covered last night, we skip it or only give the new part. And we never make up numbers."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, macro and rates, so the Fed, inflation, and a tax loophole that billionaires love."
+  },
+  {
+   "speaker": "B",
+   "text": "Then geopolitics and commodities, with Spain's election, Saudi Arabia under attack, and copper sailing across the Pacific."
+  },
+  {
+   "speaker": "A",
+   "text": "After that, deals, including private equity circling law firms and a three billion dollar neighborhood around a baseball stadium."
+  },
+  {
+   "speaker": "B",
+   "text": "Then companies, with Anthropic, Robinhood, Nvidia, and a radio tower that could cost birds their lives. Then industry trends, the markets table, and a three point recap."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's get into it."
+  },
+  {
+   "speaker": "A",
+   "text": "Theo, start with the big one. The Federal Reserve."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. Morning Brew says the Fed is already expected to raise interest rates at its meeting next week. That's the opposite of what a lot of people were hoping for."
+  },
+  {
+   "speaker": "A",
+   "text": "And why would they raise?"
+  },
+  {
+   "speaker": "B",
+   "text": "Because inflation is stubborn. Inflation just means prices rising over time. According to last week's personal consumption expenditures report, which is the Fed's favorite inflation gauge, annual inflation was three point eight percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Three point eight. The Fed's goal is around two percent, right?"
+  },
+  {
+   "speaker": "B",
+   "text": "Right. So it's running well above the target. And here's the twist. On Friday we get the November jobs report, which is a count of how many jobs the economy added."
+  },
+  {
+   "speaker": "A",
+   "text": "Why does that matter for the Fed?"
+  },
+  {
+   "speaker": "B",
+   "text": "If hiring was strong, the Fed may feel it has to move faster to cool things down. If hiring was weak, it gets a bit more breathing room. So Friday's number is the last big clue before the decision."
+  },
+  {
+   "speaker": "A",
+   "text": "What does a rate hike mean for a regular person?"
+  },
+  {
+   "speaker": "B",
+   "text": "Higher borrowing costs. Credit card rates, car loans, and mortgages tend to follow. It's the central bank pressing the brake pedal on the whole economy."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, and the ten year Treasury yield is sitting right in the middle of this."
+  },
+  {
+   "speaker": "B",
+   "text": "It is. The Financial Times has it at about four point nine three percent this morning, and Morning Brew has it at four point nine three six percent. A Treasury yield is the interest rate the US government pays when it borrows money, in this case for ten years. It also sets the tone for mortgage rates."
+  },
+  {
+   "speaker": "A",
+   "text": "And Morning Brew says that's up about seventy seven basis points this year."
+  },
+  {
+   "speaker": "B",
+   "text": "Basis points are just hundredths of a percent. So seventy seven basis points is zero point seven seven percentage points. Doesn't sound like much, but for a bond market it's a big move."
+  },
+  {
+   "speaker": "A",
+   "text": "There's also a spicy opinion piece in the Financial Times about the Fed."
+  },
+  {
+   "speaker": "B",
+   "text": "Yes. Columnist Ruchir Sharma writes that Fed chair Kevin Warsh should follow his principles and end what's called the Fed put."
+  },
+  {
+   "speaker": "A",
+   "text": "Explain the put."
+  },
+  {
+   "speaker": "B",
+   "text": "A put is a kind of insurance. The idea of a Fed put is that investors believe the Fed will step in and cut rates or support markets whenever stocks fall hard. Sharma says that habit favors Wall Street over Main Street. It's an opinion, not news, but it tells you how people are debating the central bank right now."
+  },
+  {
+   "speaker": "A",
+   "text": "Now taxes. The Financial Times reports a leading Democratic senator, Ron Wyden of Oregon, has vowed to close a tax loophole that tech billionaires love."
+  },
+  {
+   "speaker": "B",
+   "text": "It's called a grantor retained annuity trust, or Grat for short. In plain English, wealthy people park assets in a trust, take payments back out, and if the assets grow faster than the government assumes, the extra growth passes to heirs mostly tax free."
+  },
+  {
+   "speaker": "A",
+   "text": "And progressives want new ways to raise money from the wealthy."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. It matters because governments are running big deficits, and a deficit is when a government spends more than it collects in taxes. Closing loopholes is one way to narrow that gap."
+  },
+  {
+   "speaker": "A",
+   "text": "Anything else on deck this week?"
+  },
+  {
+   "speaker": "B",
+   "text": "Yes. On deck, Marvell Technology reports earnings tomorrow. Earnings are a company's quarterly report card on profits and sales. Wednesday it's Salesforce, Snowflake, and Macy's. Thursday, Kroger, Dollar General, and Ulta. Friday is the jobs report. And in Canada today, the statistics agency publishes third quarter growth, which the Bank of Canada expects came in around one point five percent annualized."
+  },
+  {
+   "speaker": "A",
+   "text": "Annualized meaning if that pace lasted a full year."
+  },
+  {
+   "speaker": "B",
+   "text": "You got it."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, geopolitics. And the headline is Spain."
+  },
+  {
+   "speaker": "B",
+   "text": "Big one. The Financial Times says Spain's far right has a chance to join the government for the first time since the end of Franco's dictatorship, more than fifty years ago."
+  },
+  {
+   "speaker": "A",
+   "text": "How did that happen?"
+  },
+  {
+   "speaker": "B",
+   "text": "Sunday's election. The conservative People's Party and the far right party Vox together won one hundred eighty four seats in the three hundred fifty seat Congress. They needed one hundred seventy six. Morning Brew says the People's Party alone got one hundred thirty two, and its leader Alberto Nunez Feijoo is expected to become prime minister."
+  },
+  {
+   "speaker": "A",
+   "text": "And Vox?"
+  },
+  {
+   "speaker": "B",
+   "text": "Fifty two seats, up from thirty three in two thousand twenty three. They rode voter anger about immigration, housing costs, corruption, and two deadly train crashes."
+  },
+  {
+   "speaker": "A",
+   "text": "So Prime Minister Pedro Sanchez, in office for eight years, is out."
+  },
+  {
+   "speaker": "B",
+   "text": "Yes, and the Financial Times calls him the last leftwing leader of a major European Union country. President Trump cheered it on. And here's the bigger picture. Over the next twelve months, voters in four of the five most populous EU countries go to the polls."
+  },
+  {
+   "speaker": "A",
+   "text": "So this could be the first domino."
+  },
+  {
+   "speaker": "B",
+   "text": "Possibly. Markets care because political change in big economies can shift trade, spending, and defense policy."
+  },
+  {
+   "speaker": "A",
+   "text": "Moving east. The Houthis in Yemen."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times has a long read on how the Houthis, a militant group in Yemen, are striking at the heart of Crown Prince Mohammed bin Salman's plan to turn Saudi Arabia into a global hub for finance, trade, and tourism. It cites an October tenth attack on Riyadh airport."
+  },
+  {
+   "speaker": "A",
+   "text": "And there's a new development."
+  },
+  {
+   "speaker": "B",
+   "text": "Pakistan is sending troops to Saudi Arabia to help fight the Houthis. It's the first deployment abroad under a recent defense pact between Islamabad and Riyadh. Turkey is involved in the talks too."
+  },
+  {
+   "speaker": "A",
+   "text": "Meanwhile the Economist is looking ahead to the Middle East in twenty twenty seven."
+  },
+  {
+   "speaker": "B",
+   "text": "Its headline says there'll be less war in the region, but little real peace, and that the war in Iran will have lasting effects on politics, security, and energy."
+  },
+  {
+   "speaker": "A",
+   "text": "And on Gaza, the Wall Street Journal says Israel agreed to let President Trump's international force in."
+  },
+  {
+   "speaker": "B",
+   "text": "This is the International Stabilization Force, set up a year ago under the Board of Peace. It would help train a new Palestinian police force, oversee demilitarization, and keep order in place of Hamas. This allows an initial deployment."
+  },
+  {
+   "speaker": "A",
+   "text": "And Israel's domestic politics are messy, too."
+  },
+  {
+   "speaker": "B",
+   "text": "Morning Brew says talks on a unity government between opposition leader Gadi Eisenkot and Prime Minister Netanyahu ended with no agreement after a two hour meeting. Eisenkot has until Friday to announce a government or ask for an extension until December twentieth."
+  },
+  {
+   "speaker": "A",
+   "text": "Two more quick ones. The Hague."
+  },
+  {
+   "speaker": "B",
+   "text": "Former Philippine president Rodrigo Duterte pleaded not guilty to crimes against humanity tied to his deadly war on drugs. The Wall Street Journal says he's the first current or former head of state to stand trial at the International Criminal Court."
+  },
+  {
+   "speaker": "A",
+   "text": "And Asia. Kim Jong Un."
+  },
+  {
+   "speaker": "B",
+   "text": "Morning Brew says North Korea's leader will visit China at Xi Jinping's invitation, according to both countries. And on Taiwan, there's an update. Last night we mentioned the ruling party gaining ground in local elections. The Financial Times adds that the Democratic Progressive Party failed to oust the China friendly Kuomintang from the Taipei mayor's office."
+  },
+  {
+   "speaker": "A",
+   "text": "And a Swiss vote."
+  },
+  {
+   "speaker": "B",
+   "text": "Swiss voters passed a referendum relaxing the country's strict arms export rules, so Swiss weapons can be sold to thirty six partner countries."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, commodities. Copper."
+  },
+  {
+   "speaker": "B",
+   "text": "Love this one. The Wall Street Journal says the hot new American export to China is shipping containers full of copper plates. Copper is suddenly worth more in China than in the United States, so traders have booked ships sailing west across the Pacific."
+  },
+  {
+   "speaker": "A",
+   "text": "Which is a U turn from the usual flow."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. It's a classic arbitrage, which means buying something where it's cheap and selling where it's expensive. And it connects to last night's story about copper moving with the artificial intelligence trade."
+  },
+  {
+   "speaker": "A",
+   "text": "And oil and gold?"
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times has Brent crude at ninety six dollars and twenty cents, up eight tenths of a percent, and Comex gold at three thousand six hundred fifty eight dollars, up half a percent. Brent is the global oil benchmark."
+  },
+  {
+   "speaker": "A",
+   "text": "And one more gold story."
+  },
+  {
+   "speaker": "B",
+   "text": "Gold industry groups and transparency campaigners want tighter rules from the global money laundering watchdog. They say fraud and sanctions evasion are growing in a roughly ninety billion dollar illicit trade in the metal."
+  },
+  {
+   "speaker": "A",
+   "text": "Deals. Axios Pro Rata didn't arrive today, so we've got what the Journal, the Financial Times, and the Economist gave us."
+  },
+  {
+   "speaker": "B",
+   "text": "Start with private equity, which is investment firms that buy companies, try to improve them, and sell later."
+  },
+  {
+   "speaker": "A",
+   "text": "And now they're eyeing law firms?"
+  },
+  {
+   "speaker": "B",
+   "text": "Yes. The Wall Street Journal says the firm Charlesbank bought a stake last month in the litigation defense firm Wood Smith Henning and Berman, valued around seven hundred million dollars. It's the biggest private equity deal for a US law firm so far."
+  },
+  {
+   "speaker": "A",
+   "text": "Why would a law firm want that?"
+  },
+  {
+   "speaker": "B",
+   "text": "Cash for recruiting top talent and investing in artificial intelligence, plus big upfront payouts for partners. Private equity already swallowed up much of the accounting industry, and big law is next in line."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, baseball."
+  },
+  {
+   "speaker": "B",
+   "text": "The Journal's number of the day is three billion dollars. Billionaire financier David Rubenstein, who owns the Baltimore Orioles, reached a deal to turn the area around the team's stadium into a new master planned neighborhood, mixing public and private real estate."
+  },
+  {
+   "speaker": "A",
+   "text": "A neighborhood. Not just a ballpark."
+  },
+  {
+   "speaker": "B",
+   "text": "Yes, that's the trend. Teams want the real estate around the stadium, because that's where the money is."
+  },
+  {
+   "speaker": "A",
+   "text": "Also, the owner of Conde Nast."
+  },
+  {
+   "speaker": "B",
+   "text": "The Journal says the Conde Nast owner struck a two point seven billion dollar deal for the cruise operator Lindblad. And separately there's a story on the board ties complicating a potential SpaceX and Tesla merger. We only have headlines on that one, so we won't speculate."
+  },
+  {
+   "speaker": "A",
+   "text": "Good rule. Now an IPO."
+  },
+  {
+   "speaker": "B",
+   "text": "An initial public offering, or IPO, is when a private company first sells shares to the public. The Economist says shares in Unitree, a company making humanoid robots, jumped four hundred percent on their first day of trading."
+  },
+  {
+   "speaker": "A",
+   "text": "Four hundred percent. Wait, really?"
+  },
+  {
+   "speaker": "B",
+   "text": "Really. That's roughly a fivefold price. Pop like that shows how hot robots and artificial intelligence are right now, though first day pops don't always last."
+  },
+  {
+   "speaker": "A",
+   "text": "And finally the Financial Times on debt."
+  },
+  {
+   "speaker": "B",
+   "text": "David and Larry Ellison, the Oracle founder and his son, have taken over some of Hollywood's biggest assets, including Harry Potter, Superman, CBS, and CNN, in less than two years. The cost is roughly eighty seven billion dollars of debt across the combined entertainment businesses. Lenders and rivals are watching to see whether it tests the limits of the family fortune."
+  },
+  {
+   "speaker": "A",
+   "text": "Eighty seven billion dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "Which is a reminder that debt financed empire building works great until interest rates rise. Which, as we said, might happen next week."
+  },
+  {
+   "speaker": "A",
+   "text": "Companies. Theo, Anthropic."
+  },
+  {
+   "speaker": "B",
+   "text": "The Wall Street Journal reports that Anthropic's AI found a weakness in encryption standards designed to withstand quantum computers."
+  },
+  {
+   "speaker": "A",
+   "text": "Slow down. Encryption."
+  },
+  {
+   "speaker": "B",
+   "text": "Encryption scrambles data so only the right person can read it. It protects banking and messaging apps. Quantum computers are a future type of super powerful machine that could break today's methods, so researchers designed newer standards to resist them."
+  },
+  {
+   "speaker": "A",
+   "text": "And the artificial intelligence found a crack in those."
+  },
+  {
+   "speaker": "B",
+   "text": "According to the Journal, news of the research leaked out over the holiday weekend and sparked worry. But people briefed on the findings say there's no immediate threat to current encryption. It's a theoretical danger for future systems."
+  },
+  {
+   "speaker": "A",
+   "text": "So no need to panic about your bank account tonight."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. Separately, Anthropic's chief executive Dario Amodei called for legislation setting speed limits on developing powerful new AI models."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, Robinhood."
+  },
+  {
+   "speaker": "B",
+   "text": "Robinhood plans to let users trade stocks on weekends starting in January, from eight p.m. New York time Fridays until four a.m. Mondays. It's partnering with Bruce Markets, an alternative trading system, which is basically a venue outside the big exchanges. Robinhood already offers twenty four hours a day, five days a week trading."
+  },
+  {
+   "speaker": "A",
+   "text": "So markets never sleep."
+  },
+  {
+   "speaker": "B",
+   "text": "Pretty close. More access, but also more chances for impulsive trades."
+  },
+  {
+   "speaker": "A",
+   "text": "Nvidia. We covered this last night, so just the new part."
+  },
+  {
+   "speaker": "B",
+   "text": "Morning Brew says Jensen Huang's testimony begins tomorrow, behind closed doors, before House committees on intelligence, foreign affairs, and China. On Thursday he'll take questions publicly from the Senate Banking Committee. Nvidia is also hosting a technology conference in Washington through Thursday. That's slightly different from last night's description, so go with Morning Brew's version."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times also has a Google story."
+  },
+  {
+   "speaker": "B",
+   "text": "Koray Kavukcuoglu, who replaced Sir Demis Hassabis as head of Google DeepMind in August, says leading the AI frontier is the lab's priority zero, and reaching artificial general intelligence first is the north star."
+  },
+  {
+   "speaker": "A",
+   "text": "Artificial general intelligence meaning AI that matches human thinking broadly."
+  },
+  {
+   "speaker": "B",
+   "text": "Right."
+  },
+  {
+   "speaker": "A",
+   "text": "And a telecom story that has Margaret Atwood involved."
+  },
+  {
+   "speaker": "B",
+   "text": "This one's fun. Donald Wilson, founder of the high speed trading firm DRW, wants to build a hundred eighty three meter radio tower on tiny Pelee Island in Lake Erie to shave milliseconds off trades. Atwood warned of a quote bird sushi, because millions of migrating birds pass through."
+  },
+  {
+   "speaker": "A",
+   "text": "Milliseconds are worth that much?"
+  },
+  {
+   "speaker": "B",
+   "text": "In high speed trading, yes. Speed means a lucrative edge over rivals."
+  },
+  {
+   "speaker": "A",
+   "text": "One more stock note from Morning Brew."
+  },
+  {
+   "speaker": "B",
+   "text": "Sandisk, the flash memory company, jumped nearly sixteen percent last Friday, and it's up about one hundred forty eight percent this year."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends. Tech and AI first."
+  },
+  {
+   "speaker": "B",
+   "text": "The US Army wants data centers on its bases. It says it'll lease land at nine bases across states including Washington, California, Texas, and Kentucky, on twenty five year leases, to firms building data centers and power plants."
+  },
+  {
+   "speaker": "A",
+   "text": "Why?"
+  },
+  {
+   "speaker": "B",
+   "text": "The Army wants backup electricity if a base loses power, and the infrastructure to expand its AI capabilities. Power plants alone are fine, data centers alone are not. Water use must be net neutral or better."
+  },
+  {
+   "speaker": "A",
+   "text": "And there's a security story too."
+  },
+  {
+   "speaker": "B",
+   "text": "Reuters reports that Cloud One, the US Air Force's cloud computing platform, was breached by hackers."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, consumer. How are holiday shoppers doing?"
+  },
+  {
+   "speaker": "B",
+   "text": "Morning Brew says Americans are still spending but being picky. Shoppers favor warehouse stores and discount grocers, and they're waiting for deals of sixty percent off. Retail consultant Michael Brown of Kearney said that unless a deal was thirty to fifty percent off, you weren't getting traffic."
+  },
+  {
+   "speaker": "A",
+   "text": "And the big number."
+  },
+  {
+   "speaker": "B",
+   "text": "Mastercard's chief economist says half of expected holiday sales growth this year is simply inflation. So we're paying more for the same stuff."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times says today, Cyber Monday, could hit a record fifteen billion dollars in online spending."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Economist has a food angle. The turkey you just ate cost ten percent more this year, and beef is up, but pork prices have plunged to their lowest level since twenty twenty."
+  },
+  {
+   "speaker": "A",
+   "text": "Pigs are having a bad year."
+  },
+  {
+   "speaker": "B",
+   "text": "Farmers, yes. Shoppers, nice."
+  },
+  {
+   "speaker": "A",
+   "text": "Also, Michael Dell."
+  },
+  {
+   "speaker": "B",
+   "text": "Morning Brew says Dell says more than ninety percent of the Trump Accounts that he and his wife pledged six point two five billion dollars to fund remain unclaimed."
+  },
+  {
+   "speaker": "A",
+   "text": "One more on startups, from the Economist."
+  },
+  {
+   "speaker": "B",
+   "text": "Europe is full of entrepreneurs, but few tech giants. The Economist's data shows that in many industries European unicorn bosses move west. A unicorn is a startup valued at over a billion dollars. Anxiety is brewing about keeping founders at home."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, markets table. Theo, how'd we do?"
+  },
+  {
+   "speaker": "B",
+   "text": "A heads up. The newsletters give us Friday's closing levels, because US stocks were closed over the weekend after the holiday shortened week. We couldn't get past data online tonight, so the six month and one year comparisons are marked not available. We never guess."
+  },
+  {
+   "speaker": "A",
+   "text": "Fair enough."
+  },
+  {
+   "speaker": "B",
+   "text": "According to Morning Brew, the S and P five hundred closed at seven thousand two hundred ninety seven, up six point six percent this year. The Financial Times morning snapshot shows it up one point six percent. The Dow closed at fifty thousand seven hundred seventy five, up five point six percent this year. The Nasdaq closed at twenty four thousand one hundred thirty, up three point eight percent this year."
+  },
+  {
+   "speaker": "A",
+   "text": "And the ten year?"
+  },
+  {
+   "speaker": "B",
+   "text": "About four point nine three percent. Brent at ninety six twenty. Gold at three thousand six hundred fifty eight. And Bitcoin was at sixty thousand four hundred thirty four dollars late Sunday, down about thirty one percent this year."
+  },
+  {
+   "speaker": "A",
+   "text": "Down thirty one percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Ouch."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, three point recap. Theo."
+  },
+  {
+   "speaker": "B",
+   "text": "One, the Fed is expected to raise rates next week with inflation at three point eight percent, and Friday's jobs report is the last big clue."
+  },
+  {
+   "speaker": "A",
+   "text": "Two, Spain's far right is poised to enter government, the Houthis are rattling Saudi Arabia, and Israel agreed to let a Gaza stabilization force in."
+  },
+  {
+   "speaker": "B",
+   "text": "Three, deals are heating up, with private equity eyeing law firms, a robot company's shares quadrupling, and a huge debt pile at the Ellisons' entertainment empire."
+  },
+  {
+   "speaker": "A",
+   "text": "What do we watch tomorrow?"
+  },
+  {
+   "speaker": "B",
+   "text": "Huang's closed door testimony, Marvell earnings, and the Gaza and Israel developments."
+  },
+  {
+   "speaker": "A",
+   "text": "That's our show. Thanks for listening."
+  },
+  {
+   "speaker": "B",
+   "text": "Sleep well, and check your mortgage rate before Friday."
+  },
+  {
+   "speaker": "A",
+   "text": "See you tomorrow night."
+  }
+ ]
+}
