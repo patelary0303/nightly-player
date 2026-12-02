@@ -1,0 +1,449 @@
+{
+ "id": "2026-12-01",
+ "title": "Nightly Brief - Tue, Dec 1",
+ "date": "Tue, Dec 1",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 7
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 27
+  },
+  {
+   "title": "Deals",
+   "i": 37
+  },
+  {
+   "title": "Companies",
+   "i": 49
+  },
+  {
+   "title": "Industry Trends",
+   "i": 72
+  },
+  {
+   "title": "Markets",
+   "i": 90
+  },
+  {
+   "title": "Wrap-up",
+   "i": 95
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "A legend of investing is gone, a tech chief is facing Congress, and a bank collapsed because of apartments. Welcome to Nightly Brief, I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Quite a Tuesday. Somebody check on the group chat, because the headlines are not messing around."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, macro and rates, where inflation in Europe is cooling and the stock market just had a rough month. Then geopolitics, with a surprise state visit in Asia."
+  },
+  {
+   "speaker": "B",
+   "text": "Then deals, including a fundraising race between two giant artificial intelligence companies. After that, the companies segment, with Warren Buffett, Nvidia, Ford and Anthropic."
+  },
+  {
+   "speaker": "A",
+   "text": "Then industry trends, mostly real estate and a bank failure, and finally a walk through the markets table. Ready?"
+  },
+  {
+   "speaker": "B",
+   "text": "Born ready. Okay, one thing before we start. Everything tonight comes from this morning's and this evening's newsletters, so if we say something happened, a newsletter said it happened."
+  },
+  {
+   "speaker": "A",
+   "text": "Fair. Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "Starting with the number that made European economists exhale. Eurozone inflation dropped to three point seven percent last month, according to the Financial Times."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick translation. Inflation is how fast prices rise over a year. Three point seven percent means that a basket of stuff that cost one hundred euros a year ago costs about one hundred three point seven today."
+  },
+  {
+   "speaker": "A",
+   "text": "So prices are still climbing, just a bit more slowly than before. Slower is good news, but it's not exactly low."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. Central banks usually aim for around two percent. So we're still well above the target, which matters because it tells you how long interest rates might stay high."
+  },
+  {
+   "speaker": "A",
+   "text": "Speaking of rates, let's talk about the bond market. The ten year Treasury yield ended Monday at four point nine two three percent, down about one basis point."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, two terms. A Treasury is a loan you make to the US government, and the yield is the return you earn for lending. A basis point is one hundredth of one percentage point. So one basis point is tiny, a rounding error. Almost nothing."
+  },
+  {
+   "speaker": "A",
+   "text": "Why should a regular person care about a ten year yield near five percent?"
+  },
+  {
+   "speaker": "B",
+   "text": "Because it's the benchmark for lots of other borrowing. Mortgage rates tend to follow it. When it stays high, your home loan, your car loan and company borrowing all stay pricey."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the stock market. Stocks rose on Monday, led by a tech bounce, with the Nasdaq up one point four five percent. But zoom out. The S and P five hundred and the Nasdaq both just had their worst November since two thousand eight."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, really? Worst November since the financial crisis? And that's with a bounce on the last day?"
+  },
+  {
+   "speaker": "A",
+   "text": "Yes. Morning Brew's point is that Monday's bounce didn't come close to erasing the month's damage."
+  },
+  {
+   "speaker": "B",
+   "text": "There's a neat piece from CRE Daily connected to this. It's about the wealth effect. That's the idea that when your stocks go up, you feel richer and spend more. Economists say if the artificial intelligence stock selloff holds, household wealth could go from adding zero point seven percentage points to economic growth in the fourth quarter of this year to subtracting almost zero point three points by the fourth quarter of next year."
+  },
+  {
+   "speaker": "A",
+   "text": "So falling stocks can quietly slow the whole economy, not just your brokerage account."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. And that's assuming stock prices simply stay where they are today. It's a projection, not a prophecy."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, a bright spot from India. The country grew seven point nine percent in the third quarter of the calendar year, faster than expected, per the FT's chart of the day."
+  },
+  {
+   "speaker": "B",
+   "text": "That's even with higher oil prices and a poor monsoon season. Manufacturing, construction, consumer demand and business investment all held up. India is the fastest growing major economy in the world, and it's doing it while inflation rises."
+  },
+  {
+   "speaker": "A",
+   "text": "One more bit of central bank news. Christine Lagarde, the president of the European Central Bank, is set to be confirmed this week as the next chair of the World Economic Forum. The vote is at a board meeting on Friday, according to the FT."
+  },
+  {
+   "speaker": "B",
+   "text": "Which is fun, because the Forum is the Davos crowd. So the head of one of the world's most powerful central banks is also going to be running the world's most famous networking event."
+  },
+  {
+   "speaker": "A",
+   "text": "Finally, on deck. Today's calendar included the Institute for Supply Management manufacturing report, which is a monthly survey of factory managers, and testimony from Federal Reserve official Michelle Bowman. Marvell Technology, a chipmaker, reports earnings today as well."
+  },
+  {
+   "speaker": "B",
+   "text": "Earnings are just a company's quarterly report card, with profits and sales. And later this week, Nvidia's boss Jensen Huang faces the Senate on Thursday. We'll get to that."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for geopolitics, and the big surprise is Kim Jong Un. The North Korean leader has arrived in China for what Beijing calls his first state visit."
+  },
+  {
+   "speaker": "B",
+   "text": "A state visit is the formal red carpet kind of trip, so the label matters. Analysts say it's meant to deepen the economic and political partnership between the two countries."
+  },
+  {
+   "speaker": "A",
+   "text": "The timing is the interesting part. It comes ahead of an expected summit between Xi Jinping and Donald Trump at the G twenty gathering in Miami later this month. South Korea's spy agency told lawmakers it expects Kim to coordinate his messaging toward the United States before that summit."
+  },
+  {
+   "speaker": "B",
+   "text": "So think of it as two countries lining up their talking points before a big negotiation."
+  },
+  {
+   "speaker": "A",
+   "text": "And relations between Washington and Beijing look tense. The Trump administration issued an advisory yesterday warning US businesses about, quote, a significant deterioration in China's business environment."
+  },
+  {
+   "speaker": "B",
+   "text": "The advisory came from the State Department, the trade representative's office and Homeland Security. It says new Chinese decrees could put American companies in a bind when they try to follow US law and move their supply chains. Those are the paths goods take from factory to store. And the warning says these are not routine regulatory changes."
+  },
+  {
+   "speaker": "A",
+   "text": "The Economist adds two threads. One, America's new chip controls will hit China's artificial intelligence industry hard, though the effect is likely to be temporary. Two, a column on how Xi's purges are unnerving officials, after the toppling of Shanghai's party chief."
+  },
+  {
+   "speaker": "B",
+   "text": "Meanwhile there's a European worry. The Economist asks whether Europe could go soft on Ukraine. On the surface the resolve looks unshakable, but voters tired of paying Ukraine's bills are getting louder."
+  },
+  {
+   "speaker": "A",
+   "text": "That's where the politics gets complicated. Governments can stay firm, but they have to keep winning elections."
+  },
+  {
+   "speaker": "B",
+   "text": "One more bit of energy context. Higher oil prices came up in the India story, and the Economist's podcast this week looks at how China influences petrol prices. Neither gave a fresh oil price tonight, so we won't invent one."
+  },
+  {
+   "speaker": "A",
+   "text": "On to deals, and let's start with the capital race. Anthropic raised more than one hundred billion dollars in the largest initial public offering ever last month."
+  },
+  {
+   "speaker": "B",
+   "text": "An initial public offering, or I P O, is when a private company sells shares to the public for the first time. It's basically the company's big debut on the stock market, and it brings in a lot of cash."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the FT reports that OpenAI's investors are getting nervous. OpenAI has been struggling to close a twenty billion dollar funding round, according to half a dozen people with knowledge of the matter, and investors have doubts about its valuation and its need for cash."
+  },
+  {
+   "speaker": "B",
+   "text": "Valuation is just how much the market thinks a company is worth. If investors think it's too high, they hesitate to write checks. So one AI giant is flush with cash and the other is scrambling."
+  },
+  {
+   "speaker": "A",
+   "text": "Speaking of Europe's tech scene, the Economist notes European startups have raised ninety three billion dollars so far this year. That's less than one sixth of the American total."
+  },
+  {
+   "speaker": "B",
+   "text": "And the story is that America keeps snatching Europe's best founders. So even Europe's startup money is struggling to keep its best talent."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, private equity, which means investment firms that buy companies using lots of borrowed money. The FT reports that one of them, Cinven, tried to ban creditors of one of its portfolio companies from using the law firm Gibson Dunn."
+  },
+  {
+   "speaker": "B",
+   "text": "Creditors are the lenders. So Cinven wanted to write into the loan paperwork that its lenders couldn't hire a specific law firm. That adds to a broader push by private equity sponsors to impose very specific terms on lenders."
+  },
+  {
+   "speaker": "A",
+   "text": "Another one is the possible merger of Tesla and SpaceX. Morning Brew says both stocks gained after the Wall Street Journal reported they were close to cementing merger plans."
+  },
+  {
+   "speaker": "B",
+   "text": "Tesla closed up three point four three percent at four hundred thirteen dollars and seventy three cents. Remember, that's reported, not announced."
+  },
+  {
+   "speaker": "A",
+   "text": "And in asset management, the French bank group BPCE is weighing a sale of Natixis Investment Managers. It's home to AEW, which has eighty three point seven billion dollars in real estate under management. That's one of the sector's bigger managers possibly changing hands, per CRE Daily."
+  },
+  {
+   "speaker": "B",
+   "text": "Keep an eye on that one. Big manager sales tend to ripple through the whole real estate industry."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the companies. We have to start with the sad news. Warren Buffett has died at age ninety six, according to a statement from Berkshire Hathaway."
+  },
+  {
+   "speaker": "B",
+   "text": "The Wall Street Journal calls him the world's most widely admired investor. Over a career of more than seventy years he turned Berkshire Hathaway into one of the biggest companies in the United States by market value."
+  },
+  {
+   "speaker": "A",
+   "text": "For a lot of people, he was the face of patient, long term investing, buying good businesses and holding them."
+  },
+  {
+   "speaker": "B",
+   "text": "Which is a good note to remember on a day when markets are jumpy. Okay, onto Nvidia."
+  },
+  {
+   "speaker": "A",
+   "text": "Jensen Huang kicked off his week on Capitol Hill. In a closed door session, the Journal reports he told lawmakers he doesn't believe he shared confidential information with Alice Huang, no relation, and that he doesn't believe she was a Chinese intelligence asset."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick background. The FT revealed last month that Huang had a relationship with a Megaspeed executive, and US intelligence agencies believe she was recruited by China's Ministry of State Security. Megaspeed is a Singapore based cloud company being investigated over whether it helped smuggle Nvidia chips into China, which would violate export controls."
+  },
+  {
+   "speaker": "A",
+   "text": "Export controls are rules limiting what technology can be sold to certain countries. And the stakes are high. Huang briefly stepped down as CEO and was reinstated last week after an intervention by Donald Trump."
+  },
+  {
+   "speaker": "B",
+   "text": "And Nvidia is trying to look serious. It announced three new senior roles, a chief compliance officer, a chief security officer and a vice president for global intelligence and national security. It also says international data center customers must use a system that tracks the location of its chips."
+  },
+  {
+   "speaker": "A",
+   "text": "The next big moment is Thursday, when Huang faces the Senate Banking Committee in a public hearing. Nvidia's legal chief meets with House committees tomorrow."
+  },
+  {
+   "speaker": "B",
+   "text": "And Morning Brew notes that the Democratic led Congress arriving in January is expected to ramp up scrutiny of Nvidia even more."
+  },
+  {
+   "speaker": "A",
+   "text": "Now Anthropic. Last night we covered the quantum encryption research. The new part today is that CEO Dario Amodei wrote an essay saying the company is postponing the pre training of its next model by at least six weeks."
+  },
+  {
+   "speaker": "B",
+   "text": "Pre training is the huge first phase where an AI model learns from enormous amounts of text. Delaying it is a big deal."
+  },
+  {
+   "speaker": "A",
+   "text": "He also laid out a safety plan with five ideas, including risk assessments, strong testing, independent evaluators, speed limits on recursive self improvement, and pacing the frontier."
+  },
+  {
+   "speaker": "B",
+   "text": "Recursive self improvement just means an AI building a better version of itself. Amodei proposed a sixty to ninety day waiting period before current models can train future ones."
+  },
+  {
+   "speaker": "A",
+   "text": "Investors apparently loved it. Anthropic's shares rose nearly sixteen percent to one hundred six dollars, the first close above one hundred since its debut almost two weeks ago."
+  },
+  {
+   "speaker": "B",
+   "text": "And Morning Brew says OpenAI's Sam Altman also said safety matters and proposed limiting how smart the tech can become. So, copycat or coincidence, you decide."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, cars. Ford is preparing to stop making vehicles in Germany, ending almost a century of production there."
+  },
+  {
+   "speaker": "B",
+   "text": "The Journal says about two thousand three hundred workers at the Cologne plant will lose their jobs as production tails off in June twenty twenty eight. And get this, three years ago Ford celebrated reopening that factory after a two billion dollar overhaul to build electric vehicles."
+  },
+  {
+   "speaker": "A",
+   "text": "So an expensive bet on electric cars has gone bust. The FT says Ford will focus passenger vehicle production in Romania and Spain, where it's discussing a joint venture with the Chinese automaker Geely."
+  },
+  {
+   "speaker": "B",
+   "text": "The Journal says the closure shows bigger turmoil across the global auto industry."
+  },
+  {
+   "speaker": "A",
+   "text": "One more tech company story. Parents in eight states filed a class action lawsuit against Google, alleging it forced dangerous and defective AI products on students through its education tools."
+  },
+  {
+   "speaker": "B",
+   "text": "A class action is one lawsuit filed on behalf of a large group. More than five hundred Google employees also signed a petition calling for educators to get more control over AI in classrooms. Google says it will review the claims."
+  },
+  {
+   "speaker": "A",
+   "text": "And quickly, Netflix has hired two former Warner Bros executives to lead a new film studio, and Lululemon is facing boycott calls in Thailand over comments from its founder Chip Wilson, who hasn't been directly involved in the company since twenty fifteen."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's do industry trends, starting with financials and real estate, because there's a big story. A bank failed."
+  },
+  {
+   "speaker": "B",
+   "text": "United Fidelity Bank, based in Indiana, was shut down by regulators on November twenty seventh. It held five point nine billion dollars in assets. It's the seventh US bank failure this year and the largest since April twenty twenty four."
+  },
+  {
+   "speaker": "A",
+   "text": "The headline is that nearly eighty nine percent of its three point oh six billion dollar loan portfolio was backed by apartment buildings. So it looks like an apartment story."
+  },
+  {
+   "speaker": "B",
+   "text": "But the data says it's more about concentration. The FDIC estimates a one point eight three billion dollar hit to its Deposit Insurance Fund. That's the pool of money that protects depositors."
+  },
+  {
+   "speaker": "A",
+   "text": "The key stat from CRE Daily is that United Fidelity accounted for ninety percent of the increase in troubled apartment loans at US banks, despite holding only zero point four percent of all multifamily bank loans."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, really? So one bank explains almost all of the increase. Without it, the troubled loan rate rose just twenty basis points to one point four three percent in the third quarter."
+  },
+  {
+   "speaker": "A",
+   "text": "So economist Jay Parsons calls it borrower concentration, not sector wide distress. And First Citizens Bank agreed to buy substantially all of United Fidelity's assets and take on four point five billion dollars of deposits and twenty two branches."
+  },
+  {
+   "speaker": "B",
+   "text": "So depositors are protected, and the lesson is, don't put all your eggs in one basket."
+  },
+  {
+   "speaker": "A",
+   "text": "The rest of the real estate picture is mixed. US commercial property pricing hit a record one hundred thirty three dollars a square foot in the third quarter, up seven point eight percent from a year earlier."
+  },
+  {
+   "speaker": "B",
+   "text": "But most of those deals closed before a rate hike landed. Appraisers are poised to raise cap rates in the fourth quarter. A cap rate is a property's annual income divided by its price, so higher cap rates generally mean lower values."
+  },
+  {
+   "speaker": "A",
+   "text": "In apartments, concessions fell in thirty seven of the fifty largest markets in October, to thirteen point one percent of units. And San Francisco's median one bedroom rent jumped twenty six percent from a year ago to four thousand four hundred thirty dollars, which CRE Daily links to the AI boom."
+  },
+  {
+   "speaker": "B",
+   "text": "Also, homebuilders D. R. Horton and Pulte each gained fifteen percent since early October, as investors fled AI stocks. And in industrial space, Tesla leased more than one point two million square feet in Houston."
+  },
+  {
+   "speaker": "A",
+   "text": "Contractors with data center work have a backlog of eleven point five months, versus seven point six months for everyone else. That's a record thirty nine billion dollar gap."
+  },
+  {
+   "speaker": "B",
+   "text": "Now technology. The FT says AI related risks are becoming a reality for financial firms as AI enabled cyber attacks rise. Many believe frontier AI could trigger the next financial crisis, so regulators are being pushed to rewrite their rule books."
+  },
+  {
+   "speaker": "A",
+   "text": "The Economist adds that watermarking AI generated text is getting easier, but tech companies are reluctant to sign on. And it asks whether social media is the new tobacco, given fines and bans."
+  },
+  {
+   "speaker": "B",
+   "text": "Last for industries, policy and health. The Trump administration is expected to propose sweeping new school meal rules this week. Stricter limits on sugar, more protein and whole grains, plus a proposed definition of ultraprocessed foods."
+  },
+  {
+   "speaker": "A",
+   "text": "And in Washington, Democrats voted to keep Chuck Schumer as their leader over challenger Chris Van Hollen, the first contested leadership vote since nineteen ninety four. Also the Supreme Court hears a case about whether Alaska can seize a pilot's plane over a six pack of beer. Business groups are watching because it could limit state fines on companies."
+  },
+  {
+   "speaker": "B",
+   "text": "Yes, a six pack. It's strange but it matters."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the markets table. These levels are from Monday's close, per Morning Brew, published this morning."
+  },
+  {
+   "speaker": "B",
+   "text": "The S and P five hundred closed at seven thousand three hundred forty four point seven three, up zero point six five percent. The Dow finished at fifty thousand eight hundred twenty three point seven three, up zero point one percent. And the Nasdaq hit twenty four thousand four hundred seventy nine point two one, up one point four five percent."
+  },
+  {
+   "speaker": "A",
+   "text": "The ten year Treasury yield was four point nine two three percent, down one basis point. Bitcoin was about fifty nine thousand four hundred sixty two dollars as of six thirty Monday evening, down zero point eight percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Now for the honest part. The newsletters didn't give us Brent oil or gold levels, and I couldn't reach reliable data for prices six months or a year ago, so those cells are marked not available in the email. We don't guess."
+  },
+  {
+   "speaker": "A",
+   "text": "Good policy."
+  },
+  {
+   "speaker": "A",
+   "text": "Time to wrap. Three takeaways. One, Warren Buffett has died at ninety six, and his legacy is patient investing."
+  },
+  {
+   "speaker": "B",
+   "text": "Two, Jensen Huang started his Washington week, with a public Senate hearing Thursday. And Anthropic delayed its next model while OpenAI struggles to raise cash."
+  },
+  {
+   "speaker": "A",
+   "text": "Three, a bank failure that looked like an apartment problem is really a concentration problem, and Ford is leaving Germany."
+  },
+  {
+   "speaker": "B",
+   "text": "What to watch tomorrow. Nvidia's legal chief meets House committees, Salesforce, Snowflake and Macy's report earnings Wednesday, and Friday brings the jobs report and the World Economic Forum board vote on Lagarde."
+  },
+  {
+   "speaker": "A",
+   "text": "That's Nightly Brief. Thanks for listening, I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Go get some sleep. Goodnight."
+  }
+ ]
+}
