@@ -1,0 +1,353 @@
+{
+ "id": "2026-12-02",
+ "title": "Nightly Brief - Wed, Dec 2",
+ "date": "Wed, Dec 2",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 6
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 21
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 35
+  },
+  {
+   "title": "Companies",
+   "i": 49
+  },
+  {
+   "title": "Industry Trends",
+   "i": 60
+  },
+  {
+   "title": "Markets",
+   "i": 68
+  },
+  {
+   "title": "Wrap-up",
+   "i": 71
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "A Baltimore ballpark neighborhood is about to get a three billion dollar glow-up, a giant chipmaker is explaining itself to Congress, and the whole country might be shrinking. Hold on to your coffee."
+  },
+  {
+   "speaker": "B",
+   "text": "Shrinking? Like, the population? Maya, that has not happened in over a hundred years."
+  },
+  {
+   "speaker": "A",
+   "text": "Exactly. Welcome to the Nightly Brief, I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. It's Wednesday, December second, and we read tonight's newsletters so you don't have to."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, macro and rates, with a ten year Treasury yield that is eye-popping. Then energy and geopolitics, including a fuel plan that fell apart. Then deals, companies, industry trends, and a quick lap around the markets."
+  },
+  {
+   "speaker": "B",
+   "text": "And we're skipping stories we already told you last night, so if you want the Buffett obituary or the Ford factory news, check yesterday's episode. We'll only cover what's new."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with the number that made me do a double take. The ten year Treasury yield closed yesterday at about five point oh five percent, and it jumped thirteen basis points on the day, according to Morning Brew."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, two terms. A Treasury is a loan you make to the US government. The yield is the interest rate you earn for lending. And a basis point is one hundredth of one percent, so thirteen basis points is point one three of a percentage point."
+  },
+  {
+   "speaker": "A",
+   "text": "Which sounds tiny, but for bonds that's a big one day move."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. And here's why you should care. The ten year yield is the benchmark that mortgage rates, car loans and company borrowing costs follow. When it goes up, borrowing gets pricier for everybody."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times had it at about five point oh six four this morning, so it's hanging out right around there. And it's not just America. The British ten year is above five point two seven, Germany's is about three point three five, and Japan's is around two point seven."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, really? Japan at two point seven? For years Japan's yield was basically zero. That's a wild shift. Higher yields around the world mean governments pay more to borrow and everyone's mortgage math gets harder."
+  },
+  {
+   "speaker": "A",
+   "text": "Speaking of math getting harder, here's a big stock market call. BlackRock, the world's largest asset manager, raised its outlook on US stocks for twenty twenty seven. Its argument is that the recent sell-off and the prospect of wider AI adoption made stocks more appealing."
+  },
+  {
+   "speaker": "B",
+   "text": "Think of it like a sale at your favorite store. A pullback can make prices more attractive. Of course, it's a forecast, not a promise."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the part that really stood out to me. Morning Brew flagged a report from the Brookings Institution and the American Enterprise Institute saying the US population could shrink this year for the first time in more than a century."
+  },
+  {
+   "speaker": "B",
+   "text": "The reason is net migration, which is people moving in minus people moving out. They estimate it fell somewhere between negative three hundred forty thousand and negative eight hundred ninety thousand people in twenty twenty six. If it lands in the higher half of that range, births can't make up the difference."
+  },
+  {
+   "speaker": "A",
+   "text": "The only earlier drop in history was in nineteen eighteen, with World War One and the Spanish flu. And the economists say fewer working age people could shave about point one six to point two one of a percentage point off this year's growth."
+  },
+  {
+   "speaker": "B",
+   "text": "That matters because an aging country with a shrinking workforce has to support more retirees on Social Security and Medicare with fewer workers. It feeds the debt worries too."
+  },
+  {
+   "speaker": "A",
+   "text": "One more policy item. Chuck Schumer won the vote to be the Senate's Democratic leader, thirty eight to twelve, over Chris Van Hollen. The Wall Street Journal says Democrats are rallying around what they call economic populism."
+  },
+  {
+   "speaker": "B",
+   "text": "Populism here just means policies aimed at everyday households, like reversing cuts to Medicaid and food aid and restoring health insurance subsidies. Progressives want to go further. But Democrats don't take control of Congress until January, and President Trump still holds a veto."
+  },
+  {
+   "speaker": "A",
+   "text": "And on deck: the big event is tomorrow, when Nvidia's chief executive Jensen Huang testifies publicly to the Senate Banking Committee. Our newsletters didn't list other major data releases or earnings for the next day, so that's the one to watch."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, energy. The Financial Times reports that President Trump's plan to ease a domestic fuel price crisis by importing previously sanctioned Russian energy has collapsed."
+  },
+  {
+   "speaker": "B",
+   "text": "The plan was to bring in Russian diesel. But the last tanker of the fleet meant to deliver it turned away from the American coast. So that idea is dead, at least for now."
+  },
+  {
+   "speaker": "A",
+   "text": "And that comes while Brent crude, the global oil benchmark, was up about one point four percent this morning at around ninety six dollars a barrel. US crude, called West Texas Intermediate, was near eighty seven dollars and fifty cents."
+  },
+  {
+   "speaker": "B",
+   "text": "Diesel matters because it runs trucks, trains and farm equipment. When it gets expensive, the price of nearly everything on a shelf creeps up. The Economist's figure of the day fits: frozen turkey prices are up about ten percent this year in American grocery stores."
+  },
+  {
+   "speaker": "A",
+   "text": "Ouch, just in time for the holidays. And here's the Wall Street Journal's number of the day: forty percent."
+  },
+  {
+   "speaker": "B",
+   "text": "That's how much ExxonMobil boosted capacity at its Beaumont, Texas refinery after a two billion dollar expansion. It can now handle more than six hundred thousand barrels a day, making it Exxon's biggest, and Exxon is squeezing out more diesel because wars are disrupting fuel production in Russia and the Middle East."
+  },
+  {
+   "speaker": "A",
+   "text": "On the war itself, the Economist says at least seventeen people were killed in Ukraine by Russian missiles and drones, while the Trump administration keeps slowing deliveries of Patriot interceptors. Those are the missiles that shoot down incoming missiles."
+  },
+  {
+   "speaker": "B",
+   "text": "The US secretary of state, Marco Rubio, warned that the war risks metastasizing into other countries. The FT also reported on the sinking of a Russian corvette, which is a small warship, off Libya. It shows a hidden shadow war."
+  },
+  {
+   "speaker": "A",
+   "text": "And Democrats, soon to run Congress, are exploring ways to constrain the president and bolster Ukraine. The Economist's advice is to expect bills, investigations and setbacks."
+  },
+  {
+   "speaker": "B",
+   "text": "Meanwhile in Asia, Kim Jong Un visited Beijing for his first official state visit to China, meeting President Xi Jinping. The Economist says he wants China's blessing for his nuclear weapons and is in no rush to meet Trump again."
+  },
+  {
+   "speaker": "A",
+   "text": "And speaking of China, Beijing hit back at a US business advisory, calling it an attempt at maliciously smearing the country. That's as the two sides head toward a deadline on extending their trade truce."
+  },
+  {
+   "speaker": "B",
+   "text": "A trade truce is just an agreement to pause new tariffs and retaliation. If it lapses, import costs could jump. So watch that deadline."
+  },
+  {
+   "speaker": "A",
+   "text": "Two more world stories. In Israel, centrist opposition leader Gadi Eisenkot says he reached a coalition deal for a government without Prime Minister Netanyahu. And in Spain, the FT says the country's rightward shift will please most businesses, though some worry about a harsh immigration crackdown."
+  },
+  {
+   "speaker": "B",
+   "text": "Plus in China, the Economist's Buttonwood column says leaders put too much faith in the stock market because they see share prices as a test of their performance legitimacy. Basically, they treat stocks like a report card for the government."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for deals. First, the one I promised in the intro. David Rubenstein, the billionaire who owns the Baltimore Orioles, and developer Seregh reached a deal with the city to turn the area around the ballpark into a three billion dollar master-planned neighborhood."
+  },
+  {
+   "speaker": "B",
+   "text": "It'll include housing, hotels, retail, offices and entertainment, on land where the convention center sits, and the convention center gets rebuilt nearby. The Journal says it's one of the five priciest commercial real estate projects tied to a US stadium."
+  },
+  {
+   "speaker": "A",
+   "text": "CRE Daily adds that it's unlocked by a thirty year lease that frees roughly six hundred million dollars in state development funds."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, a deal with a plot twist. Cardone Capital bought a fifteen hundred unit Florida apartment portfolio from Blackstone for a record four hundred eighty million dollars, and the price included one thousand bitcoin, worth about fifty eight point eight million dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "Paying for real estate partly in bitcoin. Okay, that's new."
+  },
+  {
+   "speaker": "B",
+   "text": "Also in healthcare property, a company called Chiron will sell a one point two billion dollar, four point six million square foot medical office portfolio and put the money into Nashville senior housing."
+  },
+  {
+   "speaker": "A",
+   "text": "And Madison Capital is renovating a three hundred sixty two thousand square foot San Francisco office tower that it bought for about ninety million dollars, roughly a quarter of the four hundred million paid back in twenty nineteen."
+  },
+  {
+   "speaker": "B",
+   "text": "That's what a deep discount looks like. Offices in some cities are worth way less than before the pandemic."
+  },
+  {
+   "speaker": "A",
+   "text": "In warehouses, Blackstone's Link Logistics sold an Amazon last-mile warehouse near Fort Lauderdale for fifty five point nine million dollars, up from the thirty nine point seven million it paid. Last-mile just means the final stop before a package hits your door."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the sobering side of capital markets: loans. A report from CRED iQ says bank apartment loan delinquencies hit the highest level since twenty thirteen. The rate rose from one point four one percent to one point seven four percent in the third quarter, and delinquent balances hit eleven point seven billion dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "And delinquent just means borrowers are behind on payments. Foreclosed apartment assets tripled in two years to four hundred twenty one million dollars. Smaller banks, those with one to ten billion dollars in assets, saw their rate jump from one point oh five to two point six nine percent in three months, and the Midwest drove about seventy four percent of the increase."
+  },
+  {
+   "speaker": "B",
+   "text": "The Wall Street Journal ties this to something called negative leverage. Normally, borrowing lets you earn more than your debt costs. With negative leverage, the debt costs more than the building's rental income. At least one hundred thirty nine billion dollars of apartment loans maturing through twenty thirty are in that spot, according to Yardi Matrix."
+  },
+  {
+   "speaker": "A",
+   "text": "And there's a December cliff too: four point eight eight billion dollars of commercial mortgage backed securities hit a hard maturity this month, and two point eight six billion can't refinance at today's rates without about eight hundred twenty nine million in fresh cash."
+  },
+  {
+   "speaker": "B",
+   "text": "A refinance is swapping an old loan for a new one. When rates are higher, the new loan is bigger relative to what the building can support, so owners have to write a check. That's the pinch."
+  },
+  {
+   "speaker": "A",
+   "text": "Now companies, starting with the big one. Nvidia. The Financial Times says US stock futures fell this morning after Jensen Huang's admission, in congressional testimony, that Nvidia chips had been smuggled into China."
+  },
+  {
+   "speaker": "B",
+   "text": "Morning Brew adds that in his prepared remarks Huang said he doesn't believe he ever gave sensitive information to Alice Huang, a former Megaspeed executive that US officials believe is a Chinese intelligence asset. He also said he believes neither he nor Nvidia broke any laws."
+  },
+  {
+   "speaker": "A",
+   "text": "Then the Journal reports Commerce Secretary Howard Lutnick faces bipartisan backlash. He's set to brief senators behind closed doors, under oath, on December seventeenth about delayed chip export restrictions, and lawmakers want public answers."
+  },
+  {
+   "speaker": "B",
+   "text": "Export restrictions are rules limiting which advanced chips can be sold overseas. Lawmakers worry the delay let sensitive technology slip out."
+  },
+  {
+   "speaker": "A",
+   "text": "Yet the chip world still had a good day. Cerebras, which makes AI chips, soared more than seventeen percent to about one hundred sixteen dollars and seventy seven cents after a partnership with Nvidia."
+  },
+  {
+   "speaker": "B",
+   "text": "And another big stock mover: Bloom Energy. It jumped eighteen percent Monday and eighteen again yesterday after Bloomberg reported it will deliver up to four point three gigawatts of power to SpaceX's giant AI data center in Texas. That's more than four nuclear reactors' worth."
+  },
+  {
+   "speaker": "A",
+   "text": "Bloom makes fuel cells that turn natural gas into electricity without burning it. Its stock has more than doubled this year, but analysts note it has to ramp production quickly to justify the valuation."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, the Financial Times says Palantir chief Alex Karp is among a tiny group of wealthy foreigners using a Liechtenstein tax regime that raised a record seventeen point three million dollars last year, and lawmakers are scrutinizing the scheme."
+  },
+  {
+   "speaker": "A",
+   "text": "Plus in the legal world, the FT says Weil Gotshal, once among Wall Street's most prestigious law firms, collapsed after an exodus of partners and a failed merger, putting hundreds of jobs at risk. And the Journal reports Cahill Gordon is the latest storied firm fighting for its future."
+  },
+  {
+   "speaker": "B",
+   "text": "Two more quick ones. Flock Safety laid off twenty eight percent of its staff, and Disney finished merging Disney Plus and Hulu into a single streaming app."
+  },
+  {
+   "speaker": "A",
+   "text": "And a sweet footnote on Warren Buffett. Tributes poured in. Jamie Dimon called him the best of American capitalism, Bill Gates called him a cherished friend, mentor and father figure, and the Economist said he never lost his head and gave billions away."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends, starting with tech and AI. The big theme is that AI chip stocks are bouncing back even as policymakers scrutinize them, which we just covered."
+  },
+  {
+   "speaker": "B",
+   "text": "In energy, we covered Bloom and Exxon. In real estate, there's much more. CRE Daily says the United States has seen two point four five trillion dollars of announced investment across thirty six states, led by AI data centers and semiconductor projects."
+  },
+  {
+   "speaker": "A",
+   "text": "Related: Louisiana is backing Meta's fifty billion dollar plus data center campus with a twenty year sales tax break, even as other states move to repeal such incentives."
+  },
+  {
+   "speaker": "B",
+   "text": "In office space, trophy buildings keep winning. National office vacancy is eighteen point two percent, versus just one point nine percent for the best Midtown Manhattan towers. And in Houston, trophy space is near eleven point seven percent vacant versus twenty four point nine for Class B."
+  },
+  {
+   "speaker": "A",
+   "text": "In industrials, the ports of Los Angeles and Long Beach moved two point nine eight million import containers in the third quarter, up six point two percent from a year ago, a record that lifted Southern California logistics jobs."
+  },
+  {
+   "speaker": "B",
+   "text": "And for industrial real estate, cap rates converged at six point nine percent. A cap rate is a building's annual income divided by its price, so it's like a yield. When big and small portfolios yield the same, the premium for scale disappears."
+  },
+  {
+   "speaker": "A",
+   "text": "In hospitality, hotel revenue per available room is forecast to rise two point two percent in twenty twenty seven, a slowdown from this year. And in retail, eleven percent of New York City storefronts were empty between July and September."
+  },
+  {
+   "speaker": "B",
+   "text": "And one health-adjacent note: the Economist says the world's biggest snack company is wrestling with the Ozempic revolution, which tells you how much weight loss drugs are changing food."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, the markets lap. Remember, these are from yesterday's close unless we say otherwise. The S and P five hundred closed at seven thousand four hundred four, up point eight one percent. The Nasdaq composite closed near twenty four thousand eight hundred, up one point three one percent. The Dow was at about fifty thousand nine hundred thirty five, up point two two percent."
+  },
+  {
+   "speaker": "B",
+   "text": "The ten year yield was five point oh five four percent, up thirteen basis points. Bitcoin was around sixty thousand one hundred eighty dollars as of four thirty Eastern, up about two percent. Brent crude was near ninety six dollars this morning and gold on the Comex was about three thousand five hundred ninety two dollars, down about a fifth of a percent."
+  },
+  {
+   "speaker": "A",
+   "text": "One caution. The newsletters didn't give us reliable numbers from six months or a year ago, so we're not comparing today's levels with the past tonight. We'd rather say nothing than guess."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the recap. Three things. One: bond yields are high around the world, with the US ten year above five percent, and that makes borrowing more expensive."
+  },
+  {
+   "speaker": "B",
+   "text": "Two: chips and politics collide. Nvidia's chief testifies tomorrow, and Commerce Secretary Lutnick briefs senators on December seventeenth."
+  },
+  {
+   "speaker": "A",
+   "text": "Three: real estate stress is real, with apartment loan delinquencies at a thirteen year high, even as megaprojects like the Orioles district move forward."
+  },
+  {
+   "speaker": "B",
+   "text": "What to watch tomorrow: Jensen Huang's Senate Banking hearing, the next move in oil after that collapsed Russian fuel plan, and whether the US China trade truce deadline gets extended."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the Nightly Brief. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Get some sleep, and we'll see you tomorrow night."
+  }
+ ]
+}
