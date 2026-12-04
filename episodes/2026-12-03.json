@@ -1,0 +1,325 @@
+{
+ "id": "2026-12-03",
+ "title": "Nightly Brief - Thu, Dec 3",
+ "date": "Thu, Dec 3",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 7
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 18
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 26
+  },
+  {
+   "title": "Companies",
+   "i": 35
+  },
+  {
+   "title": "Industry Trends",
+   "i": 51
+  },
+  {
+   "title": "Markets",
+   "i": 62
+  },
+  {
+   "title": "Wrap-up",
+   "i": 65
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "A chief executive walks into the United States Senate, admits something he used to deny, and the next day the entire encryption system of the internet gets a very public warning label. Thursday was a wild one."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, those two things are connected? Because the way you said that, I assumed it was two separate stories."
+  },
+  {
+   "speaker": "A",
+   "text": "Oh, they are separate, but they landed back to back, and the same theme runs through both: artificial intelligence is making powerful people very nervous. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Welcome to the Nightly Brief podcast, the companion to tonight's email, where we take the day's business and money news and make it actually make sense."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, macro and rates, where the ten-year Treasury yield is still hanging out above five percent. Then energy, commodities and geopolitics, with a Russia story that is genuinely bizarre."
+  },
+  {
+   "speaker": "B",
+   "text": "Then deals, including a chocolate company buying a protein bar maker, and a data center lease that is eighteen years long. After that, companies: Nvidia's tough day in Washington, Tesla tearing up its own car business, and a big Ford recall."
+  },
+  {
+   "speaker": "A",
+   "text": "Then industry trends, including a new permitting law, and why Bitcoin got scared of artificial intelligence. We finish with a quick walk through the markets table, a three point recap, and what to watch tomorrow. Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "We start with the bond market, because it keeps being the loudest thing in the room. The ten-year Treasury yield sat around five point oh six percent in the Financial Times morning snapshot, and Morning Brew had it at five point oh seven six percent at the close, up about two basis points."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, two terms to unpack. A Treasury yield is basically the interest rate the United States government pays when it borrows money for ten years. When investors want less of those bonds, the price falls and the yield rises."
+  },
+  {
+   "speaker": "A",
+   "text": "And a basis point is one hundredth of a percentage point. So two basis points is a tiny nudge, point zero two percent. Traders use basis points because in bond land, tiny moves matter."
+  },
+  {
+   "speaker": "B",
+   "text": "Why should a regular person care? Because the ten-year yield is the anchor for a lot of everyday borrowing. Mortgage rates, car loans, even what businesses pay to fund new buildings tend to move with it. When it sits above five percent, borrowing stays expensive for everybody."
+  },
+  {
+   "speaker": "A",
+   "text": "And it's not just America. The Financial Times snapshot showed the British ten-year at about five point two two five percent, Japan's at two point seven four two, and Germany's, the Bund, at three point three oh one."
+  },
+  {
+   "speaker": "B",
+   "text": "So here's the wait, really moment. Japan's ten-year yield at nearly two point seven percent would have sounded absurd a few years ago. For decades Japan basically had zero."
+  },
+  {
+   "speaker": "A",
+   "text": "Right, so the whole world is repricing the cost of money at once. Last night we told you yields were up globally, and this is the same story continuing, which is why we are keeping it short and moving on to what is new."
+  },
+  {
+   "speaker": "B",
+   "text": "There was one more rates and real estate crossover. A real estate newsletter called CRE Daily said an index from the brokerage JLL, measuring how aggressively buyers are bidding on commercial properties, hit a three month low in October. Buyers trimmed their offers because of those higher bond yields."
+  },
+  {
+   "speaker": "A",
+   "text": "And the other side of that coin is credit. Trepp, a research firm that tracks commercial mortgage bonds, said its delinquency rate for those bonds fell fourteen basis points to seven point seven three percent in November. That is the second straight monthly drop."
+  },
+  {
+   "speaker": "B",
+   "text": "Delinquency just means borrowers are behind on their payments. So the picture is mixed: older office loans are getting fixed, but new problem loans are popping up in Manhattan and Chicago."
+  },
+  {
+   "speaker": "A",
+   "text": "On deck: Commerce Secretary Howard Lutnick is scheduled to brief lawmakers on December seventeenth about the Nvidia chip export scandal. Tesla also holds its annual shareholder meeting today at its factory in Austin, Texas, according to the Financial Times. We will watch both."
+  },
+  {
+   "speaker": "A",
+   "text": "Now to energy, commodities and geopolitics, and today it is mostly geopolitics. Secretary of State Marco Rubio reportedly told top NATO diplomats behind closed doors that Russia is not serious about negotiating an end to the war in Ukraine."
+  },
+  {
+   "speaker": "B",
+   "text": "The Wall Street Journal says that contrasts with what Trump's envoys Steve Witkoff and Jared Kushner believe, which is that Vladimir Putin wants a permanent peace deal. And President Trump himself has said Putin wants to find an end to the war."
+  },
+  {
+   "speaker": "A",
+   "text": "So inside the same administration you have two readings of the same man. Why does that matter for markets? Because a real peace deal or a collapse of talks can move energy prices, defense stocks and European economies all at once."
+  },
+  {
+   "speaker": "B",
+   "text": "Then comes the weird part. Moscow accused the United Kingdom and France of planning to take over Kaliningrad, a small Russian exclave wedged between Poland and Lithuania. The Kremlin cited what looks like a fabricated transcript of a call between French President Emmanuel Macron and British Prime Minister Andy Burnham."
+  },
+  {
+   "speaker": "A",
+   "text": "Britain and France say that call never happened. The Kremlin spokesman went as far as suggesting a siege would trigger Russia's nuclear arsenal. Kremlin watchers think it is aimed at weakening Western support for Ukraine and rallying Russians behind the war."
+  },
+  {
+   "speaker": "B",
+   "text": "An exclave, by the way, is a piece of a country that is physically separated from the rest of it. Think of it like an island of Russia surrounded by other countries."
+  },
+  {
+   "speaker": "A",
+   "text": "On commodities, the Financial Times morning snapshot had Brent crude, the global oil benchmark, down one point five two percent at ninety three dollars and eighty eight cents a barrel. American crude, called West Texas Intermediate, was down about the same, at eighty five sixty five."
+  },
+  {
+   "speaker": "B",
+   "text": "And gold jumped two point two eight percent to three thousand seven hundred thirty five dollars an ounce. Gold tends to rise when investors want a safe place to park money, so that is a little nervous energy showing up in the numbers."
+  },
+  {
+   "speaker": "A",
+   "text": "On to deals. Hershey struck a two point eight billion dollar deal for the protein bar maker Built, according to the Wall Street Journal. That is a candy giant moving into a snack aisle where people are buying protein instead of sugar."
+  },
+  {
+   "speaker": "B",
+   "text": "It is the classic playbook: when your core business is chocolate and the world is trending toward protein, you buy your way into where the customers are going. We only have the headline from the newsletter, so we will not guess at the details."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, a big one in data centers. Bisnow reports, via CRE Daily, that Hut 8 signed a seven point two billion dollar, eighteen year lease for a two hundred megawatt artificial intelligence facility. That pushes its total contracted leases up twenty six percent to thirty five point four billion dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "A megawatt is a unit of power, a million watts, and data centers are measured by how much electricity they use. Two hundred megawatts is roughly the power appetite of a small city. And the lease is triple net, which means the tenant pays the property taxes, insurance and maintenance, so the landlord's income is very predictable."
+  },
+  {
+   "speaker": "A",
+   "text": "Also in the data center world, Blackstone's Digital Infrastructure Trust plans a seven hundred twenty million dollar commercial mortgage backed security, a CMBS, to help fund its majority stake in Amazon leased data centers."
+  },
+  {
+   "speaker": "B",
+   "text": "A CMBS bundles commercial property loans into a bond that investors can buy. The interesting part is the borrower: debt backed by giant tech companies' leases is moving into a market that used to be about office towers and shopping malls."
+  },
+  {
+   "speaker": "A",
+   "text": "And in sports and real estate, Dallas advanced plans for a three point two billion dollar basketball arena and entertainment district to keep the Mavericks in the city, per Morning Brew."
+  },
+  {
+   "speaker": "B",
+   "text": "Also, the Journal notes the Academy of Motion Picture Arts and Sciences is taking roughly a sixty million dollar annual pay cut to move the Oscars to YouTube in twenty twenty nine. YouTube pays an average of eighty three million dollars a year, versus nearly one hundred forty nine million expected from Disney in twenty twenty eight."
+  },
+  {
+   "speaker": "A",
+   "text": "They are betting on a younger audience and new revenue from sponsorships and naming rights. That is a trade of cash now for reach later, which is a very startup way to think about an awards show."
+  },
+  {
+   "speaker": "A",
+   "text": "Now, companies, and we have to start with Nvidia. Chief executive Jensen Huang spent more than three hours in a Senate hearing, and the Wall Street Journal describes him as muted and shaken."
+  },
+  {
+   "speaker": "B",
+   "text": "The headline moment: he acknowledged under oath that chips are being smuggled into China, which is a departure from past denials. He still insisted Nvidia follows American export control laws."
+  },
+  {
+   "speaker": "A",
+   "text": "Export controls are rules limiting which advanced chips can be sold to certain countries. And then the personal part. He also revealed that his affair with a former executive of a company called Megaspeed continued after Nvidia placed that company on a no sell list."
+  },
+  {
+   "speaker": "B",
+   "text": "Senators from both parties also pressed him on his relationship with President Trump and his compliance with security clearance requirements. The Economist's take is that his testimony will not get Congress off his back."
+  },
+  {
+   "speaker": "A",
+   "text": "This follows a surprise appearance at Nvidia's own conference earlier in the week, where he joked that he missed Nvidia for two weeks. The Financial Times also noted that the company's general counsel was grilled for ten hours by lawmakers."
+  },
+  {
+   "speaker": "B",
+   "text": "Why it matters for you: Nvidia is one of the biggest stocks in the market, so if you own an index fund, you probably own it. Political risk around the company is portfolio risk."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, Tesla. The Wall Street Journal says Tesla is tearing up its own car business to make way for the Cybercab, its driverless taxi. It is remaking service and delivery centers in Texas and Florida to repair and charge Cybercabs, which shifts work away from existing customers."
+  },
+  {
+   "speaker": "B",
+   "text": "It already ended production of the Model S and Model X, and plans to stop making the Cybertruck next year to free up room. That is a company deliberately shrinking products people can buy today for a robotaxi bet."
+  },
+  {
+   "speaker": "A",
+   "text": "Ford, meanwhile, is recalling more than seven hundred thousand cars. Bronco models from twenty twenty one through twenty twenty four and Escape models from twenty twenty through twenty twenty two have a cracked exhaust part that can leak carbon monoxide into the cabin, possibly involved in two deaths this year."
+  },
+  {
+   "speaker": "B",
+   "text": "Ford shares fell, and one analyst estimates the recall could cost between three hundred and five hundred million dollars in the fourth quarter. If you own one, do not idle it in a closed garage."
+  },
+  {
+   "speaker": "A",
+   "text": "Retail now. Macy's dropped fifteen point three eight percent, to twenty dollars and ninety seven cents, after its guidance disappointed Wall Street, even though it reported its sixth straight quarter of rising comparable sales."
+  },
+  {
+   "speaker": "B",
+   "text": "Guidance is a company's own forecast for the future. Investors care more about where you are going than where you have been, so a so-so forecast can sink a stock even after good results."
+  },
+  {
+   "speaker": "A",
+   "text": "Also, Salesforce fell in after hours trading on Wednesday because investors were disappointed in its sales forecast. And Meta released the Muse Charm, a two hundred ninety nine dollar gadget that is a physical body for its Muse artificial intelligence agent."
+  },
+  {
+   "speaker": "B",
+   "text": "Bloomberg's Mark Gurman thinks it hints at a future of devices replacing smartphones, but the free app can already do nearly everything the gadget does. OpenAI reportedly plans a competing device next year."
+  },
+  {
+   "speaker": "A",
+   "text": "And Warren Buffett's legacy: the Financial Times says his family foundations will need to spend at least eight billion dollars a year on good causes to avoid negative tax consequences, after he left them Berkshire Hathaway shares worth one hundred sixty three billion dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "That is a lot of giving. Separately, the Financial Times says the Transportation Secretary, Sean Duffy, blamed defense contractor L3Harris for last month's nationwide flight grounding, saying its technicians misconfigured a router."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's talk industries, starting with energy and infrastructure. Congress passed the Bipartisan American Affordability and Jobs Act, called BAAJA, which speeds federal permits for things like data centers, gas pipelines, wind turbines, solar panels and power lines."
+  },
+  {
+   "speaker": "B",
+   "text": "The House vote was two hundred forty nine to one hundred seventy six, after the Senate passed it sixty two to thirty three. It sets a one hundred fifty day deadline for legal challenges and narrows environmental reviews, which developers have wanted for years."
+  },
+  {
+   "speaker": "A",
+   "text": "Environmental groups worry it makes it harder for communities to push back on polluting projects. And data centers get a catch: large operators must pay more for electricity and cover grid upgrade costs, which could raise an estimated thirty five to one hundred sixty five billion dollars over ten years."
+  },
+  {
+   "speaker": "B",
+   "text": "The White House Council of Economic Advisers says household electric bills could fall by one hundred seventy eight to two hundred fifty one dollars a year. That claim is the administration's estimate, so treat it as such."
+  },
+  {
+   "speaker": "A",
+   "text": "For real estate, CRE Daily says US data center construction hit a one hundred five point two billion dollar annualized pace in October. That is up ninety four percent from a year ago and the first time above one hundred billion, while all other construction rose only one point four percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Think about that. One type of building is booming while everything else is flat. That is the artificial intelligence build out showing up in concrete."
+  },
+  {
+   "speaker": "A",
+   "text": "Now tech and finance together. The Financial Times reports Apple, Google, Anthropic, OpenAI, Amazon, Microsoft, Oracle and Cloudflare issued an unprecedented joint call for rapid adoption of post quantum cryptography, after a warning from the National Security Agency."
+  },
+  {
+   "speaker": "B",
+   "text": "Encryption is the math that scrambles your data so only the right person can read it. Quantum computers could one day break some of that math. The scary part here is that recent artificial intelligence breakthroughs may find shortcuts even sooner."
+  },
+  {
+   "speaker": "A",
+   "text": "And markets noticed. The Wall Street Journal says Bitcoin tumbled as much as fifteen percent before paring losses, on fears that AI could crack the encryption behind digital currencies. Morning Brew had Bitcoin down just point nine percent at six p.m. Eastern, so the worst of the move was clearly temporary."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times also flags that regulators are worried about private equity firms putting American retirees' insurance savings into high stakes bets. Private equity means investment firms that buy companies or assets with pooled money, and here they own insurers."
+  },
+  {
+   "speaker": "A",
+   "text": "That is a theme to watch: your retirement annuity might be invested in places you would not choose."
+  },
+  {
+   "speaker": "A",
+   "text": "Quick markets walk. The S and P five hundred closed at seven thousand four hundred one, down point oh four percent. The Dow rose point six three percent to fifty one thousand two hundred fifty seven, its longest winning streak since May twenty twenty five."
+  },
+  {
+   "speaker": "B",
+   "text": "The Nasdaq composite fell point four five percent to twenty four thousand six eighty nine as investors rotated out of tech. The ten-year yield was five point oh seven six percent, Bitcoin about fifty nine thousand two hundred sixty nine dollars, Brent ninety three eighty eight, and gold thirty seven thirty five."
+  },
+  {
+   "speaker": "A",
+   "text": "One honest note: the numbers from six months and a year ago in tonight's email are marked not available, because we could not reach reliable data sources. We will not guess."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the three point recap. One: Jensen Huang admitted chips are being smuggled into China, and the Nvidia story is now squarely a political one."
+  },
+  {
+   "speaker": "B",
+   "text": "Two: Congress passed a big permitting law that should speed up data centers, pipelines and power lines, even as environmental groups push back. And three: yields stayed above five percent worldwide, keeping borrowing costs high and deal making cautious."
+  },
+  {
+   "speaker": "A",
+   "text": "What to watch tomorrow: whether Tesla's shareholder meeting says more about Cybercabs, how Bitcoin trades after the encryption scare, and the countdown to Lutnick's December seventeenth briefing."
+  },
+  {
+   "speaker": "B",
+   "text": "That is the Nightly Brief podcast. Read the email for the links, and we will be back tomorrow night."
+  },
+  {
+   "speaker": "A",
+   "text": "Thanks for listening, and good night."
+  }
+ ]
+}
