@@ -1,0 +1,521 @@
+{
+ "id": "2026-12-04",
+ "title": "Nightly Brief - Fri, Dec 4",
+ "date": "Fri, Dec 4",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 7
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 37
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 49
+  },
+  {
+   "title": "Companies",
+   "i": 73
+  },
+  {
+   "title": "Industry Trends",
+   "i": 87
+  },
+  {
+   "title": "Markets",
+   "i": 105
+  },
+  {
+   "title": "Wrap-up",
+   "i": 112
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "The United States lost jobs in November. Six thousand of them. And yet the unemployment rate went down. Theo, how is that even possible?"
+  },
+  {
+   "speaker": "B",
+   "text": "Welcome to the show where numbers do not always agree with each other, Maya. And that is just one of tonight's puzzles."
+  },
+  {
+   "speaker": "A",
+   "text": "I'm Maya, and this is the Nightly Brief, your Friday night rundown of the money, markets and news that matter."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Tonight we have a chip giant that missed a very serious deadline, a stock market that had a rough day, and a bitcoin slide that will not quit."
+  },
+  {
+   "speaker": "A",
+   "text": "Plus a possible mega merger between two Elon Musk companies, and a surprising stat about apartments."
+  },
+  {
+   "speaker": "B",
+   "text": "Here's tonight's lineup. First, the economy and interest rates. Then energy, commodities and world events. Then deals and big money moves. Then companies, then a tour of the industries, and finally the markets scoreboard."
+  },
+  {
+   "speaker": "A",
+   "text": "Grab a snack. Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "Starting with that jobs number. The Labor Department said the economy lost six thousand jobs in November. That is the first monthly loss since July."
+  },
+  {
+   "speaker": "B",
+   "text": "But here's the twist. The unemployment rate actually fell, from four point one percent to four percent. The Wall Street Journal's take is that the country doesn't need to create nearly as many jobs as it used to."
+  },
+  {
+   "speaker": "A",
+   "text": "Wait, why not?"
+  },
+  {
+   "speaker": "B",
+   "text": "Think of a bathtub. Jobs are the water going in. But if fewer new people are joining the workforce, you don't need as much water to keep the tub level. So a small loss in jobs can still leave the unemployment rate flat or even lower."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, so it's less scary than it sounds, but it's still a loss."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. It's a cooling signal, not a crash signal."
+  },
+  {
+   "speaker": "A",
+   "text": "And that matters because the Federal Reserve meets next week, December eighth and ninth. It's their last meeting of the year."
+  },
+  {
+   "speaker": "B",
+   "text": "The Fed is the central bank. Its main tool is the federal funds rate, which is the interest rate banks charge each other for overnight loans. It ripples out to what you pay on credit cards, car loans and mortgages."
+  },
+  {
+   "speaker": "A",
+   "text": "And the president is already weighing in. He said Fed Chair Kevin Warsh gave him a very nice phone call."
+  },
+  {
+   "speaker": "B",
+   "text": "According to Morning Brew, President Trump said Warsh told him he had never seen an economy like this. Then Trump added, quote, the bad part is he'll say now we have to raise interest rates."
+  },
+  {
+   "speaker": "A",
+   "text": "So the president is basically saying, my own Fed chair might hike. Awkward."
+  },
+  {
+   "speaker": "B",
+   "text": "Very. And remember, rates are already high. The ten year Treasury yield was about five point oh six percent early this morning, down a hair, about one point two basis points."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, define those for us. Yield, and basis point."
+  },
+  {
+   "speaker": "B",
+   "text": "A Treasury is a loan you make to the government. The yield is the interest rate you earn for lending. A basis point is one hundredth of a percentage point. So one point two basis points is a tiny nudge."
+  },
+  {
+   "speaker": "A",
+   "text": "And why should a regular person care about a number above five percent on the ten year?"
+  },
+  {
+   "speaker": "B",
+   "text": "Because it's the benchmark for lots of borrowing costs, including mortgage rates. When the government pays more to borrow, you usually do too."
+  },
+  {
+   "speaker": "A",
+   "text": "Now let's take a trip overseas. India's central bank raised its key lending rate by half a percentage point."
+  },
+  {
+   "speaker": "B",
+   "text": "That is bigger than economists expected, and it's the biggest hike in four years. It's also the second one in a row. They raised by a quarter point in October."
+  },
+  {
+   "speaker": "A",
+   "text": "Why hike when the economy is strong?"
+  },
+  {
+   "speaker": "B",
+   "text": "To fight inflation, which is prices rising across the economy. Raising rates makes borrowing more expensive, which cools spending. The Financial Times notes that the rupee has been rebounding too, so they have room to act."
+  },
+  {
+   "speaker": "A",
+   "text": "Next stop, France. Borrowing costs there fell to their lowest level since September."
+  },
+  {
+   "speaker": "B",
+   "text": "The reason is political. Investors were nervous about next April's presidential election, because polls pointed to a run-off between Marine Le Pen on the far right and Jean-Luc Melenchon on the far left."
+  },
+  {
+   "speaker": "A",
+   "text": "And then a new candidate shows up."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, David Lisnard, the rightwing mayor of Cannes, surged in the polls. Markets hope a more conventional candidate could break through. When investors feel calmer, they demand less interest to lend, so yields drop."
+  },
+  {
+   "speaker": "A",
+   "text": "Elections moving bond markets. Love that for us."
+  },
+  {
+   "speaker": "B",
+   "text": "One more macro item. The OECD, a club of mostly rich countries that studies the economy, raised its near-term global growth forecast because of the tech boom. But it also warned that AI could be a significant threat to economies."
+  },
+  {
+   "speaker": "A",
+   "text": "Growth up, risk up. Classic."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the on deck list. The Fed meeting on December eighth and ninth. And this Sunday, the New York Stock Exchange and Nasdaq start a new overnight trading session, part of a push toward trading twenty three hours a day."
+  },
+  {
+   "speaker": "A",
+   "text": "Twenty three hours a day. Even the stock market is pulling all nighters now."
+  },
+  {
+   "speaker": "B",
+   "text": "Also on the calendar, Commerce Secretary Howard Lutnick is due to testify on December seventeenth. And Nvidia still owes the government a report, which we'll get to."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's talk oil. Brent crude, the global benchmark, was about ninety one dollars a barrel early this morning, down two percent."
+  },
+  {
+   "speaker": "B",
+   "text": "American crude, called WTI, was around eighty three dollars, down just under two percent. Copper fell more than three percent too, and Comex gold dropped nearly three percent to about thirty six hundred thirty eight dollars an ounce."
+  },
+  {
+   "speaker": "A",
+   "text": "Gold is the thing that's been confusing everybody, right?"
+  },
+  {
+   "speaker": "B",
+   "text": "Yes. The Financial Times columnist Gillian Tett wrote that gold's usual relationships with stocks and interest rates have broken down in a baffling way. Normally gold moves in a pattern you can explain. Lately, not so much."
+  },
+  {
+   "speaker": "A",
+   "text": "So if you're someone who thought gold was the simple, boring safe place, surprise."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. Nothing is boring in this market."
+  },
+  {
+   "speaker": "A",
+   "text": "Now shipping. The United States threatened major shipping nations with sanctions on their ships and cargo if they backed a global carbon tax on shipping."
+  },
+  {
+   "speaker": "B",
+   "text": "That proposal was being discussed at the International Maritime Organization this week. The talks appeared likely to end without a deal. A carbon tax on ships would raise costs for moving goods, which can eventually show up in prices at the store."
+  },
+  {
+   "speaker": "A",
+   "text": "On to geopolitics. Secretary of State Marco Rubio reportedly told NATO that Russia is not serious about making a peace deal with Ukraine."
+  },
+  {
+   "speaker": "B",
+   "text": "That is notable because it contradicts what President Trump and other White House officials have said. And separately, Western intelligence officials are alarmed at escalating rhetoric from Moscow about Kaliningrad, a Russian territory wedged between Poland and Lithuania."
+  },
+  {
+   "speaker": "A",
+   "text": "And one from the Economist. Venezuela. About ninety percent of its thermoelectric power generation is out of service."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the Economist's figure of the day. It says blackouts are fuelling anger at the American backed regime there. When geopolitics gets this shaky, energy markets pay attention."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for deals. Big headline first. Tesla and SpaceX could announce a merger by Christmas."
+  },
+  {
+   "speaker": "B",
+   "text": "That's according to CNBC, as relayed by Morning Brew. Elon Musk's two biggest companies are reportedly in heated negotiations, and each is worth more than one point six trillion dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "Trillion with a T."
+  },
+  {
+   "speaker": "B",
+   "text": "If it happens, it would be by far the biggest merger in history. Regulators would have to approve, and a majority of shareholders would have to vote yes. Musk says he's not involved in the talks because he's a conflicted party, since he runs both."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, Anthropic. The company behind Claude is being fast tracked into the Nasdaq one hundred index this month."
+  },
+  {
+   "speaker": "B",
+   "text": "The Nasdaq one hundred tracks the biggest non financial companies on the Nasdaq. Anthropic gets added on December twenty first under new fast entry rules. That's expected to trigger a wave of buying from passive investors."
+  },
+  {
+   "speaker": "A",
+   "text": "Passive investors?"
+  },
+  {
+   "speaker": "B",
+   "text": "Funds that simply copy an index. When a company joins, those funds must buy its shares to match, whether they love the stock or not. That creates automatic demand."
+  },
+  {
+   "speaker": "A",
+   "text": "And there's a follow on deal. TeraWulf, a data center partner of Anthropic, is raising about five billion dollars in bonds."
+  },
+  {
+   "speaker": "B",
+   "text": "A bond is just an IOU. Companies sell them to raise cash. This one will fund a data center in Kentucky, and the FT calls it the first big debt deal to tap the AI lab's new standing on Wall Street after its record listing."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, a theme I loved from the Wall Street Journal. De-equitization. What a word."
+  },
+  {
+   "speaker": "B",
+   "text": "It means the supply of publicly traded shares has been shrinking this century. Companies buy back their own stock, the IPO market has been sluggish, and private equity firms buy companies and take them private."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's define IPO and private equity real quick."
+  },
+  {
+   "speaker": "B",
+   "text": "An IPO, or initial public offering, is when a company first sells shares to the public. Private equity firms use investor money to buy companies, often with borrowed money, and sell them later. Fewer shares around pushes the cost of equity up."
+  },
+  {
+   "speaker": "A",
+   "text": "But the pendulum may be swinging back."
+  },
+  {
+   "speaker": "B",
+   "text": "Yes, the Journal says there could be a lot of stock coming to market, with blockbuster IPOs threatening to flood it. More supply can mean investors get pickier about what they pay."
+  },
+  {
+   "speaker": "A",
+   "text": "Another big one. Skydance is preparing to cut up to eight thousand jobs."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the new company that came out of Paramount Skydance's one hundred eleven billion dollar acquisition of Warner Bros. Discovery. It promised six billion dollars in savings over three years, and it carries more than eighty billion dollars of debt."
+  },
+  {
+   "speaker": "A",
+   "text": "So the math is, big merger, big debt, big layoffs."
+  },
+  {
+   "speaker": "B",
+   "text": "Pretty much. The LA Times says dozens of employees have already volunteered for buyouts."
+  },
+  {
+   "speaker": "A",
+   "text": "And a few real estate deals from CRE Daily. WareSpace paid twenty six point two five million dollars for a former GEICO building near Rockville, Maryland, to turn into more than one hundred small warehouse units."
+  },
+  {
+   "speaker": "B",
+   "text": "Peakline sold two logistics properties in Texas and Arizona for two hundred fifty six point four million dollars. Hunter Advisors sold a seven hotel portfolio near Chicago Midway for one hundred ten million dollars on behalf of RLJ Lodging Trust."
+  },
+  {
+   "speaker": "A",
+   "text": "And Related Ross landed a one hundred seventy five million dollar refinancing from Bank of America for a Hilton in West Palm Beach."
+  },
+  {
+   "speaker": "B",
+   "text": "A refinancing just means replacing an old loan with a new one, often on better terms or with more cash. Lots of money moving in commercial real estate tonight."
+  },
+  {
+   "speaker": "A",
+   "text": "Back to Nvidia, because the story kept going today. Theo?"
+  },
+  {
+   "speaker": "B",
+   "text": "Nvidia said it missed the deadline to file its quarterly report with the SEC, the Securities and Exchange Commission. The reason it gave is that it identified material weaknesses in its internal control over financial reporting."
+  },
+  {
+   "speaker": "A",
+   "text": "Translate material weakness."
+  },
+  {
+   "speaker": "B",
+   "text": "It means the systems that make sure the financial numbers are right had a serious gap. It doesn't automatically mean the numbers are wrong, but it's a red flag investors take seriously. The Journal ties the weakness to improper conduct by CEO Jensen Huang."
+  },
+  {
+   "speaker": "A",
+   "text": "Meanwhile the president defended him."
+  },
+  {
+   "speaker": "B",
+   "text": "Trump said he saw nothing criminal from Huang during the Senate hearing. Remember, we covered that hearing last night, so tonight is just the new part."
+  },
+  {
+   "speaker": "A",
+   "text": "And the market did not love the vibe. The Nasdaq fell two point four percent today."
+  },
+  {
+   "speaker": "B",
+   "text": "The Journal says it erased almost all of the week's gains. Another trigger was a report that OpenAI was falling behind internal targets for fourth quarter revenue."
+  },
+  {
+   "speaker": "A",
+   "text": "So investors are asking, where's the payoff?"
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. For years, tech stocks rose on the promise of future earnings. Now investors are growing impatient to actually see the money."
+  },
+  {
+   "speaker": "A",
+   "text": "Last company item. California sued Kalshi, the prediction market platform, claiming it runs an illegal sports gambling platform."
+  },
+  {
+   "speaker": "B",
+   "text": "More than a dozen other states have already sued. Kalshi argues it offers swaps, a type of derivative, not sports bets. California is the biggest state to join, and sports betting is illegal there."
+  },
+  {
+   "speaker": "A",
+   "text": "And a New York judge issued a temporary order blocking sports markets for users under twenty one."
+  },
+  {
+   "speaker": "B",
+   "text": "So far three courts have sided with states and one has sided with Kalshi. That split makes a Supreme Court showdown likely."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends, starting with tech and AI. Bitcoin kept falling."
+  },
+  {
+   "speaker": "B",
+   "text": "It plunged as much as fourteen percent yesterday to below fifty one thousand dollars, its lowest in more than two years. The Financial Times says it was down another four percent this morning in London, around fifty one thousand five hundred sixty."
+  },
+  {
+   "speaker": "A",
+   "text": "And the cause?"
+  },
+  {
+   "speaker": "B",
+   "text": "The National Security Agency warned that discoveries by AI companies pose a significant threat to cryptographic systems. People familiar told the FT that breakthroughs at OpenAI and Anthropic triggered the warning."
+  },
+  {
+   "speaker": "A",
+   "text": "Cryptographic systems is just a fancy name for the math locks protecting our data."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. Crypto executives now want bitcoin's code upgraded faster. One security expert called the situation existential if the code isn't upgraded. And authorities worldwide told banks to speed up their own preparations."
+  },
+  {
+   "speaker": "A",
+   "text": "Still in tech, Chinese AI labs DeepSeek and Moonshot are hiring researchers for physical AI."
+  },
+  {
+   "speaker": "B",
+   "text": "That's AI that powers robots. They're joining Google DeepMind in that race. And the Economist reports thieves are hijacking shipments of data center equipment."
+  },
+  {
+   "speaker": "A",
+   "text": "Wild. Now energy and power. Google is putting seventeen billion dollars into a data center in Georgia near Augusta."
+  },
+  {
+   "speaker": "B",
+   "text": "But the incoming governor is floating a moratorium, which is a pause on new projects. Google says it will cover its own power costs. Separately, voters backed data center limits in forty of forty one local ballot measures."
+  },
+  {
+   "speaker": "A",
+   "text": "Industrials and trade. The Economist says China is defying the laws of economics to manufacture ever more, and argues democracies must out manufacture China."
+  },
+  {
+   "speaker": "B",
+   "text": "And the FT says about four billion paper documents circulate through ports and customs houses at any moment. Digital versions could save billions, but there are barriers."
+  },
+  {
+   "speaker": "A",
+   "text": "Finally, real estate. Apartment lease ups hit a three year high."
+  },
+  {
+   "speaker": "B",
+   "text": "Fifty eight percent of apartments completed in the second quarter were rented within three months. That's up nineteen points from the first quarter, and the first reading above fifty percent since twenty twenty three."
+  },
+  {
+   "speaker": "A",
+   "text": "Rent too?"
+  },
+  {
+   "speaker": "B",
+   "text": "New units asked a median two thousand fifty one dollars a month, seven point six percent higher than a year earlier. But overall US apartment rents slipped point oh seven percent in November to seventeen hundred fifty dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "And caution from the newsletter, one good quarter after a record weak one isn't yet a recovery."
+  },
+  {
+   "speaker": "B",
+   "text": "Also, the build to rent pipeline slipped two percent to about fifty eight thousand five hundred units. And Fintech firm Lorum subleased thirty four thousand square feet from Spotify at four World Trade Center."
+  },
+  {
+   "speaker": "A",
+   "text": "Scoreboard time. A note first. Most levels come from Morning Brew, which uses Thursday's closing numbers."
+  },
+  {
+   "speaker": "B",
+   "text": "The S and P five hundred closed around seven thousand four hundred six, up point oh six percent. The Dow was about fifty one thousand one hundred fifty seven, down point two percent. The Nasdaq was about twenty four thousand seven hundred seventy three, up point three four percent."
+  },
+  {
+   "speaker": "A",
+   "text": "But remember, the Journal says the Nasdaq then dropped two point four percent today."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. The ten year Treasury yield was five point oh six four percent early Friday. Brent was ninety one dollars and eight cents. Gold was thirty six hundred thirty eight dollars and fifty cents."
+  },
+  {
+   "speaker": "A",
+   "text": "Bitcoin was about fifty three thousand eight hundred twenty dollars Thursday evening, down nearly nine percent, and lower again on Friday."
+  },
+  {
+   "speaker": "B",
+   "text": "What about past comparisons?"
+  },
+  {
+   "speaker": "A",
+   "text": "Tonight our sources for six months ago and one year ago were not reachable, so those columns say not available. We don't guess."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, quick recap. Three points."
+  },
+  {
+   "speaker": "B",
+   "text": "One. Nvidia missed an SEC filing deadline over internal control weaknesses, and the Nasdaq fell two point four percent as investors got impatient for AI payoffs."
+  },
+  {
+   "speaker": "A",
+   "text": "Two. The economy lost six thousand jobs, unemployment dipped to four percent, and the Fed meets December eighth and ninth with the ten year yield above five percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Three. Bitcoin kept sliding on AI and encryption fears, while Anthropic heads into the Nasdaq one hundred on December twenty first."
+  },
+  {
+   "speaker": "A",
+   "text": "What to watch next week: the Fed, whether Tesla and SpaceX announce anything, and the new overnight trading session on Sunday."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the Nightly Brief. Thanks for listening."
+  },
+  {
+   "speaker": "A",
+   "text": "Have a great weekend. See you next time."
+  }
+ ]
+}
