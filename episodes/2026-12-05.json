@@ -1,0 +1,397 @@
+{
+ "id": "2026-12-05",
+ "title": "Nightly Brief - Sat, Dec 5",
+ "date": "Sat, Dec 5",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 8
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 37
+  },
+  {
+   "title": "Companies",
+   "i": 47
+  },
+  {
+   "title": "Industry Trends",
+   "i": 57
+  },
+  {
+   "title": "Also in the news",
+   "i": 67
+  },
+  {
+   "title": "Markets",
+   "i": 75
+  },
+  {
+   "title": "Wrap-up",
+   "i": 82
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "The stock market is about to stay open almost all night. And that is not even the weirdest thing happening this weekend."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, almost all night? Like, a night owl's paradise?"
+  },
+  {
+   "speaker": "A",
+   "text": "Twenty-three hours a day, to be exact. We will get to it. Also on the menu, the American economy quietly lost jobs, and one of the biggest AI companies on the planet is behind on its sales goals."
+  },
+  {
+   "speaker": "B",
+   "text": "That is a lot for a Saturday night. I have snacks. Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "Welcome to the Nightly Brief podcast. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Quick heads up on how tonight works. Only one of your newsletters landed today, the Morning Brew edition from early Saturday morning. So we are skipping anything we already covered in depth last night, and focusing on what is new or what adds real detail."
+  },
+  {
+   "speaker": "A",
+   "text": "Right. Here is what is on tonight's show. First, macro and rates, where we dig into the surprise jobs report and what it means for the Federal Reserve. Then deals and capital markets, with that OpenAI story. Then companies, where Nvidia has a very rough week continuing. Then industry trends, and that all-night trading story. A few quick headlines. Then the markets scoreboard, and a wrap-up."
+  },
+  {
+   "speaker": "B",
+   "text": "Buckle up."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, let's start with the jobs report. Last night we told you the economy lost about six thousand jobs in November. Tonight we have more detail, and it is worth a look."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick refresher for anyone just joining. Nonfarm payrolls is the headline count of how many jobs the economy added or lost in a month, not counting farms. The Labor Department publishes it, and economists make forecasts beforehand. This time, forecasts ranged from adding about fifty thousand jobs to adding as many as two hundred ten thousand."
+  },
+  {
+   "speaker": "A",
+   "text": "And the actual number was a loss of roughly six thousand. So it was not a near miss. It was below the bottom of the whole range."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, really? Below even the gloomiest forecast? That is like studying all night and getting a score below what the teacher said was the worst case."
+  },
+  {
+   "speaker": "A",
+   "text": "Pretty much. And it is the first month since July that the economy lost jobs. Plus, the numbers for September and October were revised lower in the same report, so the recent trend looks weaker than we thought a week ago."
+  },
+  {
+   "speaker": "B",
+   "text": "Where did the losses come from? Because a total number hides a lot."
+  },
+  {
+   "speaker": "A",
+   "text": "Leisure and hospitality, think hotels, restaurants, travel, lost thirty one thousand jobs, and that was its second month of losses in a row. Healthcare, which is usually the reliable job machine, added just seventeen thousand. Its average over the last year is about thirty thousand a month, so that is a slowdown."
+  },
+  {
+   "speaker": "B",
+   "text": "And manufacturing added thirteen thousand. That is down from the previous two months, but it is up nearly two hundred thirty percent from the same month last year. Which sounds huge, but remember, it started from a small base."
+  },
+  {
+   "speaker": "A",
+   "text": "Good point. Overall, hiring was down across almost every sector."
+  },
+  {
+   "speaker": "B",
+   "text": "Now here is the twist. The unemployment rate actually went down, to four percent from four point one percent in October. So how do you lose jobs and have unemployment fall?"
+  },
+  {
+   "speaker": "A",
+   "text": "This is the part everyone asks about. The unemployment rate only counts people who are looking for work and cannot find it. If people stop looking, because they retire, or leave the labor force for other reasons, the rate can fall even when nobody new is hired."
+  },
+  {
+   "speaker": "B",
+   "text": "The newsletter points to retirements and to the Trump administration's immigration crackdown as reasons fewer people are in the labor force. And economists say the break-even number, the amount of job growth needed just to keep unemployment steady, is lower now. Fewer new workers means fewer new jobs are needed."
+  },
+  {
+   "speaker": "A",
+   "text": "So a small loss in jobs does not necessarily mean unemployment shoots up. Economists often describe the recent economy as low-hire, low-fire. Companies are not laying people off in droves, but they are not hiring much either."
+  },
+  {
+   "speaker": "B",
+   "text": "It is like a party where nobody is leaving but nobody new is getting in the door."
+  },
+  {
+   "speaker": "A",
+   "text": "Perfect. Now the part regular people feel. Average hourly earnings are up three percent from a year ago. But consumer prices in October were up four percent, according to the Wall Street Journal's reporting in the newsletter."
+  },
+  {
+   "speaker": "B",
+   "text": "So let me do the math out loud. Your paycheck per hour grows three percent, prices grow four percent. You are losing about one percentage point of buying power. Your grocery bill is quietly winning."
+  },
+  {
+   "speaker": "A",
+   "text": "Exactly. That is what economists call a real wage decline. And it is why a strong-on-paper economy can still feel bad. Business investment and corporate profits are soaring, but that money is not turning into new jobs."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, so what does the Federal Reserve do about it? Maya, give people the plain English version of the Fed."
+  },
+  {
+   "speaker": "A",
+   "text": "The Federal Reserve is the central bank of the United States. Its main tool is the federal funds rate, the interest rate banks charge each other for overnight loans. That rate ripples out to credit cards, car loans, mortgages and business loans."
+  },
+  {
+   "speaker": "B",
+   "text": "And the surprise here is that the newsletter says the low unemployment figure will likely be read by the Fed as a sign to press ahead with an expected rate hike this month. A hike. Not a cut."
+  },
+  {
+   "speaker": "A",
+   "text": "Yes. Normally, bad job news pushes the Fed toward cutting rates to help the economy. But with prices rising four percent, the Fed is still worried about inflation, which just means the general rise in prices. So it is stuck between two problems, weak hiring and stubborn prices. Economists call that a tricky spot."
+  },
+  {
+   "speaker": "B",
+   "text": "As of last night's brief, the Fed meets December eighth and ninth. So that is the big event coming up next week."
+  },
+  {
+   "speaker": "A",
+   "text": "And why does it matter to you? If you carry a credit card balance or have a variable rate loan, a rate hike means higher interest payments. If you have savings in a high yield account, it can mean slightly better returns."
+  },
+  {
+   "speaker": "B",
+   "text": "Now let's talk bonds, since the ten-year Treasury yield is in tonight's newsletter. A Treasury is a loan you make to the US government. The yield is the annual return you earn on it. The ten-year is the benchmark because lots of other rates, like mortgages, are priced off it."
+  },
+  {
+   "speaker": "A",
+   "text": "Friday it closed at five point oh two two percent. That is down five basis points on the day."
+  },
+  {
+   "speaker": "B",
+   "text": "And a basis point is one hundredth of one percentage point. So five basis points is zero point zero five percent. Tiny numbers, but in bond land, they move billions."
+  },
+  {
+   "speaker": "A",
+   "text": "What is wild is the level. Five percent on the ten-year is a number that most people have not seen for years, and it means borrowing costs for the government, for companies and for homebuyers stay high."
+  },
+  {
+   "speaker": "B",
+   "text": "So the bottom line for this section. Jobs fell, wages are lagging prices, unemployment ticked down for slightly misleading reasons, and the Fed is still eyeing a rate hike. Not exactly a cozy mix."
+  },
+  {
+   "speaker": "A",
+   "text": "On deck for the week ahead, the big one is the Fed meeting on December eighth and ninth, which we mentioned last night. Beyond that, the newsletter did not list other data releases or earnings, and we are not going to make any up."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's move to deals. The big headline is OpenAI, the company behind ChatGPT. The Wall Street Journal reported that OpenAI has fallen behind its fourth quarter revenue targets."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, let me translate. Revenue is the money coming in from selling things, before costs. A target is the goal the company set for itself. And an annualized revenue measure takes a recent month or period and scales it to a full year, so you can compare it with other years."
+  },
+  {
+   "speaker": "A",
+   "text": "By that measure, OpenAI is at roughly fifty billion dollars at the end of November. And here is the kicker. That is about where it was two months earlier."
+  },
+  {
+   "speaker": "B",
+   "text": "So flat for two months. For a company whose whole story has been rocket-ship growth, flat is a record scratch."
+  },
+  {
+   "speaker": "A",
+   "text": "And the timing matters, because an IPO is expected in the new year. An IPO, or initial public offering, is when a private company sells shares to the public for the first time and starts trading on a stock exchange."
+  },
+  {
+   "speaker": "B",
+   "text": "Think of it as a company going from a private dinner party to a huge public festival. Everybody can buy a ticket, and everybody can judge the food. So the scrutiny goes way up, because public investors want to see growth."
+  },
+  {
+   "speaker": "A",
+   "text": "OpenAI President Greg Brockman told staff to lean into that scrutiny. In a memo he wrote that the most important business metric will be top-line revenue. Top line just means the very first line of an income statement, total sales."
+  },
+  {
+   "speaker": "B",
+   "text": "Which is a pretty clear message. Sales, sales, sales. And this story is also part of why tech stocks slid on Friday, according to the newsletter."
+  },
+  {
+   "speaker": "A",
+   "text": "Why should regular people care? Many of us hold tech stocks through index funds or retirement accounts. If the AI boom looks shakier, that can move the value of those funds."
+  },
+  {
+   "speaker": "B",
+   "text": "Nothing else on deals from tonight's newsletter, so we will keep it tight."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for companies, and Nvidia is back in the spotlight, though last night we told you Nvidia missed its filing deadline. So here is what is new."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick recap for the new folks. Nvidia said it could not file its quarterly earnings report with the Securities and Exchange Commission, the SEC, on time. It cited material weaknesses in its internal control over financial reporting. That is accounting language for saying the company's checks that make sure its numbers are right had gaps."
+  },
+  {
+   "speaker": "A",
+   "text": "New tonight. Nvidia says it is investigating CEO Jensen Huang's relationships with employees. It is also looking into former senior sales executive Ajay Puri's relationship with a former executive at Super Micro Computer, a company that makes servers containing Nvidia's chips."
+  },
+  {
+   "speaker": "B",
+   "text": "The newsletter notes Huang has admitted to affairs with a suspected Chinese spy and with Nvidia employees. That is the scandal behind all of this, and it is also why the Senate questioned him on Thursday."
+  },
+  {
+   "speaker": "A",
+   "text": "Also new. Before the announcement on Friday, President Trump defended Huang, saying he saw nothing criminal in the congressional testimony. And Huang has agreed to testify at a classified House intelligence committee hearing on December tenth."
+  },
+  {
+   "speaker": "B",
+   "text": "So that is a date to circle. December tenth."
+  },
+  {
+   "speaker": "A",
+   "text": "And the stock tells the story. Nvidia shares closed Friday at about one hundred thirty eight dollars and eighty one cents, down seven point eight one percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Seven point eight percent in a day for one of the biggest companies in the world. That is the kind of drop that makes your index fund notice."
+  },
+  {
+   "speaker": "A",
+   "text": "Another company item is OpenAI, which we covered in deals. We will not repeat it. But notice how the two stories connect. Both involve AI leaders, and both landed in the same week."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. That is why you saw tech stocks lead the drop on Friday."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends, and tonight there are two. First, financials, where the story is stock trading hours."
+  },
+  {
+   "speaker": "B",
+   "text": "Starting Sunday night, some of the US stock market will trade twenty-three hours a day. The new schedule runs from nine in the evening Eastern time on Sundays to eight in the evening on Fridays, with a one hour break from eight to nine each day."
+  },
+  {
+   "speaker": "A",
+   "text": "Five US exchanges are making the change, including Nasdaq and NYSE Arca. But the main New York Stock Exchange keeps its normal hours, nine thirty in the morning to four in the afternoon, Monday through Friday."
+  },
+  {
+   "speaker": "B",
+   "text": "Why do this? Supporters like Nasdaq say it matches rising demand from retail traders, regular people trading from their phones, and growing global interest in US markets. Billions of people in Asia could trade US stocks during their normal waking hours."
+  },
+  {
+   "speaker": "A",
+   "text": "And US investors could react right away to middle-of-the-night news from overseas, instead of waiting for the morning bell."
+  },
+  {
+   "speaker": "B",
+   "text": "But here is the catch. It is not popular with everyone. A survey by Crisil Coalition Greenwich found only twenty-seven percent of firms on the sell side plan to participate. The sell side means banks and brokers that sell trading services. Morgan Stanley is one of them."
+  },
+  {
+   "speaker": "A",
+   "text": "And most buy-side traders, the investors who actually buy stocks, like mutual funds, are against it, according to Bloomberg, as reported in the newsletter. Their worries are staffing, low trading interest, and potential volatility. Volatility just means bigger and faster price swings."
+  },
+  {
+   "speaker": "B",
+   "text": "Thin overnight trading with few buyers and sellers can make prices jumpy. So if you are a regular investor, probably do not set an alarm for three in the morning to place a trade."
+  },
+  {
+   "speaker": "A",
+   "text": "And the newsletter jokes that investment bankers will cherish this weekend most, because after this, the work never really ends."
+  },
+  {
+   "speaker": "B",
+   "text": "Second trend, technology and AI. That is the OpenAI and Nvidia story we have already walked through, so the takeaway is simple. Investors are asking harder questions of AI leaders. Growth targets and governance are now getting just as much attention as the technology."
+  },
+  {
+   "speaker": "A",
+   "text": "A few quick headlines before markets. Michael Waltz will be the next White House press secretary, President Trump said in a social media post. Waltz is currently the US ambassador to the United Nations and was previously national security advisor. He starts January first."
+  },
+  {
+   "speaker": "B",
+   "text": "Former Trump national security advisor John Bolton was sentenced to six months in prison for mishandling classified notes he used to help write his memoir. Prosecutors had sought five years. He pleaded guilty earlier this year and agreed to pay a two point two five million dollar fine."
+  },
+  {
+   "speaker": "A",
+   "text": "The Supreme Court declined to halt the execution of former Army Major Nidal Hasan, convicted of killing thirteen people in the 2009 Fort Hood shooting. It is scheduled by firing squad today, and would be the military's first since nineteen sixty one."
+  },
+  {
+   "speaker": "B",
+   "text": "Five people were killed in an explosion at a nuclear research facility in Russia. International organizations said there was no evidence of a radiation leak."
+  },
+  {
+   "speaker": "A",
+   "text": "A federal judge ruled the Kennedy Center can close for two years for renovations ordered by the Trump administration."
+  },
+  {
+   "speaker": "B",
+   "text": "And the World Health Organization's cancer research agency found smoking cannabis is probably carcinogenic, in its first formal assessment of the issue."
+  },
+  {
+   "speaker": "A",
+   "text": "And the fun one. A former NASA contractor admitted to stealing a wheel from a lunar rover and listing it on Facebook Marketplace for two thousand dollars. It is estimated to be worth at least forty thousand."
+  },
+  {
+   "speaker": "B",
+   "text": "Two thousand dollars for a piece of the moon. Somebody got a very bad deal, mostly the seller."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the scoreboard, based on Friday's close, as listed in the newsletter. Stock data is as of market close, and the cryptocurrency data is as of six thirty in the evening Eastern time."
+  },
+  {
+   "speaker": "B",
+   "text": "The Nasdaq, heavy with tech, closed at twenty-four thousand one hundred eighty-seven, down two point three seven percent. The S and P five hundred, which tracks five hundred of the biggest US companies, closed at seven thousand two hundred ninety-seven, down one point four seven percent."
+  },
+  {
+   "speaker": "A",
+   "text": "The Dow Jones Industrial Average, thirty big blue-chip companies, closed at fifty thousand seven hundred sixty-one, down zero point seven seven percent. The ten-year Treasury yield sat at five point oh two two percent, down five basis points."
+  },
+  {
+   "speaker": "B",
+   "text": "And Bitcoin was at about forty-five thousand eight hundred forty-one dollars, down fourteen point five two percent. Wait, really? Fourteen percent in a day?"
+  },
+  {
+   "speaker": "A",
+   "text": "Yes. And last night we noted it hit a two-year low. Crypto moves fast, because it trades around the clock, which is kind of what stocks are about to try."
+  },
+  {
+   "speaker": "B",
+   "text": "The table in the email also lists Brent oil and gold, but tonight's newsletter did not include those levels, so they are marked not available. Same for the comparison columns against six months and a year ago. Our data sources could not be reached tonight, so rather than guess, we left them blank."
+  },
+  {
+   "speaker": "A",
+   "text": "Good call. We never guess numbers."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the three-point recap. One, the economy lost about six thousand jobs in November, wages are growing slower than prices, and the Fed is still expected to raise rates this month."
+  },
+  {
+   "speaker": "B",
+   "text": "Two, OpenAI is reportedly behind on revenue targets just ahead of an expected IPO, and Nvidia's scandal widened, with Huang set to testify December tenth."
+  },
+  {
+   "speaker": "A",
+   "text": "Three, stock trading goes to twenty-three hours a day starting Sunday night, though many on Wall Street are not thrilled."
+  },
+  {
+   "speaker": "B",
+   "text": "What to watch tomorrow and next week. The first overnight trading session on Sunday night, the Nvidia hearing on December tenth, and the Federal Reserve meeting on December eighth and ninth."
+  },
+  {
+   "speaker": "A",
+   "text": "That is the Nightly Brief. Thanks for listening, and we will see you next time."
+  },
+  {
+   "speaker": "B",
+   "text": "Sleep well. The market, apparently, won't."
+  }
+ ]
+}
