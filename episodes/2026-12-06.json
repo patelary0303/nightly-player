@@ -1,0 +1,401 @@
+{
+ "id": "2026-12-06",
+ "title": "Nightly Brief - Sun, Dec 6",
+ "date": "Sun, Dec 6",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Industry Trends: Retail and consumer",
+   "i": 11
+  },
+  {
+   "title": "Industry Trends: Santa schools",
+   "i": 43
+  },
+  {
+   "title": "Industry Trends: Travel",
+   "i": 54
+  },
+  {
+   "title": "Industry Trends: Media and entertainment",
+   "i": 66
+  },
+  {
+   "title": "Markets",
+   "i": 75
+  },
+  {
+   "title": "Wrap-up",
+   "i": 83
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Santa has a college. Actually, Santa has several colleges. And one of them has been open since nineteen thirty seven."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, really? Is it the Harvard of Santa schools?"
+  },
+  {
+   "speaker": "A",
+   "text": "That is literally its nickname. Welcome to the Nightly Brief podcast, your companion to tonight's email. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. It's Sunday night, December sixth, and the whole show tonight has a holiday bow on it."
+  },
+  {
+   "speaker": "A",
+   "text": "That's because the only newsletter that landed in the inbox today was a special Sunday holiday edition from Morning Brew. So no central banks tonight, no oil, no big deals."
+  },
+  {
+   "speaker": "B",
+   "text": "Which honestly is kind of a gift. We get to talk about the economy of the holidays, which is the economy, just with tinsel on it."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, how much Americans are expected to spend this season, and how they plan to spend it."
+  },
+  {
+   "speaker": "B",
+   "text": "Then Santa school, because the numbers there are wild. After that, holiday travel and why half the hot destinations are in Florida."
+  },
+  {
+   "speaker": "A",
+   "text": "Then we'll look at holiday TV, take a quick walk through the markets table, and finish with a three point recap and what to watch tomorrow."
+  },
+  {
+   "speaker": "B",
+   "text": "One housekeeping note. Everything tonight comes from that one newsletter, so we're sticking to what it says and not making anything up."
+  },
+  {
+   "speaker": "A",
+   "text": "Deal. Let's unwrap this thing."
+  },
+  {
+   "speaker": "A",
+   "text": "Big number first. The National Retail Federation, which is the main trade group for American stores, expects retailers to take in about one point zero one three trillion dollars in the last two months of the year."
+  },
+  {
+   "speaker": "B",
+   "text": "Trillion with a t. And that's up about four point two percent from last year."
+  },
+  {
+   "speaker": "A",
+   "text": "Quick explainer for anyone new. When we say up four point two percent, we mean compared with the same stretch a year ago. So if last year's holiday haul was one hundred dollars, this year's is about a hundred and four twenty."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. It's a growth rate, not a total. And the reason people watch it is that shoppers are the engine of the US economy. When they feel confident, they spend, and stores, shippers and factories all benefit."
+  },
+  {
+   "speaker": "A",
+   "text": "Now here's a twist I did not expect. Fewer people are shopping online. Only fifty three percent of Americans said they planned to buy gifts online this year, the lowest share since twenty fifteen."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, really? In the era of one click everything?"
+  },
+  {
+   "speaker": "A",
+   "text": "Apparently a lot of people want to touch the sweater before they buy the sweater. The newsletter says shoppers want to check the quality of items and soak up the in person holiday cheer that stores put on."
+  },
+  {
+   "speaker": "B",
+   "text": "Which is good news for malls and, as the newsletter jokes, for mall Santas. But it's also a real trend for retailers. Physical stores that people wrote off years ago still matter at the holidays."
+  },
+  {
+   "speaker": "A",
+   "text": "Second trend. People are waiting longer to start. Sixty four percent of Americans planned to hold out until Thanksgiving weekend to do most of their shopping. In twenty twenty one, that number was fifty one percent."
+  },
+  {
+   "speaker": "B",
+   "text": "So the holiday season is getting squeezed into Black Friday weekend. For stores, that means a huge crunch of sales packed into a few days. If something goes wrong in that window, there's less time to make it up."
+  },
+  {
+   "speaker": "A",
+   "text": "Let me add some context on why this matters beyond the holidays. Consumer spending is a huge share of what the US economy produces each year, so the last two months of the year are closely watched by economists, investors and store managers alike."
+  },
+  {
+   "speaker": "B",
+   "text": "And a forecast like this is a bit like a weather forecast. The trade group is estimating, not reporting. The real answer arrives when the sales are counted, so treat the one point zero one three trillion as an expectation."
+  },
+  {
+   "speaker": "A",
+   "text": "Good point. Also, up four point two percent doesn't tell you how many extra items people are buying. If prices rise, the same shopping cart costs more, so some of that growth can simply be higher prices."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, the newsletter itself calls this a year of rising prices. So the headline number is useful, but it's not the whole story of how people feel."
+  },
+  {
+   "speaker": "A",
+   "text": "Alright, back to the wish lists."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, what's actually on the wish lists? The most wanted gift is basically money. Almost half of shoppers said they want gift cards, and Gen X and baby boomers are the most likely to ask for them."
+  },
+  {
+   "speaker": "B",
+   "text": "I love this because it's so honest. The most wanted gift is, please just let me choose."
+  },
+  {
+   "speaker": "A",
+   "text": "Second place is books and other media, cited by twenty five percent of Americans. And younger folks, Gen Z and millennials, are the ones most hoping for clothes and accessories."
+  },
+  {
+   "speaker": "B",
+   "text": "Now, a little consumer finance lesson. Gift cards are interesting for retailers because the money comes in when the card is sold, but the store only really delivers the goods later. And sometimes a card never gets used at all."
+  },
+  {
+   "speaker": "A",
+   "text": "Careful, Theo, the newsletter doesn't say that part, so let's keep it as a general idea and not a claim about this year."
+  },
+  {
+   "speaker": "B",
+   "text": "Fair. General idea only. Moving on."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, decorating. A survey from the Conference Board, which is a business research group, says Americans planned to spend an average of three hundred sixty six dollars this year on home decorations and festive food."
+  },
+  {
+   "speaker": "B",
+   "text": "And that's up seven point six percent from last year. So spending on decorating is expected to grow faster than gift shopping, which is up four point two."
+  },
+  {
+   "speaker": "A",
+   "text": "Think of it as the wreath industrial complex. People are putting money into making the house feel festive, not just into what goes under the tree."
+  },
+  {
+   "speaker": "B",
+   "text": "And the style is nostalgic. Interior design experts quoted in the newsletter say many homes will go Victorian, with vintage ornaments and tinsel, and some people are making their own paper garlands."
+  },
+  {
+   "speaker": "A",
+   "text": "Plus giant bows, and unusual colors like plum and olive green. I'm picturing a very fancy olive green bow on a very large tree."
+  },
+  {
+   "speaker": "B",
+   "text": "Speaking of trees, here's the one number that went the right way for your wallet. The National Christmas Tree Association says the average tree costs about eighty dollars this year, down from eighty three dollars in twenty twenty five."
+  },
+  {
+   "speaker": "A",
+   "text": "A price drop! In a year when the newsletter notes that prices have been rising on most things, that's a nice little gift."
+  },
+  {
+   "speaker": "B",
+   "text": "It's a tiny one, three dollars. But it's a good reminder that inflation, which just means prices rising over time, doesn't hit every item equally. Some things get pricier, a few get cheaper."
+  },
+  {
+   "speaker": "A",
+   "text": "One more thing worth saying out loud before we leave retail. Every one of these numbers comes from a survey or a trade group forecast, so they describe what people said they planned to do."
+  },
+  {
+   "speaker": "B",
+   "text": "Plans and actions can differ. People say they'll wait for Black Friday, and then a great sale shows up in early November. But as a snapshot of the mood, this is a solid read."
+  },
+  {
+   "speaker": "A",
+   "text": "Alright, let's go to school. Santa school."
+  },
+  {
+   "speaker": "A",
+   "text": "The newsletter says Santa Claus schools are graduating thousands of Kris Kringles into the world every year."
+  },
+  {
+   "speaker": "B",
+   "text": "And I want to be clear, this is not just handing someone a red suit. These programs teach acting and improv, so graduates can answer a kid who asks how the reindeer fly without missing a beat."
+  },
+  {
+   "speaker": "A",
+   "text": "They also offer American Sign Language courses, so a Santa can talk with deaf children. I think that's lovely, and it's smart service, too."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the money. One school owner in Denver, Susen Mesco, told Colorado Public Radio that tuition can run more than one thousand dollars. And her program includes a fifty hour business course."
+  },
+  {
+   "speaker": "A",
+   "text": "A business course for Santas. Which makes sense, because being Santa is also running a small business."
+  },
+  {
+   "speaker": "B",
+   "text": "Totally. And a custom made suit can cost up to eight thousand five hundred dollars. That's an equipment cost, like a contractor buying a truck."
+  },
+  {
+   "speaker": "A",
+   "text": "But here's the payoff. She said a working Santa can earn as much as seventy thousand dollars in a season."
+  },
+  {
+   "speaker": "B",
+   "text": "Seventy thousand for one season! Okay, that's an upper end figure, so it's the best case and not the average. But still, wait, really?"
+  },
+  {
+   "speaker": "A",
+   "text": "And it's an old business. The oldest Santa institution in the world is the Charles W. Howard Santa Claus School in Michigan, founded in nineteen thirty seven. The newsletter calls it the Harvard of Santa schools."
+  },
+  {
+   "speaker": "B",
+   "text": "Which implies there's a Yale of Santa schools out there somewhere. I would like that rivalry to become a sports broadcast."
+  },
+  {
+   "speaker": "A",
+   "text": "The bigger takeaway is that even the holidays have become a professional service industry, with training, equipment and seasonal income."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, travel. Where is everybody going? According to Kayak, of the ten US cities with the biggest jumps in domestic flight searches for the holidays, half are in Florida."
+  },
+  {
+   "speaker": "B",
+   "text": "Number one is Punta Gorda, a harbor town in southwest Florida, with forty four percent more holiday flight searches than at the same time last year."
+  },
+  {
+   "speaker": "A",
+   "text": "And part of the draw might be the price. The average airfare there is three hundred seven dollars, the cheapest on the top ten list."
+  },
+  {
+   "speaker": "B",
+   "text": "Now for context, here's the less fun number. Kayak says domestic fares for Christmas and New Year's averaged four hundred eighteen dollars as of November first. Last year it was three hundred fifty one dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "So that's a jump of about sixty seven dollars per ticket, and the newsletter ties it to rising fuel costs, citing Axios."
+  },
+  {
+   "speaker": "B",
+   "text": "This is a great example of how oil prices show up in regular life. When jet fuel gets more expensive, airlines pass it on, and you feel it in your holiday ticket."
+  },
+  {
+   "speaker": "A",
+   "text": "The other top trending places include Valparaiso, Sarasota and Fort Myers in Florida, plus New Orleans, which as the newsletter points out is definitely not in Florida."
+  },
+  {
+   "speaker": "B",
+   "text": "And here's my favorite theory. The newsletter wonders if the new Grand Theft Auto six game helped, since it's praised for recreating Florida's cities, swamps and beaches in realistic detail."
+  },
+  {
+   "speaker": "A",
+   "text": "Gamers wanting to visit their favorite fictional world in real life. It's a theory, not a proven fact, but it's fun."
+  },
+  {
+   "speaker": "B",
+   "text": "That's called a cultural tailwind, when a hit movie or game nudges people toward a place. Tourism boards would pay a lot for that."
+  },
+  {
+   "speaker": "A",
+   "text": "And one last beginner note about travel. When Kayak says searches are up forty four percent, that's people looking at flights, not buying them. Searches are an early signal of interest, and bookings come later."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. Searches are like window shopping. Useful for spotting a trend, but not proof that planes will be full."
+  },
+  {
+   "speaker": "A",
+   "text": "Last industry stop. Holiday TV. The newsletter has a great line about old holiday variety shows making you feel like you're hallucinating without any psychedelics."
+  },
+  {
+   "speaker": "B",
+   "text": "Because between nineteen fifty and nineteen eighty, everyone from Bob Hope to Judy Garland and Frank Sinatra hosted one. These were skits and songs with loose premises and tight choreography."
+  },
+  {
+   "speaker": "A",
+   "text": "Since then the format slowed down but never died. Kelly Clarkson, Michael Bublé, Lady Gaga and Kid Rock have all hosted in recent years."
+  },
+  {
+   "speaker": "B",
+   "text": "Streaming joined in too. Netflix aired A Very Murray Christmas with Bill Murray in twenty fifteen, and a special from Sabrina Carpenter in twenty twenty four."
+  },
+  {
+   "speaker": "A",
+   "text": "And this past week NBC aired a Snoop Dogg holiday special. The newsletter says networks keep experimenting because audiences are increasingly in the mood for festive programming."
+  },
+  {
+   "speaker": "B",
+   "text": "There's a data point from the other side of the Atlantic. The BBC started streaming holiday shows earlier than ever, because its analysis showed rising viewer interest, especially on weekends, and a drop off after Christmas."
+  },
+  {
+   "speaker": "A",
+   "text": "So that's a business insight. Holiday content has a short shelf life, so you want it out early, while people are in the mood."
+  },
+  {
+   "speaker": "B",
+   "text": "And broader specials that don't depend on one star, like tree lighting ceremonies and multi artist concerts, are helping keep the variety spirit alive. Last year's Dancing With the Stars holiday special on ABC drew five point two million viewers, according to The Wrap."
+  },
+  {
+   "speaker": "A",
+   "text": "Five point two million people watching a holiday dance special. That's a lot of sequins."
+  },
+  {
+   "speaker": "A",
+   "text": "Alright, the markets table. And this one is easy tonight, because it's Sunday."
+  },
+  {
+   "speaker": "B",
+   "text": "Stock markets in the US are closed on weekends, and the one newsletter we got doesn't carry market levels. So for the S and P five hundred, the Dow, the Nasdaq, the ten year Treasury yield, Brent oil, gold and Bitcoin, the table says not available for today."
+  },
+  {
+   "speaker": "A",
+   "text": "We don't make up numbers. If we can't confirm it, it reads n a. The email also leaves the six month and one year comparisons blank, because those changes would need today's level to calculate."
+  },
+  {
+   "speaker": "B",
+   "text": "But since we have a minute, let's explain what's on that table. The S and P five hundred is an index of five hundred big American companies. The Dow tracks thirty large ones, and the Nasdaq leans toward tech."
+  },
+  {
+   "speaker": "A",
+   "text": "The ten year Treasury yield is the interest rate the US government pays to borrow money for ten years. When it goes up, borrowing gets pricier for everyone, from the government to someone getting a mortgage."
+  },
+  {
+   "speaker": "B",
+   "text": "Changes in yields are measured in basis points. One basis point is one hundredth of one percentage point. So a move of fifty basis points is half of a percentage point."
+  },
+  {
+   "speaker": "A",
+   "text": "Brent is the global benchmark for oil prices, gold is the classic safe haven people buy when they're nervous, and Bitcoin is the wild one that trades every day, including weekends."
+  },
+  {
+   "speaker": "B",
+   "text": "Which means we'll pick the numbers back up when markets open Monday."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the three point recap. Number one. Holiday retail is expected to hit about one point zero one three trillion dollars, up four point two percent, with fewer people shopping online and more waiting for Thanksgiving weekend."
+  },
+  {
+   "speaker": "B",
+   "text": "Number two. Decorating and festive food are growing even faster, up seven point six percent to an average of three hundred sixty six dollars per person, while the average Christmas tree is getting cheaper at about eighty dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "Number three. Travel and entertainment are riding the season too. Holiday airfares are up to four hundred eighteen dollars on average, half of the hottest destinations are in Florida, and networks keep betting on holiday TV."
+  },
+  {
+   "speaker": "B",
+   "text": "And what to watch tomorrow? Markets reopen Monday, so look for the first real levels on stocks, the ten year yield, oil and Bitcoin. And with the holidays here, keep an eye on any new retail and spending news."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the Nightly Brief podcast. Read the email for the links and the details."
+  },
+  {
+   "speaker": "B",
+   "text": "Thanks for listening. Go enjoy that hot cocoa."
+  },
+  {
+   "speaker": "A",
+   "text": "See you tomorrow night."
+  }
+ ]
+}
