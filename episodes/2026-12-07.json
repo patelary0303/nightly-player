@@ -1,0 +1,569 @@
+{
+ "id": "2026-12-07",
+ "title": "Nightly Brief - Mon, Dec 7",
+ "date": "Mon, Dec 7",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro and Rates",
+   "i": 7
+  },
+  {
+   "title": "Energy, Commodities and Geopolitics",
+   "i": 43
+  },
+  {
+   "title": "Deals and Capital Markets",
+   "i": 58
+  },
+  {
+   "title": "Companies",
+   "i": 74
+  },
+  {
+   "title": "Industry Trends",
+   "i": 95
+  },
+  {
+   "title": "Markets",
+   "i": 116
+  },
+  {
+   "title": "Wrap-up",
+   "i": 123
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Okay Theo, quick question. What do you get when two of the richest companies on the planet almost become one giant company, and then bail over price?"
+  },
+  {
+   "speaker": "B",
+   "text": "A very expensive breakup. And that is just one of the stories tonight, Maya."
+  },
+  {
+   "speaker": "A",
+   "text": "Welcome to Nightly Brief, the show that reads your inbox so you don't have to. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. It is Monday, December seventh, and this was a big news day."
+  },
+  {
+   "speaker": "A",
+   "text": "Here is what's on tonight's show. The Federal Reserve meets this week, and people expect it to raise interest rates. Israel might get a new government. Tesla and SpaceX called off what would have been the biggest merger ever. And Nvidia is in a very awkward filing situation."
+  },
+  {
+   "speaker": "B",
+   "text": "Plus a bank failure that has real estate investors sweating, a record Cyber Monday, and a peek at what artificial intelligence could do to office buildings in Texas."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "We start with the Fed, because the Federal Reserve, America's central bank, wraps up its final meeting of the year this week. It announces its decision on Wednesday."
+  },
+  {
+   "speaker": "B",
+   "text": "And here's the twist. A Financial Times poll found that eighty four percent of respondents expect a quarter point rate increase."
+  },
+  {
+   "speaker": "A",
+   "text": "Wait, increase? Not a cut?"
+  },
+  {
+   "speaker": "B",
+   "text": "An increase. Let me explain the vocabulary. The Fed sets a target range for its benchmark interest rate, the rate banks charge each other for overnight loans. That rate ripples out into your credit card, your car loan and your mortgage. A quarter point is zero point two five percentage points. Small number, big ripple."
+  },
+  {
+   "speaker": "A",
+   "text": "And the Financial Times says the current range is three point seven five to four percent, right?"
+  },
+  {
+   "speaker": "B",
+   "text": "Right. Morning Brew describes the move as taking the target up to four to four point two five percent, from what it called three point eight nine percent today. The two sources describe the starting point a little differently, so I'd treat the exact number with a grain of salt. The direction is what matters. Up."
+  },
+  {
+   "speaker": "A",
+   "text": "And the Financial Times says economists expect not one hike but back-to-back increases. Why would the Fed do that?"
+  },
+  {
+   "speaker": "B",
+   "text": "Inflation. Inflation is how fast prices rise across the economy. Morning Brew says it's sitting at three point seven percent, which they call sticky, meaning it just won't come down. The Fed's goal is usually around two percent. So the idea is: raise borrowing costs, people and companies spend a little less, prices cool off."
+  },
+  {
+   "speaker": "A",
+   "text": "And I assume the White House is thrilled about this."
+  },
+  {
+   "speaker": "B",
+   "text": "Ha. Not even a little. On Sunday, President Trump posted in all capital letters that we don't need a little rate cut, we need a giant one, and he blamed the Fed."
+  },
+  {
+   "speaker": "A",
+   "text": "So you have a president demanding cuts, and economists expecting hikes."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. And there's a wrinkle inside the Fed, too. The Wall Street Journal reports that Kevin Warsh, who has been Fed chairman for about six months, has a less-is-more philosophy. He wants a quieter Fed that talks less."
+  },
+  {
+   "speaker": "A",
+   "text": "Which sounds peaceful."
+  },
+  {
+   "speaker": "B",
+   "text": "It does, but the Journal says it's backfiring. When the chairman says less, other Fed officials fill the silence and start speaking up. The Journal even quoted an old line from former chair Ben Bernanke, that monetary policy is ninety eight percent talk and only two percent action."
+  },
+  {
+   "speaker": "A",
+   "text": "Wait, really? Ninety eight percent talk?"
+  },
+  {
+   "speaker": "B",
+   "text": "That's the claim. Markets hang on every word the Fed says, so if the messages are mixed, the market gets jumpy."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times also had a chart-of-the-day moment on this. Its editorial board argues the Fed should hold its nerve on inflation, after what it called a shocker of a jobs report on Friday."
+  },
+  {
+   "speaker": "B",
+   "text": "So the backdrop going into Wednesday is anything but calm."
+  },
+  {
+   "speaker": "A",
+   "text": "Now, the number that gets the most attention in all of finance. The ten-year Treasury yield."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, quick explainer. When the government borrows money, it sells bonds. The yield is the interest rate investors earn on them. The ten-year is the benchmark, the rate the whole financial system leans on. Everything from mortgage rates to the value of tech stocks is measured against it."
+  },
+  {
+   "speaker": "A",
+   "text": "And it's been climbing."
+  },
+  {
+   "speaker": "B",
+   "text": "Yes. The Financial Times calls it the bond yield that rules the world, and says that after decades of declines it has been on the rise this year. Morning Brew's market table shows it at five point oh two two percent, up about eighty six basis points since the start of the year."
+  },
+  {
+   "speaker": "A",
+   "text": "Basis points. Explain."
+  },
+  {
+   "speaker": "B",
+   "text": "One basis point is one hundredth of a percentage point. So eighty six basis points is about zero point eight six percentage points. Why should you care? Because higher yields mean higher borrowing costs for mortgage holders, businesses, and governments. Investors quoted in the piece even warned of a Darwin moment, meaning the weakest borrowers might not survive."
+  },
+  {
+   "speaker": "A",
+   "text": "Speaking of governments borrowing. Washington has a deadline coming up."
+  },
+  {
+   "speaker": "B",
+   "text": "December eleventh. That's the funding deadline, and if Congress doesn't act, parts of the government shut down. The Journal says President Trump threatened that if Democrats force a shutdown, he'd pull U.S. troops from Asia, Ukraine, Africa and other parts of the world."
+  },
+  {
+   "speaker": "A",
+   "text": "Whoa. Over a spending bill?"
+  },
+  {
+   "speaker": "B",
+   "text": "Democrats want to use the bill to pressure Trump to wind down the war in Iran, and Republicans want more military spending. But the Journal also notes that neither side has actually threatened to shut the government down over its demands. So a lot of this is posturing, for now."
+  },
+  {
+   "speaker": "A",
+   "text": "And a separate Financial Times voice, Michael Strain of the American Enterprise Institute, argues Republicans should lift the debt ceiling while they can."
+  },
+  {
+   "speaker": "B",
+   "text": "The debt ceiling is the legal cap on how much the government can borrow. The argument is basically: do it before the political winds change in January, when Democrats take control of Congress."
+  },
+  {
+   "speaker": "A",
+   "text": "One more fiscal item. In New York, Governor Kathy Hochul proposed higher taxes on large corporations and wealthy residents, to raise more than three billion dollars for universal child care."
+  },
+  {
+   "speaker": "B",
+   "text": "That's a state-level story, but it's worth watching because it shows how states are hunting for revenue."
+  },
+  {
+   "speaker": "A",
+   "text": "And across the Pacific, China's leaders signaled looser fiscal and monetary policy to support growth in twenty twenty seven."
+  },
+  {
+   "speaker": "B",
+   "text": "Fiscal means government spending and taxes. Monetary means interest rates and money supply. Loosening both says Beijing is worried. The Financial Times ties it to a long real estate slowdown and weak domestic demand."
+  },
+  {
+   "speaker": "A",
+   "text": "So what's on deck this week?"
+  },
+  {
+   "speaker": "B",
+   "text": "The Fed decision Wednesday. Broadcom and Adobe both report earnings on Wednesday. Broadcom has forecast about thirty four point eight billion dollars of revenue for the quarter, up nearly ninety three percent from a year ago. Also reporting this week: Campbell's, Chewy, Costco and Lululemon. And Nvidia, which we'll get to, is expected to file its late report by Wednesday too."
+  },
+  {
+   "speaker": "A",
+   "text": "Now to geopolitics. Big night in Israel."
+  },
+  {
+   "speaker": "B",
+   "text": "Gadi Eisenkot, a former military chief who only entered politics about four years ago, told Israel's president late Sunday that he had succeeded in forming a new government. This was just hours before a midnight deadline."
+  },
+  {
+   "speaker": "A",
+   "text": "And that could end Benjamin Netanyahu's long run."
+  },
+  {
+   "speaker": "B",
+   "text": "Potentially. The Financial Times says Netanyahu has dominated Israeli politics for three decades and led the government for about twenty years in total. Eisenkot's coalition would mix leftwing, centrist and rightwing parties. Morning Brew says he called it an emergency brake, a narrow government to start, while talks continue to broaden it."
+  },
+  {
+   "speaker": "A",
+   "text": "But it's not done."
+  },
+  {
+   "speaker": "B",
+   "text": "Not at all. There's a vote in the Knesset, Israel's parliament, expected this coming week, and he needs enough support to pass it. The Economist calls the whole bid a gamble with a narrow path to power, and the Wall Street Journal says he's gambling on a high-stakes vote."
+  },
+  {
+   "speaker": "A",
+   "text": "Meanwhile the Iran war is still shaping American politics."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times says Democrats are promising to end the war when they take control of Congress in January, and the president is running out of time to change course."
+  },
+  {
+   "speaker": "A",
+   "text": "Then a story that sounds like a spy movie. Gold for oil."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times reports that Ilan Shor, a fugitive Moldovan oligarch who heads a Kremlin-backed payments company, met Ghana's finance minister and central bank chief. The idea: swap Ghanaian gold for Russian oil, and turn Ghana into a payments hub."
+  },
+  {
+   "speaker": "A",
+   "text": "Why does that matter?"
+  },
+  {
+   "speaker": "B",
+   "text": "Because Russia is trying to build ways to move money that skip the Western financial system. The paper describes the operation as a money-laundering network. Ghana is Africa's biggest gold producer, so the stakes are real."
+  },
+  {
+   "speaker": "A",
+   "text": "One quick climate note. The Journal mentions that United Nations climate talks in Turkey collapsed recently."
+  },
+  {
+   "speaker": "B",
+   "text": "Europe and countries wanting stronger action refused a deal that didn't call for moving away from fossil fuels, and there was also a fight over how much money rich countries should give poorer ones. Oil and gas are the center of that argument."
+  },
+  {
+   "speaker": "A",
+   "text": "A heads-up, listeners. None of tonight's newsletters gave oil or gold prices, so you won't find them in our market walk-through later."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, now deals. The Tesla and SpaceX merger."
+  },
+  {
+   "speaker": "B",
+   "text": "This would have been the largest merger in history. Elon Musk's two companies called off talks because they couldn't agree on price and other terms, according to a SpaceX filing."
+  },
+  {
+   "speaker": "A",
+   "text": "And the market reacted."
+  },
+  {
+   "speaker": "B",
+   "text": "Tesla stock closed about ten percent lower today. The Journal also says SpaceX may now have a bigger problem: finding another way to pay for its enormous artificial intelligence ambitions."
+  },
+  {
+   "speaker": "A",
+   "text": "So the merger was partly about money."
+  },
+  {
+   "speaker": "B",
+   "text": "The way the Journal frames it, yes. SpaceX would have benefited from being tied to Tesla. Now it's on its own."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, a quiet milestone in finance. Trading hours."
+  },
+  {
+   "speaker": "B",
+   "text": "The New York Stock Exchange and the Nasdaq now offer trading twenty three hours a day, five days a week. The new overnight session began at nine P.M. in New York on Sunday, overlapping with the start of the trading week in Asia."
+  },
+  {
+   "speaker": "A",
+   "text": "So the stock market basically never sleeps."
+  },
+  {
+   "speaker": "B",
+   "text": "Almost. The Financial Times says it could boost liquidity for investors in Asia. Liquidity just means it's easy to buy or sell without moving the price much."
+  },
+  {
+   "speaker": "A",
+   "text": "And we already saw that. Nvidia fell four percent in the new overnight session."
+  },
+  {
+   "speaker": "B",
+   "text": "We'll get to Nvidia in a second."
+  },
+  {
+   "speaker": "A",
+   "text": "Capital markets elsewhere. A Bain-backed software company in Japan canceled what would have been Japan's biggest initial public offering this year, after a cyber attack."
+  },
+  {
+   "speaker": "B",
+   "text": "An initial public offering, or I.P.O., is when a private company sells shares to the public for the first time. Bain Capital is a private equity firm, which buys companies, improves them, and later sells them. Pulling an I.P.O. because of a cyber attack tells you how seriously investors take that risk."
+  },
+  {
+   "speaker": "A",
+   "text": "And one more deal headline. A twenty four's film studio secured a five billion dollar valuation."
+  },
+  {
+   "speaker": "B",
+   "text": "Valuation is what investors think the company is worth. The Journal listed it in its catch-up section, with few details, but five billion for a film studio is a big vote of confidence."
+  },
+  {
+   "speaker": "A",
+   "text": "The company story of the day is Nvidia."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. Nvidia did not file its quarterly financial report with the Securities and Exchange Commission on Friday, when it was due. Morning Brew says CEO Jensen Huang spent days testifying to Congress before that."
+  },
+  {
+   "speaker": "A",
+   "text": "Why would you delay a report like that?"
+  },
+  {
+   "speaker": "B",
+   "text": "Nvidia said it wanted to reevaluate whether it had given its accountants all the information needed to categorize certain relationships. One concern is whether sales to a company called Megaspeed, which is tied to Alice Huang, require what are called related party disclosures. Those help investors spot conflicts of interest."
+  },
+  {
+   "speaker": "A",
+   "text": "And there's a bigger red flag."
+  },
+  {
+   "speaker": "B",
+   "text": "Nvidia acknowledged material weaknesses in its internal control over financial reporting. Translation: the systems that make sure the numbers are right weren't working well enough. It also said past reports from its outside auditor, PricewaterhouseCoopers, and some internal managers should no longer be relied upon, though it did not say investors should stop relying on its earlier financial reports."
+  },
+  {
+   "speaker": "A",
+   "text": "And the stock?"
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times says shares slid four percent in the new overnight session."
+  },
+  {
+   "speaker": "A",
+   "text": "Plus, the transcripts of those closed-door congressional meetings came out today."
+  },
+  {
+   "speaker": "B",
+   "text": "The Journal says Nvidia's top lawyer, Tim Teter, told lawmakers that Alice Huang, a former Megaspeed executive with ties to the Chinese government, asked Nvidia for a government relations job in China earlier this year."
+  },
+  {
+   "speaker": "A",
+   "text": "What's next?"
+  },
+  {
+   "speaker": "B",
+   "text": "Nvidia is expected to file by Wednesday. Huang is scheduled for a closed-door briefing with the House Intelligence Committee on Thursday. And Attorney General Todd Blanche said he doesn't believe Huang or Nvidia broke laws, though the Justice Department is still looking."
+  },
+  {
+   "speaker": "A",
+   "text": "So not over."
+  },
+  {
+   "speaker": "B",
+   "text": "Not even close. If Nvidia had to restate past results, that would bring a whole new level of scrutiny."
+  },
+  {
+   "speaker": "A",
+   "text": "Other companies. Jamie Dimon."
+  },
+  {
+   "speaker": "B",
+   "text": "The JPMorgan Chase chief executive compared using cutting-edge artificial intelligence models to defend against cyber threats to buying a fire extinguisher from the arsonists. The Financial Times says he said it at an event last month, just days after a major outage hit the bank's consumer operations."
+  },
+  {
+   "speaker": "A",
+   "text": "Ha, great line. And Microsoft had a rough week."
+  },
+  {
+   "speaker": "B",
+   "text": "Morning Brew says it was Microsoft's worst week since March twenty twenty, and that investors are shifting AI money away from chips and into cybersecurity amid fresh bubble worries."
+  },
+  {
+   "speaker": "A",
+   "text": "A bubble is when prices run way past what something is really worth. Everyone worries about it, nobody can prove it."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. And two more. Accenture dismissed its Americas chief executive, John Walsh, over an employee relationship. And Democrats are already eyeing Elon Musk. The incoming House Judiciary chair, Jamie Raskin, sent letters to SpaceX and to data center builder QTS, asking about environmental impacts and nondisclosure agreements with government officials."
+  },
+  {
+   "speaker": "A",
+   "text": "Early signs of what a Democratic Congress will focus on."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's go sector by sector. Financials and real estate first. This one's the Journal's number of the day."
+  },
+  {
+   "speaker": "B",
+   "text": "Five point nine billion dollars. That's how much in assets United Fidelity Bank had when regulators shut it down last month, the largest U.S. bank failure since twenty twenty four."
+  },
+  {
+   "speaker": "A",
+   "text": "And the reason is surprising."
+  },
+  {
+   "speaker": "B",
+   "text": "Eighty nine percent of its loans were to apartment owners. That is an unusually concentrated bet. Now, more than one point eight trillion dollars in apartment loans come due over the next decade, so investors are asking whether this bank was a one-off or an early warning."
+  },
+  {
+   "speaker": "A",
+   "text": "Why would loans coming due matter?"
+  },
+  {
+   "speaker": "B",
+   "text": "When a loan comes due, the borrower has to pay it back or refinance at today's interest rates. If rates are high, that's painful. Which links back to everything we said about the ten-year yield."
+  },
+  {
+   "speaker": "A",
+   "text": "Still real estate. A report in CRE Daily Texas, citing Newmark, says artificial intelligence could cost U.S. offices about one hundred thirty six million square feet of occupied space by twenty thirty."
+  },
+  {
+   "speaker": "B",
+   "text": "And Texas is near the front of the line. Houston could lose about thirteen point five million square feet and Dallas-Fort Worth about thirteen million, the biggest losses among fifty markets, partly because they're so big."
+  },
+  {
+   "speaker": "A",
+   "text": "Is AI bad for offices everywhere?"
+  },
+  {
+   "speaker": "B",
+   "text": "It hurts office employment in thirty nine of the fifty markets, helps in seven, and is about neutral in four. Tech hubs gain: San Jose is up three point seven percent, San Francisco three point five, Seattle two point five and New York one point nine."
+  },
+  {
+   "speaker": "A",
+   "text": "And the model is actually conservative."
+  },
+  {
+   "speaker": "B",
+   "text": "Yes, it assumes only about a quarter of potential automation is adopted within five years. If adoption runs faster, the losses deepen, especially for owners of big blocks of ordinary office space."
+  },
+  {
+   "speaker": "A",
+   "text": "The same newsletter also noted Houston apartment deal activity slowed sharply in the third quarter."
+  },
+  {
+   "speaker": "B",
+   "text": "Fewer deals, near historic lows, reversing momentum from the previous two years. Pairs with that bank story."
+  },
+  {
+   "speaker": "A",
+   "text": "Tech and AI next. The United Kingdom is trying to be the referee."
+  },
+  {
+   "speaker": "B",
+   "text": "Morning Brew says King Charles brought Nvidia, OpenAI, Anthropic and Google DeepMind to Buckingham Palace on Friday to unveil ten principles of AI development meant to head off existential risks. And Britain's spy chief said the country wants to mediate if AI conflicts arise between China and the West."
+  },
+  {
+   "speaker": "A",
+   "text": "Also, OpenAI and Anthropic said they are speeding up work on stronger cryptography standards to protect sensitive data online."
+  },
+  {
+   "speaker": "B",
+   "text": "Cryptography is the math that scrambles data so attackers can't read it. It ties into the cybersecurity theme in every story tonight."
+  },
+  {
+   "speaker": "A",
+   "text": "Consumer and retail. Record Cyber Monday."
+  },
+  {
+   "speaker": "B",
+   "text": "The Economist cites Adobe data: Americans spent fifteen point six billion dollars online on Cyber Monday, a record. The newsletter's cheeky question was, weren't consumers supposed to be anxious about costs?"
+  },
+  {
+   "speaker": "A",
+   "text": "Shoppers shop. Okay, markets."
+  },
+  {
+   "speaker": "B",
+   "text": "A caution first. These numbers come from Morning Brew's table, published Monday morning. Stock levels are as of Friday's market close, December fourth, and Bitcoin is as of seven thirty P.M. Eastern. The table shows year-to-date moves, not daily moves."
+  },
+  {
+   "speaker": "A",
+   "text": "Go."
+  },
+  {
+   "speaker": "B",
+   "text": "The S and P five hundred is at seven thousand two hundred ninety seven, up six point six percent this year. The Dow is at fifty thousand seven hundred sixty one, up five point six percent. The Nasdaq is at twenty four thousand one hundred eighty seven, up four point one percent."
+  },
+  {
+   "speaker": "A",
+   "text": "And the ten-year Treasury yield, five point oh two two percent, up about eighty six basis points. Bitcoin?"
+  },
+  {
+   "speaker": "B",
+   "text": "About forty six thousand five hundred twenty three dollars, down about forty seven percent this year. Microsoft, four hundred fifty dollars, down about six percent."
+  },
+  {
+   "speaker": "A",
+   "text": "And what about the six month and one year comparisons?"
+  },
+  {
+   "speaker": "B",
+   "text": "Honestly, I could not reliably pull those historical numbers tonight, so rather than guess, the email shows them as not available. Same for Brent oil and gold, since none of today's newsletters had them."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for our three-point recap."
+  },
+  {
+   "speaker": "B",
+   "text": "One, the Fed decides Wednesday, and the expectation is a rate hike, with the ten-year yield already above five percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Two, Tesla and SpaceX walked away from the biggest merger ever, and Nvidia's delayed filing and weak controls have investors on edge."
+  },
+  {
+   "speaker": "B",
+   "text": "Three, a bank that bet nearly everything on apartments failed, and more than one point eight trillion dollars in apartment loans are coming due."
+  },
+  {
+   "speaker": "A",
+   "text": "What to watch tomorrow?"
+  },
+  {
+   "speaker": "B",
+   "text": "The Fed meeting starts. Watch the Israeli parliament vote timing, the shutdown deadline on Friday, and any news from Nvidia ahead of its Wednesday filing."
+  },
+  {
+   "speaker": "A",
+   "text": "That's Nightly Brief. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "I'm Theo. Thanks for listening, and see you tomorrow night."
+  }
+ ]
+}
