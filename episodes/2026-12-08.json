@@ -1,0 +1,337 @@
+{
+ "id": "2026-12-08",
+ "title": "Nightly Brief - Tue, Dec 8",
+ "date": "Tue, Dec 8",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 7
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 26
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 34
+  },
+  {
+   "title": "Companies",
+   "i": 44
+  },
+  {
+   "title": "Industry Trends",
+   "i": 54
+  },
+  {
+   "title": "Markets",
+   "i": 64
+  },
+  {
+   "title": "Wrap-up",
+   "i": 68
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "A government shutdown is days away, the Federal Reserve is about to raise rates again, and one of the biggest chip companies on the planet is tangled up in a smuggling case. Just a regular Tuesday."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, that is a regular Tuesday now? I need a calmer hobby."
+  },
+  {
+   "speaker": "A",
+   "text": "Welcome to the Nightly Brief podcast, the in-depth companion to tonight's email. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. I'm the one who explains the jargon so nobody has to nod along pretending they understand it."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, macro and rates: the Fed, the ten year Treasury yield, and a Senate scramble to keep the government open. Then energy and geopolitics, with a blockade on Iran."
+  },
+  {
+   "speaker": "B",
+   "text": "After that, deals, including the New York Times buying a movie website. Then companies, where Tesla, SpaceX and Nvidia all have news. Industry trends, a quick walk through the markets, and a wrap-up."
+  },
+  {
+   "speaker": "A",
+   "text": "Quick note: tonight's mix comes from Morning Brew, the Financial Times, CRE Daily, The Economist and the Wall Street Journal. Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with the Fed. The Federal Reserve meets this week, and markets widely expect it to raise interest rates again. Morning Brew describes a looming, likely rate hike, and the Wall Street Journal is already asking not whether, but by how much more."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, quick explainer. The Fed sets a short-term interest rate, basically the price of borrowing money overnight between banks. When it hikes, loans get pricier for everyone, from companies to people with credit cards. The goal is to cool inflation, which is just prices rising too fast."
+  },
+  {
+   "speaker": "A",
+   "text": "And there's a little drama inside the building. CRE Daily reports that Fed Chair Kevin Warsh wants a quieter central bank, but other officials keep airing their own views ahead of the decision."
+  },
+  {
+   "speaker": "B",
+   "text": "So the chair wants a choir singing in harmony, and instead it's a group chat where everyone replies all."
+  },
+  {
+   "speaker": "A",
+   "text": "Ha, pretty much. Now, the ten year Treasury yield. Morning Brew has it at five point oh oh four percent, down two basis points."
+  },
+  {
+   "speaker": "B",
+   "text": "Basis point is just a hundredth of one percentage point. So two basis points is a very small move. And the yield is what the government pays to borrow money for ten years. It matters to you because mortgage rates and business loans tend to follow it. Above five percent is a big number for that benchmark."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times had it right around five point oh oh eight in early trading. Same story, still elevated."
+  },
+  {
+   "speaker": "B",
+   "text": "Here is where that bites. CRE Daily's quarterly survey says the ten year yield rose about fifty basis points after the Fed's September hike, and that made capital harder to get across commercial real estate. We'll come back to that."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, Washington. The Senate is struggling to assemble a sweeping package to keep the government running, approve military funding and pass other critical legislation. The Wall Street Journal says disputes over funding for the Iran war and food stamps are slowing everything down."
+  },
+  {
+   "speaker": "B",
+   "text": "And the deadline is the end of the week. If they miss it, parts of the government shut down. Federal workers can go unpaid and some services pause. Lawmakers may end up with a narrower stopgap, which is a short-term patch instead of a full spending plan."
+  },
+  {
+   "speaker": "A",
+   "text": "The Ukraine angle is the spicy part. Both the Financial Times and the Wall Street Journal report that President Trump has threatened to cut military funding to Ukraine and pull thousands of troops from Europe if lawmakers fail to agree on a funding deal."
+  },
+  {
+   "speaker": "B",
+   "text": "So a budget fight is now tied to a war overseas. That's the surprising part: a domestic spending argument is carrying international stakes."
+  },
+  {
+   "speaker": "A",
+   "text": "Over to trade. China's exports grew strongly in November, the Financial Times reports, putting the world's largest manufacturer on track to beat last year's record trade surplus. Year to date, exports passed four trillion dollars for the first time, and imports passed three trillion dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "Trade surplus means a country sells more abroad than it buys. A bigger surplus can mean more tension with trading partners. The U.S. publishes its own October trade data today."
+  },
+  {
+   "speaker": "A",
+   "text": "Two quick money stories. First, New York Governor Kathy Hochul proposed higher taxes on companies making more than ten million dollars a year, and on some people making two million or more, to raise over three billion dollars for free child care."
+  },
+  {
+   "speaker": "B",
+   "text": "Those need legislature approval, and the New York Times says even that would not cover universal child care. And second, a spicy one: three hundred million dollars from the TikTok settlement with the Justice Department will go to construction in Washington, including a two hundred fifty foot arch."
+  },
+  {
+   "speaker": "A",
+   "text": "Vice President JD Vance confirmed it, and the Attorney General says it's legal even though the settlement just said the money goes to the Treasurer of the United States. The Economist also took a swing at the idea in its newsletter."
+  },
+  {
+   "speaker": "B",
+   "text": "Fun fact for your dinner party: settlement money from lawsuits is funding monuments."
+  },
+  {
+   "speaker": "A",
+   "text": "On deck, the U.S. trade data today, the Fed decision this week, and that shutdown deadline at the end of the week."
+  },
+  {
+   "speaker": "A",
+   "text": "Now energy. The Wall Street Journal says senior Trump administration officials expect the U.S. naval blockade will soon stop Iran from selling any oil."
+  },
+  {
+   "speaker": "B",
+   "text": "A blockade is when a navy stops ships from getting in or out. If Iran cannot sell oil, it loses its biggest source of income. The campaign began in August, and officials say it has already driven up inflation inside Iran, drained energy reserves and cut pay."
+  },
+  {
+   "speaker": "A",
+   "text": "The goal is to force Tehran to negotiate an end to its nuclear program. But the Journal also notes growing concerns that Iran could try to punch its way out of the blockade instead."
+  },
+  {
+   "speaker": "B",
+   "text": "For oil prices, that's the risk. Brent crude, the global benchmark, was around ninety dollars and forty two cents a barrel in the Financial Times markets box, up about six tenths of a percent."
+  },
+  {
+   "speaker": "A",
+   "text": "And The Economist adds a data point: profits at Sinopec, China's second largest oil firm, were twenty five percent higher in the six months to September than a year earlier, as Chinese oil companies cash in on the Gulf crisis."
+  },
+  {
+   "speaker": "B",
+   "text": "So the same crisis that hurts some people is a windfall for others. That's commodity markets for you."
+  },
+  {
+   "speaker": "A",
+   "text": "Gold, by the way, is up about seven tenths of a percent, around three thousand seven hundred eighty four dollars. And copper rose more than one percent. More on copper in a moment."
+  },
+  {
+   "speaker": "A",
+   "text": "One more geopolitical note. Trump heads to Florida on Saturday for a record twenty three day stay, hosting a two day G twenty summit near Miami before the holidays at Mar-a-Lago."
+  },
+  {
+   "speaker": "A",
+   "text": "On to deals. The big headline: the New York Times is buying Letterboxd for three hundred thirty million dollars, from a Canadian private equity firm."
+  },
+  {
+   "speaker": "B",
+   "text": "Private equity firms buy companies, try to grow them, then sell for a profit. Letterboxd is where thirty five million people rate and review movies. Morning Brew says the price works out to about twenty two times its twenty twenty six earnings, and it is the Times' biggest purchase since The Athletic in twenty twenty two, for five hundred fifty million."
+  },
+  {
+   "speaker": "A",
+   "text": "The Times says Letterboxd will keep its free model, the current New Zealand based leaders stay on, and its editorial content will not replace the Times' own film coverage."
+  },
+  {
+   "speaker": "B",
+   "text": "Basically, your mom's favorite word game is getting a movie nerd cousin."
+  },
+  {
+   "speaker": "A",
+   "text": "Commercial real estate had a very busy deal tape, according to CRE Daily. Let's run through it. The New York Stock Exchange moved to delist Granite Point Mortgage Trust after thirty straight days below its fifteen million dollar minimum market value."
+  },
+  {
+   "speaker": "B",
+   "text": "A mortgage REIT is a company that lends money against property. It's a sign of strain in that corner."
+  },
+  {
+   "speaker": "A",
+   "text": "Farmland Partners opened a strategic review that could sell all or part of roughly seventy thousand acres. NorthPoint bought a fully leased, six hundred twenty seven thousand square foot Inland Empire industrial portfolio from Blackstone's Link Logistics for ninety two million dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "Nuveen paid two hundred forty four million dollars for a San Francisco office tower, about six hundred twenty nine dollars a square foot. Woodvale bought Atlanta's Courtland Grand Hotel from Apollo's debt arm, and Bridgeton Holdings bought the Equinox Golf Resort in Vermont."
+  },
+  {
+   "speaker": "A",
+   "text": "Plus a one hundred million dollar loan on a Miami office and retail tower, and a twenty seven million dollar refinancing of a grocery anchored center in Chico, California."
+  },
+  {
+   "speaker": "B",
+   "text": "Takeaway: money is still moving, but it's picky, favoring warehouses, grocery stores and top tier offices."
+  },
+  {
+   "speaker": "A",
+   "text": "Company news, starting with the biggest. Tesla and SpaceX called off merger talks. Morning Brew says the negotiating teams could not agree on the exchange ratio, how many SpaceX shares Tesla holders would get."
+  },
+  {
+   "speaker": "B",
+   "text": "Basically, they couldn't agree on a price. Analysts at Yorkville Ives estimated Tesla needed to be valued at four hundred seventy five dollars a share. Tesla stock had run from three forty five in late November to four twenty four on December first, then fell ten percent to three sixty eight."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times notes the math of a three and a half trillion dollar merger looked unappealing for SpaceX from the start. And Yorkville Ives says a deal could still happen later."
+  },
+  {
+   "speaker": "B",
+   "text": "And as a bonus, the New York Times is suing SpaceX for copyright, saying its chatbot Grok reproduces Times content word for word. The damages could run to billions."
+  },
+  {
+   "speaker": "A",
+   "text": "Now Nvidia. Federal prosecutors charged a Chinese tech executive, Shuwei Sam Shao, with helping divert servers with Nvidia AI chips to China, in violation of export controls. He allegedly helped place orders for Megaspeed even after Nvidia blocked sales to it in twenty twenty five."
+  },
+  {
+   "speaker": "B",
+   "text": "Export controls are rules limiting what high tech goods can be sold to certain countries. The Wall Street Journal says it's the first chip diversion prosecution since Jensen Huang's affair with an executive tied to Megaspeed became public."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times adds that Chinese smugglers are now rerouting chips through the U.K., France, Germany and Denmark, then to Hong Kong and mainland China, because European buyers face less scrutiny. Nvidia's top lawyer also rejected the idea that he had ultimate responsibility for export compliance."
+  },
+  {
+   "speaker": "B",
+   "text": "And Nvidia stock fell five point seven two percent to one hundred thirty dollars and eighty seven cents on Monday, per Morning Brew."
+  },
+  {
+   "speaker": "A",
+   "text": "Other names. Accenture fired its top U.S. executive over an undisclosed personal relationship with an employee. Eli Lilly said its experimental next generation weight loss drug beat Zepbound in a large trial."
+  },
+  {
+   "speaker": "B",
+   "text": "Dollar General plans about four hundred fifty new U.S. stores in twenty twenty seven, as grocery veteran J J Fleeman becomes CEO on January first. And Mercedes workers agreed to work two and a half extra hours a week without pay to keep German factories open."
+  },
+  {
+   "speaker": "A",
+   "text": "Tech and AI first. The Financial Times says tech groups need almost seven trillion dollars over five years to build AI infrastructure, and many are turning to insurers and annuity providers holding retirement savings."
+  },
+  {
+   "speaker": "B",
+   "text": "The worry is risky AI investments dressed up as safe assets, helped by ratings from smaller agencies instead of S and P, Moody's and Fitch. Meanwhile, Bloomberg via CRE Daily says AI neoclouds like CoreWeave plan to spend about forty percent less through twenty thirty, around seven hundred fifty four point eight billion dollars versus one point two seven trillion before, because of financing and power limits."
+  },
+  {
+   "speaker": "A",
+   "text": "Also, the Financial Times reports U.S. companies are rushing to assess risks after warnings that AI could threaten the encryption behind global information security, and a State Department payment system was shut temporarily after a hack. The Economist asks if AI cryptography breakthroughs could be the final nail for Bitcoin."
+  },
+  {
+   "speaker": "B",
+   "text": "Financials: Bitcoin was around forty seven thousand seven hundred ninety nine dollars, up four point four percent. Big swings either way."
+  },
+  {
+   "speaker": "A",
+   "text": "Industrials and materials: the U.S. is in talks with Glencore and First Quantum Minerals about the nation's third copper smelter, in Alabama, to challenge China's dominance in metals critical for AI and defense."
+  },
+  {
+   "speaker": "B",
+   "text": "And Amazon is spending nearly two billion dollars on two Puget Sound facilities to build satellites for its Leo internet program, adding fourteen hundred jobs. That's telecom. Also, some warehouses lose tenants without enough electrical power, so Prologis, Clarion and EQT are rethinking building grades."
+  },
+  {
+   "speaker": "A",
+   "text": "Real estate is the big one tonight. The CRE Daily Fear and Greed Index fell to forty from forty six, contraction territory for the first time since mid twenty twenty four."
+  },
+  {
+   "speaker": "B",
+   "text": "Fifteen percent of investors cut exposure, the highest since late twenty twenty three. Forty three percent said capital got harder to access. Multifamily sentiment hit a record low, with values down eleven percent. Distress reached about one hundred forty five billion dollars in the third quarter, the highest since twenty twelve."
+  },
+  {
+   "speaker": "A",
+   "text": "And nearly one in four investors with loans coming due next year plan to sell. That's the twenty twenty seven maturity wall."
+  },
+  {
+   "speaker": "B",
+   "text": "Also tenants suing over Yardi's rent software added forty six landlords including Greystar."
+  },
+  {
+   "speaker": "A",
+   "text": "Quick markets walk. These are Monday's closes from Morning Brew. The S and P five hundred closed at seven thousand two hundred twenty two point five four, down one point oh two percent."
+  },
+  {
+   "speaker": "B",
+   "text": "The Dow closed at fifty thousand four hundred twenty point six one, down zero point six seven percent. The Nasdaq fell one point four nine percent to twenty three thousand eight hundred twenty six."
+  },
+  {
+   "speaker": "A",
+   "text": "Ten year yield, five point oh oh four percent. Bitcoin, forty seven thousand seven hundred ninety nine dollars. Brent around ninety dollars and forty two cents, and gold around three thousand seven hundred eighty four."
+  },
+  {
+   "speaker": "B",
+   "text": "The comparison columns, six months and one year back, are not available tonight, because I couldn't reach reliable historical sources. So no guessing."
+  },
+  {
+   "speaker": "A",
+   "text": "Recap time. One: the Fed is expected to hike this week with the ten year yield above five percent. Two: a government shutdown looms by the end of the week, with Ukraine aid tangled up in the fight."
+  },
+  {
+   "speaker": "B",
+   "text": "Three: Nvidia is facing a widening chip smuggling case, Tesla and SpaceX called off their deal, and commercial real estate sentiment slid into fear."
+  },
+  {
+   "speaker": "A",
+   "text": "Tomorrow, watch the Fed, the Senate package, and any word on the Iran blockade."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the show. Thanks for listening, and go make sure your mortgage isn't floating."
+  },
+  {
+   "speaker": "A",
+   "text": "See you tomorrow night."
+  }
+ ]
+}
