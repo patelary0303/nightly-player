@@ -1,0 +1,405 @@
+{
+ "id": "2026-12-09",
+ "title": "Nightly Brief - Wed, Dec 9",
+ "date": "Wed, Dec 9",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 9
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 31
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 39
+  },
+  {
+   "title": "Companies",
+   "i": 53
+  },
+  {
+   "title": "Industry Trends",
+   "i": 71
+  },
+  {
+   "title": "Markets",
+   "i": 79
+  },
+  {
+   "title": "Wrap-up",
+   "i": 84
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Quick question, Theo. When was the last time the Federal Reserve raised interest rates, and then told you to expect two or three more next year?"
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, tonight it did exactly that. The Fed hiked, and the stock market reacted like it was on a roller coaster."
+  },
+  {
+   "speaker": "A",
+   "text": "Welcome to the Nightly Brief, the show that takes a pile of financial newsletters and turns them into a conversation. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Tonight is Wednesday, December ninth, and we have a packed show."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight. First, macro and rates: the Fed hike, what bond investors think, and a government shutdown clock that is ticking."
+  },
+  {
+   "speaker": "B",
+   "text": "Then energy and geopolitics, a missile strike in Saudi Arabia and where oil is trading. Then deals and capital markets, including a retirement account rule change that could matter to you."
+  },
+  {
+   "speaker": "A",
+   "text": "After that, companies, with one big Nvidia saga, plus a bitcoin bet that is going badly. Then industry trends in tech and real estate, a quick walk through the markets table, and a wrap-up."
+  },
+  {
+   "speaker": "B",
+   "text": "And as always, if we use a finance word, we'll explain it right there. No jargon left behind."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "Story one. The Federal Reserve raised its benchmark interest rate by a quarter of a percentage point, to a range of four to four and a quarter percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, let's translate. The benchmark rate is the rate the Fed targets for overnight loans between banks. It sounds distant, but it ripples out into almost everything: mortgages, car loans, credit cards, even what your savings account pays."
+  },
+  {
+   "speaker": "A",
+   "text": "And the vote was unanimous, all twelve members of the committee. That's a strong message."
+  },
+  {
+   "speaker": "B",
+   "text": "The stronger message is what comes next. Most officials now expect two or three more increases next year, because inflation has been stubborn."
+  },
+  {
+   "speaker": "A",
+   "text": "Inflation just means prices rising across the economy. When it won't cool off, the Fed's main tool is to make borrowing more expensive so people and companies spend less."
+  },
+  {
+   "speaker": "B",
+   "text": "Here's the spicy part. This came just days after President Trump privately pressed Fed governors to cut rates, not raise them. The FT also reports that his executive assistant, Natalie Harp, emailed Fed board members over the weekend asking for cuts."
+  },
+  {
+   "speaker": "A",
+   "text": "So the central bank went the other direction. That's a big deal for central bank independence, which is the idea that the Fed makes these calls without political pressure."
+  },
+  {
+   "speaker": "B",
+   "text": "Markets did not know what to do with it. Stocks swung around, with the major indexes falling at first and then clawing back some of their losses."
+  },
+  {
+   "speaker": "A",
+   "text": "Wait, why would stocks fall on higher rates?"
+  },
+  {
+   "speaker": "B",
+   "text": "Two reasons. Higher rates make borrowing costlier for companies, and they make safe options like bonds look more attractive compared to stocks. So money can shift away from stocks."
+  },
+  {
+   "speaker": "A",
+   "text": "Speaking of bonds. The FT says investors are betting that the European Central Bank, the Bank of England, the Fed and other big central banks will keep rates above today's levels until late in the decade."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the whole theme. The era of cheap money isn't coming back soon, because inflation is forcing everyone to stay tight."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's talk about the ten-year Treasury yield, which is the interest rate the US government pays to borrow money for ten years. Morning Brew had it at five point zero zero four percent at Tuesday's close."
+  },
+  {
+   "speaker": "B",
+   "text": "And at six thirty this morning Eastern, the FT showed it at about four point nine eight five percent, down about two basis points. A basis point is one hundredth of a percentage point. So two basis points is tiny, but traders watch every one."
+  },
+  {
+   "speaker": "A",
+   "text": "Why should a regular person care about the ten-year?"
+  },
+  {
+   "speaker": "B",
+   "text": "Because mortgage rates tend to follow it. Which brings us nicely to the housing data, but let's save that for the industry segment."
+  },
+  {
+   "speaker": "A",
+   "text": "One more macro item. The government funding fight. The House passed a narrower bill today to keep the government funded through March."
+  },
+  {
+   "speaker": "B",
+   "text": "But the Senate is dragging its feet. Senate Democrats balked at advancing a sweeping spending package, a so-called megabill, whose contents hadn't even been finalized."
+  },
+  {
+   "speaker": "A",
+   "text": "There's a great quote from the incoming Senate Democratic whip, Brian Schatz. He said they'll still avoid a shutdown, but nobody good at legislating would vote yes on a bill they haven't seen yet."
+  },
+  {
+   "speaker": "B",
+   "text": "So the two chambers are playing different strategies, and there are just days left before a shutdown. A shutdown means non-essential government services pause and many federal workers go unpaid. Markets don't love the uncertainty."
+  },
+  {
+   "speaker": "A",
+   "text": "On deck, from the newsletters. Nvidia's CEO has a closed-door hearing with the House Intelligence Committee tomorrow. And keep an eye on the Senate, because the shutdown clock is just days from running out."
+  },
+  {
+   "speaker": "B",
+   "text": "Also, the FT noted that Brazil and Canada were set to announce rate decisions today, along with US existing home sales and earnings from Adobe, Broadcom and Campbell's. The newsletters we have don't include those results, so we'll leave them there."
+  },
+  {
+   "speaker": "A",
+   "text": "Moving to energy and geopolitics. Iran-backed Houthi rebels struck the landmark Kingdom Tower in Riyadh, Saudi Arabia, and at least thirteen people were injured."
+  },
+  {
+   "speaker": "B",
+   "text": "The FT calls it the latest in a string of attacks by the group on Saudi Arabia. That matters for markets because Saudi Arabia is a giant oil producer, and attacks in the region make traders nervous about supply."
+  },
+  {
+   "speaker": "A",
+   "text": "So where's oil? At six thirty this morning Eastern, Brent crude, which is the global benchmark, was about ninety dollars and fifty-four cents a barrel, down a quarter of a percent. Us crude, called WTI, was about eighty-two dollars and twenty-five cents."
+  },
+  {
+   "speaker": "B",
+   "text": "So no panic spike in the pre-market numbers, but it's a region to watch. The Wall Street Journal's reader mail today even mentioned disputes over funding for the Iran war as part of the budget fight."
+  },
+  {
+   "speaker": "A",
+   "text": "Gold, meanwhile, was flat at about three thousand seven hundred seventy-one dollars an ounce on the Comex exchange."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Economist has a piece on how America's Gulf allies are angry with Donald Trump and with Democrats alike. It argues that Mr Trump has accelerated the breaking of the Gulf's old order, with no replacement in sight."
+  },
+  {
+   "speaker": "A",
+   "text": "Translation: the traditional deal where the US protects Gulf partners is wobbling, and the officials there are, quote, startlingly frightened. That's a long-term risk for energy markets."
+  },
+  {
+   "speaker": "B",
+   "text": "It's a slow burn story, but it's the kind that moves oil over years, not days."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for deals. Our first one isn't a deal, it's a deal that's stuck. Polymarket's attempt to raise one billion dollars at a valuation above twenty billion dollars has been held up."
+  },
+  {
+   "speaker": "B",
+   "text": "Polymarket is a prediction market, a site where people bet on the outcomes of real events. Valuation just means what investors think the whole company is worth."
+  },
+  {
+   "speaker": "A",
+   "text": "The FT says investors are fretting over competition from its rival Kalshi and a political backlash against the sector."
+  },
+  {
+   "speaker": "B",
+   "text": "So even in a hot corner of the market, the funding window can slam shut when the mood sours."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, something that could affect your own wallet. The Labor Department issued a final rule that opens employer retirement plans like 401(k)s to alternative assets, including crypto, private credit and private infrastructure."
+  },
+  {
+   "speaker": "B",
+   "text": "Alternative assets just means investments outside plain stocks and bonds. Private credit is loans made by investment firms instead of banks. Employers have been wary, because they could get sued if an exotic investment went bad."
+  },
+  {
+   "speaker": "A",
+   "text": "The new rule shields employers from those lawsuits, as long as they properly vet the investments."
+  },
+  {
+   "speaker": "B",
+   "text": "Why now? Morning Brew says the firms that sell these products have pushed for this, because their usual big clients, like hedge funds and endowments, have already put in lots of money and aren't looking for more."
+  },
+  {
+   "speaker": "A",
+   "text": "Fans say regular savers are missing out on wealth building. Critics say the rewards come with more risk and less liquidity, which means it can be harder to sell when you need your cash."
+  },
+  {
+   "speaker": "B",
+   "text": "The Labor Department said some asset managers are considering putting five to fifteen percent of 401(k) money into private markets. Experts expect most employers to add target-date funds, which bundle many asset types, rather than offering crypto directly."
+  },
+  {
+   "speaker": "A",
+   "text": "Last deal, and it's fun. Manchester United's shares in New York jumped nearly fourteen percent after the Telegraph reported that Saudi investors discussed buying the club for as much as ten billion dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "Qatari investors are reportedly interested too, which could set off a bidding war. The stock is up fifty-two percent this year even though the team is second to last in the Premier League."
+  },
+  {
+   "speaker": "A",
+   "text": "So the business is winning while the team is losing. And per Premier League rules, Saudi Arabia's sovereign wealth fund would have to sell its stake in Newcastle United for a deal to go through."
+  },
+  {
+   "speaker": "B",
+   "text": "Fans, by the way, delayed a match last weekend by blocking the team bus to protest the owners."
+  },
+  {
+   "speaker": "A",
+   "text": "On to companies, and the day's biggest saga is Nvidia. There are four pieces here, so let's go step by step."
+  },
+  {
+   "speaker": "B",
+   "text": "One. The Justice Department indicted Shuwei Shao, the CEO of a Chinese electronics company, for allegedly helping Megaspeed secretly route export-restricted Nvidia AI chips to China."
+  },
+  {
+   "speaker": "A",
+   "text": "Megaspeed is a Singapore data center company. Export controls are rules limiting what advanced technology can be sold to certain countries, and these chips are on the restricted list."
+  },
+  {
+   "speaker": "B",
+   "text": "Megaspeed denies employing or authorizing the Chinese executive charged with diverting chips. Meanwhile, the New York Times reported that several Megaspeed executives were in touch with China's top spy agency."
+  },
+  {
+   "speaker": "A",
+   "text": "Two. Nvidia cut CEO Jensen Huang's annual pay to one dollar and gave up one hundred eighty-nine million dollars in unvested equity awards."
+  },
+  {
+   "speaker": "B",
+   "text": "Unvested means stock he hadn't yet fully earned. He forfeited it. Meanwhile finance chief Colette Kress and legal counsel Tim Teter will each get fifteen million dollars in retention bonuses, which are payments to keep people from leaving."
+  },
+  {
+   "speaker": "A",
+   "text": "Three. Nvidia filed its delayed quarterly report, showing more than sixty-five billion dollars in net income on one hundred fifteen point eight billion dollars of revenue."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, really? Sixty-five billion in profit in one quarter. That's more than half of revenue showing up as profit. The company also disclosed details of its ongoing investigations."
+  },
+  {
+   "speaker": "A",
+   "text": "Four. No criminal charges against Nvidia or Mr Huang so far, but he is still being scrutinized over whether the company did enough to follow export rules, and he faces that closed-door House hearing tomorrow."
+  },
+  {
+   "speaker": "B",
+   "text": "The big takeaway: record profits, but regulatory and political heat is rising."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, Citigroup. US regulators have told the bank they won't lift punitive consent orders until it shows greater progress fixing longstanding deficiencies in its risk and control systems."
+  },
+  {
+   "speaker": "B",
+   "text": "A consent order is basically a regulator saying fix these problems, or else. Until they're lifted, the bank is under a microscope."
+  },
+  {
+   "speaker": "A",
+   "text": "Then Flutter, the world's largest listed online gambling company. It's battling tax authorities' demands for as much as one point two billion dollars in extra payments."
+  },
+  {
+   "speaker": "B",
+   "text": "And one more. Trump Media and Technology Group, which owns Truth Social, has a two and a half billion dollar bitcoin bet that is unraveling."
+  },
+  {
+   "speaker": "A",
+   "text": "Bitcoin has fallen about twenty percent since late November, when the company borrowed four hundred fifty million dollars to pay off bondholders who financed its bitcoin purchases."
+  },
+  {
+   "speaker": "B",
+   "text": "That triggered multiple margin calls from Blockchain.com, which lent the money. A margin call is a lender demanding more collateral when the value of what's pledged falls."
+  },
+  {
+   "speaker": "A",
+   "text": "The stock is at an all-time low, and the market value has dropped from above five billion dollars to under one billion. President Trump holds roughly forty percent. And this all comes ahead of a planned merger with a nuclear fusion start-up."
+  },
+  {
+   "speaker": "B",
+   "text": "A reminder that leverage works both ways."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends. First, tech and AI. The FT says US tech stocks were expected to open lower as investor confidence in the AI trade keeps waning. The Nasdaq has lost nearly fifteen percent since its October high."
+  },
+  {
+   "speaker": "B",
+   "text": "And there's a cluster of AI worry stories. The National Security Agency said foreign actors are actively targeting leading AI companies' technology, though it denied reports that it asked OpenAI and Anthropic to slow cryptography research."
+  },
+  {
+   "speaker": "A",
+   "text": "Microsoft's president, Brad Smith, warned that AI is slipping beyond our control and laid out five steps, including legal limits and global cooperation. He told the FT that US lawmakers are resigned to the probability of an AI catastrophe."
+  },
+  {
+   "speaker": "B",
+   "text": "And IBM jumped about six point seven five percent, because investors think it'll benefit from the race to strengthen encryption against AI attacks."
+  },
+  {
+   "speaker": "A",
+   "text": "The Economist also has a piece asking whether America should steal technology from foreign firms, noting its spies are gathering intelligence to help businesses compete with China, plus a look at stealthier Chinese hackers."
+  },
+  {
+   "speaker": "B",
+   "text": "Now real estate. Existing home sales fell six point two percent in November to a seasonally adjusted annual rate of three point four nine million. That's the lowest in sixteen years."
+  },
+  {
+   "speaker": "A",
+   "text": "Mortgage rates above seven percent this fall have scared off buyers, and economic uncertainty isn't helping. Sellers face tough choices about cutting prices or pulling listings."
+  },
+  {
+   "speaker": "B",
+   "text": "The Journal says sales in 2026 will likely fall below four million for the first time since nineteen ninety-five, and economists expect more weakness next year. Which connects right back to the Fed: higher rates, tougher housing."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's run the markets table. Equity levels come from Morning Brew's Tuesday close. The S&P five hundred closed at seven thousand two hundred fifty-seven, up about half a percent."
+  },
+  {
+   "speaker": "B",
+   "text": "The Dow was at fifty thousand seven hundred thirty-nine, up point six three percent. The Nasdaq was at twenty-four thousand twenty-six, up point eight four percent."
+  },
+  {
+   "speaker": "A",
+   "text": "The ten-year Treasury yield was five point zero zero four percent at Tuesday's close, and about four point nine eight five percent at six thirty this morning."
+  },
+  {
+   "speaker": "B",
+   "text": "Brent oil was about ninety dollars fifty-four cents, gold about three thousand seven hundred seventy-one, and bitcoin about forty-seven thousand four hundred seventy-two dollars at four thirty Tuesday, down about four tenths of a percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Important caveat: these levels predate the Fed announcement, so they don't capture the roller-coaster reaction. And we couldn't get reliable past levels for six months or a year ago tonight, so those columns say not available. We don't guess."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the three-point recap. One: the Fed raised rates to four to four and a quarter percent and signaled two or three more hikes in twenty twenty-seven."
+  },
+  {
+   "speaker": "B",
+   "text": "Two: Nvidia is posting huge profits while a chip-smuggling case widens and its CEO faces a closed-door hearing tomorrow."
+  },
+  {
+   "speaker": "A",
+   "text": "Three: housing is at a sixteen-year low for sales, and Washington has just days to avoid a shutdown."
+  },
+  {
+   "speaker": "B",
+   "text": "What to watch tomorrow: that House Intelligence hearing, the Senate's shutdown negotiations, and how markets digest the Fed's message."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the Nightly Brief. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Thanks for listening, and we'll see you tomorrow night."
+  }
+ ]
+}
