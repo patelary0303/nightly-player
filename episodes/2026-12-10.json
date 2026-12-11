@@ -1,0 +1,365 @@
+{
+ "id": "2026-12-10",
+ "title": "Nightly Brief - Thu, Dec 10",
+ "date": "Thu, Dec 10",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 7
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 29
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 43
+  },
+  {
+   "title": "Companies",
+   "i": 50
+  },
+  {
+   "title": "Industry Trends",
+   "i": 59
+  },
+  {
+   "title": "Markets",
+   "i": 68
+  },
+  {
+   "title": "Wrap-up",
+   "i": 74
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Quick question. What do you get when the Federal Reserve raises interest rates, the president calls it stupidity, and the stock market's fear gauge jumps more than twenty percent in a single afternoon?"
+  },
+  {
+   "speaker": "B",
+   "text": "A very eventful Thursday. Welcome to Nightly Brief, I'm Theo."
+  },
+  {
+   "speaker": "A",
+   "text": "And I'm Maya. Tonight we're digging into why Wall Street is rattled, a government shutdown clock that is ticking toward midnight tomorrow, and a big power change in Israel."
+  },
+  {
+   "speaker": "B",
+   "text": "Plus a subpoena for Nvidia, tankers and the Strait of Hormuz, and a very strange fact about cars and spare tires."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, Macro and Rates, which is the money and inflation stuff. Then Energy, Commodities and Geopolitics. After that Deals and Capital Markets, Companies, a quick tour of industry trends, and then a walk through the markets numbers."
+  },
+  {
+   "speaker": "B",
+   "text": "And a note for fans of the show. We only cover what's new today. Last night we told you the Fed raised rates, so tonight is about the fallout."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, the Fed. Quick recap for anyone who just joined. On Wednesday the Federal Reserve raised its key interest rate by a quarter of a percentage point, to a range of four to four point two five percent."
+  },
+  {
+   "speaker": "B",
+   "text": "And let's explain that. The Fed sets the rate that banks charge each other for overnight loans. It ripples out to your credit card, your car loan and your mortgage. Raise it, and borrowing gets pricier, which is meant to cool the economy and slow down rising prices."
+  },
+  {
+   "speaker": "A",
+   "text": "The new part tonight is the reaction. The Financial Times says the decision was unanimous, and the Fed chair, Kevin Warsh, talked about what he called synchronous tightening, meaning central banks around the world tightening together."
+  },
+  {
+   "speaker": "B",
+   "text": "Which, in plain English, is a lot of central banks all hitting the brakes at once."
+  },
+  {
+   "speaker": "A",
+   "text": "And the president was not thrilled. Donald Trump wrote that the Fed is doing everything possible to kill the economy, and said that quote, stupidity, not success, causes inflation."
+  },
+  {
+   "speaker": "B",
+   "text": "Here's the wild part. Morning Brew and the Financial Times both report that a Trump aide, Natalie Harp, emailed members of the Fed's board before the vote, urging them to cut rates."
+  },
+  {
+   "speaker": "A",
+   "text": "Wait, really? An aide emailing the people who set interest rates?"
+  },
+  {
+   "speaker": "B",
+   "text": "Really. Morning Brew calls it unprecedented. Warsh told reporters he did not receive one, and said the people who did didn't see them as consequential. He also said he's still interested in hearing the president's views."
+  },
+  {
+   "speaker": "A",
+   "text": "So why did the Fed keep hiking? Because inflation won't quit. Morning Brew rattled off the numbers. Core PCE, which is the Fed's favorite inflation gauge and strips out food and energy, rose to three point three percent in October."
+  },
+  {
+   "speaker": "B",
+   "text": "That was a bit hotter than economists expected. And core CPI, which is the consumer price index version, rose zero point three percent. Governor Christopher Waller had said that if it hit that level, the Fed should consider a bigger half point hike."
+  },
+  {
+   "speaker": "A",
+   "text": "And wholesale inflation, the prices businesses pay each other, hit six point five percent over the year, the highest since twenty twenty two. Overall inflation was three point eight percent in October, and the Fed's goal is two."
+  },
+  {
+   "speaker": "B",
+   "text": "So Warsh expects two more hikes next year, and some officials penciled in three."
+  },
+  {
+   "speaker": "A",
+   "text": "Now, the market side. The Wall Street Journal says that this afternoon's consumer price index report reinforced bets on a string of rate hikes. All eleven sectors of the S and P five hundred ended lower, and the market's so-called fear gauge, the VIX, surged more than twenty percent."
+  },
+  {
+   "speaker": "B",
+   "text": "The VIX measures how much traders expect stocks to swing. When it jumps, people are buying insurance against a drop. And there's an old Wall Street saying the Journal quotes: bull markets don't die of old age, they get killed by the Fed."
+  },
+  {
+   "speaker": "A",
+   "text": "The worry is that selloffs can spiral, and hurt the economy more than the Fed intended. For a regular person, higher rates mean pricey borrowing, and more volatile retirement accounts."
+  },
+  {
+   "speaker": "B",
+   "text": "One more thing on that. The Financial Times columnist Robert Armstrong wrote that the market's first reaction to a steely, unified Fed was puzzling. That was before today's drop."
+  },
+  {
+   "speaker": "A",
+   "text": "Alright, second macro story. The government shutdown. The clock is running out."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick background. The government needs Congress to pass funding bills. If it doesn't, parts of the government shut down. On Wednesday the House passed a stopgap funding bill, three hundred forty four to seventy four, which would fund things through March."
+  },
+  {
+   "speaker": "A",
+   "text": "But the Senate has been the holdout. Republicans there wanted a bigger deal. Tonight the Journal reports that Senate Majority Leader John Thune threw in the towel on a big legislative package he'd hoped to pass before Republicans lose control of Congress in January."
+  },
+  {
+   "speaker": "B",
+   "text": "So the Senate is now expected to vote tomorrow on a narrow measure to keep the government funded through March. Morning Brew says funding lapses at midnight tomorrow."
+  },
+  {
+   "speaker": "A",
+   "text": "And there's a geopolitical wrinkle. Morning Brew says President Trump threatened to pull troops from Ukraine and Europe if a shutdown happens."
+  },
+  {
+   "speaker": "B",
+   "text": "So, what to watch tomorrow? That Senate vote. If it passes, the shutdown is avoided."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's shift to oil and geopolitics. The Financial Times reports that US military and energy officials met shipowners and commodity traders in London behind closed doors, and urged them to send more oil tankers through the Strait of Hormuz."
+  },
+  {
+   "speaker": "B",
+   "text": "The Strait of Hormuz is a narrow waterway near Iran, and a big slice of the world's oil moves through it. Officials reportedly pleaded with shipowners to take on more risk. That tells you shippers are nervous."
+  },
+  {
+   "speaker": "A",
+   "text": "And Brent crude, the global oil benchmark, was about ninety dollars and four cents a barrel this morning, up about zero point four percent. Gold was about thirty seven hundred sixty one dollars an ounce."
+  },
+  {
+   "speaker": "B",
+   "text": "Which means gold hovering near thirty eight hundred. And speaking of gold, Morning Brew points out that the top trending Google search this year in news was gold rate today. Make of that what you will."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, Iran. The Financial Times has a long reported piece on how the plan to topple Iran's regime fell apart. It says that for a few fateful days the operation hinged not just on two huge militaries, but on a ragtag group of exiled Kurdish fighters in mountain hideouts."
+  },
+  {
+   "speaker": "B",
+   "text": "It's an investigative feature, so I'd read it for the backstory rather than for tomorrow's trades."
+  },
+  {
+   "speaker": "A",
+   "text": "Big political news in Israel. The Wall Street Journal reports that former general Gadi Eisenkot won enough support in the Knesset to oust Benjamin Netanyahu, who is the country's longest serving prime minister."
+  },
+  {
+   "speaker": "B",
+   "text": "Eisenkot is a centrist, and the coalition he's put together is diverse but fragile. It even includes some ultra Orthodox voters he made sweeping concessions to win over. The Economist notes his new government has a bulging in tray."
+  },
+  {
+   "speaker": "A",
+   "text": "And Netanyahu says he'll fight. Analysts expect him to try to unravel the coalition from the opposition benches."
+  },
+  {
+   "speaker": "B",
+   "text": "Now Ukraine. Secretary of State Marco Rubio called Ukrainian President Zelenskyy ungrateful, as he tried to play down the odds of an imminent peace deal. Zelenskyy had said that the Trump administration did not want Kyiv to win."
+  },
+  {
+   "speaker": "A",
+   "text": "And the Financial Times says Ukraine's security would need as much as nine hundred billion dollars over ten years if it doesn't join NATO after a ceasefire, based on calculations with western partners."
+  },
+  {
+   "speaker": "B",
+   "text": "Nine hundred billion. For scale, that's almost a trillion dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "Last one in this block. Trade. Morning Brew reports that the European Union proposed new measures aimed at China, including a so-called kill switch, which would let the EU quickly impose tariffs and export limits on countries that retaliate against its trade rules."
+  },
+  {
+   "speaker": "B",
+   "text": "A tariff trigger, basically. Something to keep an eye on for global supply chains."
+  },
+  {
+   "speaker": "A",
+   "text": "It's a quieter night for classic deals, so let's talk about the corner of capital markets that never sleeps. Crypto."
+  },
+  {
+   "speaker": "B",
+   "text": "Bitcoin is wobbly. The Economist's figure of the day says bitcoin has lost twenty percent of its value since the second of December."
+  },
+  {
+   "speaker": "A",
+   "text": "But Morning Brew says bitcoin jumped six percent yesterday, to about fifty thousand three hundred seventy six dollars, as of six p m Eastern. So it's whipsawing."
+  },
+  {
+   "speaker": "B",
+   "text": "What helped yesterday? Google researchers published a paper that calmed fears about the threat to bitcoin from quantum computers, which could eventually break today's encryption. That lifted crypto focused stocks. Strategy, the company that holds a huge pile of bitcoin, rose almost nine percent."
+  },
+  {
+   "speaker": "A",
+   "text": "And the Economist is asking whether bitcoin is dead for real this time. It points to a cryptography breakthrough as potentially the final nail. And in a separate opinion piece, it argues America needs more Warren Buffett and less bitcoin."
+  },
+  {
+   "speaker": "B",
+   "text": "That's an opinion, not a fact, but it tells you the mood. Crypto sentiment is shaky."
+  },
+  {
+   "speaker": "A",
+   "text": "Also in finance. JPMorgan has proposed a pyramid shaped skyscraper in London. The Journal ran the designs. Fun fact, no word on the cost in the newsletter."
+  },
+  {
+   "speaker": "A",
+   "text": "Company news. First, Nvidia, which keeps hogging headlines."
+  },
+  {
+   "speaker": "B",
+   "text": "Last night we covered the earnings and Jensen Huang's one dollar salary. Today there's more. Nvidia filed its long delayed quarterly report, and it revealed a grand jury subpoena regarding Megaspeed, a Singapore based customer under investigation over smuggling AI chips to China."
+  },
+  {
+   "speaker": "A",
+   "text": "Morning Brew adds that the S E C, the Justice Department and the Commerce Department are all looking at Nvidia's relationship with Megaspeed and other customers, as well as export controls."
+  },
+  {
+   "speaker": "B",
+   "text": "Meanwhile, Huang went back to Washington for another closed door session, this time with the House Intelligence Committee. According to remarks the Journal saw, Nvidia plans to keep ownership of its processors and require cloud partners to disclose who the end users are."
+  },
+  {
+   "speaker": "A",
+   "text": "So Nvidia is trying to show it can police where its chips end up. The Financial Times columnist Robert Armstrong says the way Nvidia's recent share price gains melted away shows how easy it is to puncture the image of the indispensable chief executive."
+  },
+  {
+   "speaker": "B",
+   "text": "Next. Spotify laid off four hundred people in a restructuring meant to move faster and cut costs, according to Morning Brew."
+  },
+  {
+   "speaker": "A",
+   "text": "And luxury. The Financial Times says top brands including Louis Vuitton and Gucci are closing stores across China, as an economic slowdown and changing tastes force a rethink of past exuberance."
+  },
+  {
+   "speaker": "B",
+   "text": "TikTok is the first company fined under Australia's teen social media ban. The fine is two hundred forty thousand dollars, for failing to provide documents on compliance. Australia has accused big platforms of slow walking the ban."
+  },
+  {
+   "speaker": "A",
+   "text": "And a stat from a survey Morning Brew cites: ninety one percent of Australian teens said their social media use didn't change."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for a quick lap around the industries. Tech and AI first."
+  },
+  {
+   "speaker": "B",
+   "text": "Two stories. Nvidia, which we covered, and a fun one: OpenAI and Anthropic are each putting one hundred million dollars toward a two hundred forty million dollar housing initiative in San Francisco."
+  },
+  {
+   "speaker": "A",
+   "text": "The goal is to fund up to twenty five hundred homes that have stalled because of high construction costs and interest rates. The state says it needs more than eighty thousand new homes. The AI boom helped fuel the affordability crisis, which is why this is notable."
+  },
+  {
+   "speaker": "B",
+   "text": "Real estate, part two. The Journal reports a super El Niño is battering Southern California's coast with record tides and erosion. Buyer interest is cooling, and some sellers are slashing prices on oceanfront homes."
+  },
+  {
+   "speaker": "A",
+   "text": "Healthcare. Novo Nordisk and the National Institutes of Health will study a GLP one drug as a treatment for long covid."
+  },
+  {
+   "speaker": "B",
+   "text": "GLP one drugs are the class behind the popular weight loss shots. Researchers are testing whether they could help with long covid. It's early."
+  },
+  {
+   "speaker": "A",
+   "text": "Autos and industrials. The Wall Street Journal reported, and Morning Brew relayed, that more car companies are dropping the spare tire. Edmunds says twenty twenty five was the first model year when a majority of new vehicles lacked one."
+  },
+  {
+   "speaker": "B",
+   "text": "Reasons: cost, weight and space. Leaving it out trims about fifty pounds, which slightly helps fuel economy and electric range. If you want one, aftermarket kits run four hundred to six hundred dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "And in defense, The Economist has a leader on what to do about the increasing risk of war in space. Its argument is that what people do in space continues what they do on Earth, so space won't be peaceful while Earth isn't, but it's still worth aiming for rules."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, the numbers. A note on timing. Morning Brew's stock figures are Wednesday's closes, and we don't have Thursday's closing levels. The Journal said every sector of the S and P five hundred fell today, so Thursday's close is lower than these."
+  },
+  {
+   "speaker": "B",
+   "text": "The S and P five hundred closed Wednesday at seven thousand two hundred fifty eight, basically flat. The Nasdaq was twenty four thousand sixty three, up zero point one five percent. The Dow was fifty thousand seven hundred thirty five, down a hair."
+  },
+  {
+   "speaker": "A",
+   "text": "The ten year Treasury yield was four point nine three seven percent, down seven basis points, according to Morning Brew."
+  },
+  {
+   "speaker": "B",
+   "text": "A basis point is one one hundredth of a percentage point. So seven basis points is zero point zero seven. That yield is what the government pays to borrow for ten years, and it influences mortgage rates."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times had it at four point nine four seven this morning. Brent was about ninety dollars, gold about thirty seven sixty one, and bitcoin about fifty thousand dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "And we couldn't verify the six month and one year comparisons tonight, so those show as not available."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's recap. One, the Fed's hike is no longer the surprise. The fallout is, with the president's anger, stubborn inflation, and a selloff in stocks."
+  },
+  {
+   "speaker": "B",
+   "text": "Two, a shutdown is possible by midnight tomorrow unless the Senate votes for the narrow bill."
+  },
+  {
+   "speaker": "A",
+   "text": "Three, Nvidia faces a grand jury subpoena tied to the Megaspeed chip case, and Israel is about to get a new prime minister."
+  },
+  {
+   "speaker": "B",
+   "text": "What to watch tomorrow? The Senate vote on funding, the market's reaction to the CPI report, and how Netanyahu fights back."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the show. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Thanks for listening, and see you tomorrow."
+  }
+ ]
+}
