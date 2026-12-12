@@ -1,0 +1,297 @@
+{
+ "id": "2026-12-11",
+ "title": "Nightly Brief - Fri, Dec 11",
+ "date": "Fri, Dec 11",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 5
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 23
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 32
+  },
+  {
+   "title": "Companies",
+   "i": 37
+  },
+  {
+   "title": "Industry Trends",
+   "i": 46
+  },
+  {
+   "title": "Markets",
+   "i": 53
+  },
+  {
+   "title": "Wrap-up",
+   "i": 57
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Stocks fell almost three percent in one day, Bitcoin lost more than five percent, and oil dropped over five percent. Hi everybody, I'm Maya, and yes, Thursday was a rough one."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Welcome to Nightly Brief for Friday, December eleventh. Tonight is the in-depth companion to your email, so grab a snack and a seat belt."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's tonight's lineup. First, the inflation report that spooked Wall Street, plus a bond market that is ignoring the Treasury secretary, and a government shutdown clock that ends at midnight."
+  },
+  {
+   "speaker": "B",
+   "text": "Then energy and geopolitics, including a Saudi nuclear deal with strings attached and a very busy day in the Ukraine story. After that, deals, companies like Nvidia and Birkenstock, industry trends from real estate to Big Law, and a walk through the markets numbers."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's go."
+  },
+  {
+   "speaker": "B",
+   "text": "Starting with the report that rattled everyone. On Thursday the Bureau of Labor Statistics said the consumer price index, which is the standard scoreboard for inflation, fell zero point one percent in November. That is the first monthly drop since June."
+  },
+  {
+   "speaker": "A",
+   "text": "Great news, right? Prices fell! Except, wait, here's the catch. Over the full year, inflation is running at three point seven percent. A year ago it was two point seven percent. So prices fell a little last month, but they are still climbing much faster than they were."
+  },
+  {
+   "speaker": "B",
+   "text": "Think of it like a pot of water that cooled off a few degrees but is still boiling. Also, Morning Brew points out that October's number was only an estimate, because last year's government shutdown left a gap in the data."
+  },
+  {
+   "speaker": "A",
+   "text": "The part that really bothered investors was core inflation. Core strips out food and energy, because those bounce around a lot. Core rose zero point two percent on the month and two point nine percent over the year, helped along by shelter costs up zero point four percent, household furnishings up zero point seven percent, and car insurance up zero point eight percent."
+  },
+  {
+   "speaker": "B",
+   "text": "And gas prices dropped eight point six percent in November, to about three dollars and forty-five cents a gallon. That is what pulled the headline number down. Groceries went the other way, up zero point six percent in the month and three point one percent over the year. Tomatoes are up twenty-four percent, thanks to tariffs on Mexican tomatoes, bad weather and disease."
+  },
+  {
+   "speaker": "A",
+   "text": "Why does Wall Street care about core? Because the Federal Reserve cares. The Fed raised interest rates on Wednesday, and traders now think another hike could come in January, and maybe one more in March."
+  },
+  {
+   "speaker": "B",
+   "text": "Let's explain that. The Fed controls a short-term interest rate that sets the tone for all borrowing, from credit cards to mortgages to company loans. Higher rates make borrowing more expensive, which cools the economy and can squeeze growth stocks, especially in the AI world, where companies borrow a lot to build."
+  },
+  {
+   "speaker": "A",
+   "text": "So the sell-off on Thursday was broad. According to Morning Brew, the S and P five hundred fell two point nine one percent, to about seven thousand forty-seven. The Dow dropped three point one three percent, to about forty-nine thousand one hundred and forty-nine. And the Nasdaq slid three point oh three percent, to about twenty-three thousand three hundred thirty-four."
+  },
+  {
+   "speaker": "B",
+   "text": "The ten-year Treasury yield, the rate the government pays to borrow for ten years, ended Thursday at four point nine two nine percent, down one basis point. A basis point is one hundredth of a percentage point, so tiny moves get described that way."
+  },
+  {
+   "speaker": "A",
+   "text": "Now here's a fun twist from the Financial Times. Treasury Secretary Scott Bessent told investors back in September to quote, bet against me if you want. And, well, investors are doing exactly that."
+  },
+  {
+   "speaker": "B",
+   "text": "In July, the United States and Japan did their first joint move in nearly thirty years to prop up the yen, Japan's currency. The yen jumped from about one hundred sixty-three per dollar to about one hundred fifty-three. But it has now slid back to about one hundred sixty-one."
+  },
+  {
+   "speaker": "A",
+   "text": "And the ten-year yield is near four point nine percent, higher than the four point seven percent it hit even after Bessent boosted debt buybacks in August to calm a bond sell-off. Remember, yields rise when bond prices fall, and the yield sets the cost of new borrowing for the whole country."
+  },
+  {
+   "speaker": "B",
+   "text": "The takeaway for a regular person: a stronger economy plus rising interest rate expectations is pushing borrowing costs up, and the administration is struggling to push them back down. That can show up in mortgage rates and car loans."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, Washington. Government funding runs out at one oh one on Saturday morning. The Senate cleared a procedural vote on a stopgap bill that would fund the government through March nineteenth, and the House already passed it."
+  },
+  {
+   "speaker": "B",
+   "text": "But Republican Senator Rick Scott is holding up the final vote, demanding a commitment to vote on making daylight saving time permanent. Yes, really. Daylight saving time is holding up the government."
+  },
+  {
+   "speaker": "A",
+   "text": "Wall Street Journal reporting suggests the real fights are bigger. Democrats take control of both chambers in a few weeks, so their incentive to cut a deal is shrinking, and the big sticking point is Democratic demands to restrict funds for the Iran war. A stopgap just delays the argument to March."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times and Morning Brew both say the Senate is expected to pass it. If it does, the government stays open through the holidays."
+  },
+  {
+   "speaker": "A",
+   "text": "And on deck: that Senate vote and the Saturday morning deadline, plus a Senate Banking Committee hearing next week on chip export policy, and the G twenty summit in Miami."
+  },
+  {
+   "speaker": "B",
+   "text": "Over to energy and the world. Brent crude, the global oil benchmark, was down five point three seven percent to eighty-five dollars and thirty-four cents at six thirty Friday morning, according to the Financial Times. Gold edged up about a third of a percent to about thirty-seven hundred thirty-six dollars an ounce."
+  },
+  {
+   "speaker": "A",
+   "text": "Oil falling that sharply on a day when stocks fall too usually signals worry about demand. Traders are betting a slowing economy needs less fuel. For you, cheaper crude can eventually mean cheaper gas, which already dropped in November."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the Saudi story. Days before a multibillion-dollar nuclear energy accord was expected to take effect, President Trump doubled down on a demand that Saudi Arabia establish diplomatic relations with Israel."
+  },
+  {
+   "speaker": "A",
+   "text": "But the Saudis have refused to normalize relations until Israel agrees to a pathway toward a possible Palestinian state. The deal would give the kingdom American nuclear technology and expertise, potentially unlocking billions of dollars of business for American companies."
+  },
+  {
+   "speaker": "B",
+   "text": "Then there is China. Trump called Xi Jinping to offer condolences over the fatal beating of a Chinese man, Liang Jie Cai, in a New York subway attack last month. He arranged for more than a dozen relatives to travel to the United States for the funeral."
+  },
+  {
+   "speaker": "A",
+   "text": "It comes ahead of their fourth in-person meeting this year, at next week's G twenty in Miami. Trade tensions persist, and detentions of American scholars in China and a Chinese-born student in the United States are adding friction."
+  },
+  {
+   "speaker": "B",
+   "text": "And Ukraine had a busy day. The Wall Street Journal says Trump announced a ceasefire over Russia's Christmas after a call with Putin. But the Economist reports that a car bomb exploded in Kyiv on Friday morning, killing four Ukrainian military personnel, which the magazine says signals a violent new phase of the war."
+  },
+  {
+   "speaker": "A",
+   "text": "Also in Ukraine, central bank governor Andriy Pyshnyi said he will leave office this month amid growing tensions with President Zelenskyy. His resignation letter said effective economic policymaking requires mutual trust between institutions. The Economist's figure of the day is wild: the CIA estimates six Russians are dying for every Ukrainian."
+  },
+  {
+   "speaker": "B",
+   "text": "One more, from the Financial Times. South Africa's ambassador in Washington offered sweeping minerals concessions and up to thirty-one billion dollars of liquefied natural gas purchases, to mend ties and secure an invitation to the G twenty."
+  },
+  {
+   "speaker": "A",
+   "text": "Deals now. A quieter day for megadeals, but there is a notable legal merger. Hogan Lovells Cadwalader plans to combine with Cahill Gordon and Reindel, a New York rival that has lost a series of partners."
+  },
+  {
+   "speaker": "B",
+   "text": "It is the latest in a string of combinations for Hogan Lovells, which completed its merger with Cadwalader this year. Mergers like this are how law firms bulk up to compete for the biggest clients."
+  },
+  {
+   "speaker": "A",
+   "text": "On the credit side, CRE Daily says commercial mortgage bond issuance, plus a type of package called commercial real estate collateralized loan obligations, reached one hundred fifty-three point three billion dollars through mid-November, up eighteen point two percent from a year earlier."
+  },
+  {
+   "speaker": "B",
+   "text": "A collateralized loan obligation is just a pool of loans sliced up and sold to investors. Apartment bridge loans and single-asset deals are leading the way. The special-servicing rate, which measures loans in trouble, eased to eleven point six five percent in November, still seventy-nine basis points above a year ago."
+  },
+  {
+   "speaker": "A",
+   "text": "And a reality check on refinancing. After the December Fed hike, forty point nine billion dollars of maturing apartment loans can't be refinanced without fresh equity. That is thirty-five percent of the one hundred eighteen billion coming due over the next two years."
+  },
+  {
+   "speaker": "B",
+   "text": "On to companies, starting with Nvidia. Jensen Huang told a House intelligence committee that Nvidia has proposed renting out chips it currently sells, in what the Financial Times calls a significant change to its business model."
+  },
+  {
+   "speaker": "A",
+   "text": "The idea is aimed at billions of dollars of hardware it sells to regional cloud companies exposed to smuggling risks. Renting would let Nvidia keep track of who is actually using its AI chips."
+  },
+  {
+   "speaker": "B",
+   "text": "And there is Washington drama. Ahead of a bruising hearing next week, Commerce Secretary Howard Lutnick privately urged senators to blame Treasury Secretary Scott Bessent for the lapses that let Nvidia chips end up in China. Lutnick says he was executing Bessent's policy. Bessent last month accused Lutnick's department of stalling a crackdown on suspected smuggling."
+  },
+  {
+   "speaker": "A",
+   "text": "Now Principal Financial Group. Customers of the huge four oh one k provider have been locked out for days. The outage entered its ninth day on Friday. The company took customer systems offline on December third after spotting suspicious activity a day earlier."
+  },
+  {
+   "speaker": "B",
+   "text": "Customers can't check balances, change investments or withdraw money online. Principal says savings and insurance coverage remain secure, but its shares are down more than eighteen percent this week."
+  },
+  {
+   "speaker": "A",
+   "text": "Then Birkenstock, which crashed twenty-three percent to about twenty-five dollars. It projected slower sales growth as it tries to rely less on its Boston clog. Investors hate slowing growth, and this was a harsh reminder."
+  },
+  {
+   "speaker": "B",
+   "text": "JPMorgan wants to build a giant glass pyramid in London's Canary Wharf, designed by Foster and Partners. About twelve thousand workers, three million square feet, and a price tag around three point nine billion dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "It would be finished by about twenty thirty-two. But the bank says it is all contingent on a friendly business climate, after the UK announced it will double a tax on banks until twenty twenty-eight. JPMorgan says it will offset up to one hundred fifty-five million dollars of that with cuts elsewhere."
+  },
+  {
+   "speaker": "B",
+   "text": "And in media, Disney wants to renew Jimmy Kimmel's deal but slash costs, according to the Wall Street Journal, and Morning Brew says James Cameron signed a sweeping film and television deal with Skydance. Also, Time named Anthropic CEO Dario Amodei its Person of the Year. Morning Brew notes Anthropic went public in November at a one point five trillion dollar valuation."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends now. Technology and AI first. The Financial Times says a global tech sell-off deepened as higher rate expectations fueled a weeks-long flight from the once-dominant AI trade. Nasdaq one hundred futures pointed to a one percent lower open on Friday, after Thursday's three point three percent decline."
+  },
+  {
+   "speaker": "B",
+   "text": "The Economist adds that stock markets have been tuning out President Trump on tariffs. After he walked back several threats, traders started pricing in what the Economist calls Trump always chickens out."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times also reports the biggest law firms are committing hundreds of millions of dollars to AI. What began as a build versus buy debate is now a race over who can best use data, technology and lawyers, and it is forcing firms to rethink the billable hour."
+  },
+  {
+   "speaker": "B",
+   "text": "Real estate next. Prologis expects logistics demand near record highs in twenty twenty-seven, with build-to-suit starts topping one hundred million square feet. Origin projects three point nine percent apartment rent growth next year as supply dries up."
+  },
+  {
+   "speaker": "A",
+   "text": "Tech and AI firms, led by Google and Anthropic, signed forty-five percent of large office leases in the third quarter, about six point one million square feet. And the Army is opening nine installations to private data center and power projects on twenty-five year leases."
+  },
+  {
+   "speaker": "B",
+   "text": "Energy and industrials had a smaller day, apart from that oil move. For consumer and policy, a federal hemp ban took effect Friday, capping products at zero point four milligrams of THC, which could make an estimated ninety-five percent of hemp products illegal in a thirty-eight point seven billion dollar market."
+  },
+  {
+   "speaker": "A",
+   "text": "And a JPMorgan report found that states legalizing sports betting saw bankruptcy and auto loan delinquency up twenty-five percent, with a caveat that it can't prove direct causation."
+  },
+  {
+   "speaker": "B",
+   "text": "Time for the markets table. Stock levels are Thursday's closes from Morning Brew, and Bitcoin is as of four thirty p.m. Eastern. Oil, gold and yields come from the Financial Times at six thirty Friday morning."
+  },
+  {
+   "speaker": "A",
+   "text": "The S and P five hundred sits near seven thousand forty-seven, down two point nine percent. The Dow is near forty-nine thousand one hundred forty-nine, down three point one percent. The Nasdaq is near twenty-three thousand three hundred thirty-four, down three percent."
+  },
+  {
+   "speaker": "B",
+   "text": "The ten-year yield was four point nine two nine percent at Thursday's close and four point eight nine one in the Friday morning check. Brent was eighty-five thirty-four, gold about thirty-seven thirty-six, and Bitcoin about forty-seven thousand two hundred thirty-four dollars, down five and a half percent."
+  },
+  {
+   "speaker": "A",
+   "text": "One honest note: we could not get reliable numbers for six months ago or a year ago tonight, so those comparison columns say not available. We would rather skip a number than make one up."
+  },
+  {
+   "speaker": "B",
+   "text": "Time for the three-point recap. One, inflation cooled on the month but stayed hot underneath, so traders now expect more Fed hikes, and stocks took a big hit."
+  },
+  {
+   "speaker": "A",
+   "text": "Two, bond yields are stubbornly near four point nine percent despite Treasury efforts, and Washington faces a shutdown deadline at one oh one Saturday morning."
+  },
+  {
+   "speaker": "B",
+   "text": "Three, Nvidia, Principal Financial and Birkenstock show how company stories can shift fast, from chip renting to a locked-out four oh one k to a clog-fueled stumble."
+  },
+  {
+   "speaker": "A",
+   "text": "What to watch tomorrow: whether the Senate passes the funding bill before the deadline, whether the tech sell-off continues, and what happens next in Ukraine."
+  },
+  {
+   "speaker": "B",
+   "text": "This has been Nightly Brief. I'm Maya."
+  },
+  {
+   "speaker": "A",
+   "text": "And I'm Theo. Thanks for listening, and see you tomorrow."
+  }
+ ]
+}
