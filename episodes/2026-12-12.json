@@ -1,0 +1,381 @@
+{
+ "id": "2026-12-12",
+ "title": "Nightly Brief - Sat, Dec 12",
+ "date": "Sat, Dec 12",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 9
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 26
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 36
+  },
+  {
+   "title": "Companies",
+   "i": 38
+  },
+  {
+   "title": "Industry Trends",
+   "i": 67
+  },
+  {
+   "title": "Markets",
+   "i": 72
+  },
+  {
+   "title": "Wrap-up",
+   "i": 78
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "A monkey with a stuffed orangutan, a delivery fight in New York, and a streaming giant stealing the World Cup. That is a very strange Saturday night."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, all three of those are real? Because that sounds like three different shows that got mixed up."
+  },
+  {
+   "speaker": "A",
+   "text": "All real. I'm Maya, and this is the Nightly Brief, your weekend edition."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Tonight we have a quiet weekend for the calendar, but a loud one for the headlines."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, the markets and interest rates, because stocks bounced back on Friday and the ten year Treasury yield slipped."
+  },
+  {
+   "speaker": "B",
+   "text": "Then oil, which just hit its lowest price in four months, and the politics behind that."
+  },
+  {
+   "speaker": "A",
+   "text": "After that, companies: Amazon versus New York City, Netflix versus Fox, a retirement account outage that is now over a week long, and a new pill from Eli Lilly."
+  },
+  {
+   "speaker": "B",
+   "text": "Then a quick industry roundup, a walk through the markets table, and a recap. One heads up. Tonight's brief is built from a single newsletter, so we're keeping to what it told us."
+  },
+  {
+   "speaker": "A",
+   "text": "Fair warning accepted. Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with the scoreboard. After a rough Thursday, stocks climbed back on Friday. The Nasdaq rose about one point one percent, the S and P five hundred rose about zero point three percent, and the Dow actually slipped about zero point three percent."
+  },
+  {
+   "speaker": "B",
+   "text": "So a split decision. Quick vocabulary check for anyone new. The S and P five hundred is an index, basically a basket of five hundred big American companies, and it's the number most people mean when they say the market. The Dow is a smaller basket of thirty famous companies, and the Nasdaq leans heavily toward tech."
+  },
+  {
+   "speaker": "A",
+   "text": "And the reason for Thursday's tumble, according to the newsletter, was investor worry about artificial intelligence and high interest rates."
+  },
+  {
+   "speaker": "B",
+   "text": "Those two worries are connected, actually. When interest rates are high, the money companies borrow costs more, and future profits are worth less in today's dollars. That hits fast growing tech stocks the hardest, because their big payoffs are far away."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's the part I like. The bounce wasn't enough to save the week. Stocks still finished with a losing week overall."
+  },
+  {
+   "speaker": "B",
+   "text": "So Friday was more of a recovery than a victory lap. Think of it like stubbing your toe and then walking it off. You're moving again, but it still hurts."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the bond market. The yield on the ten year US Treasury ended at four point eight eight three percent, down five basis points on the day."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, two terms. A Treasury is a loan you make to the US government. You hand over money, and the government pays you interest. The yield is the interest rate you effectively earn on it."
+  },
+  {
+   "speaker": "A",
+   "text": "And a basis point?"
+  },
+  {
+   "speaker": "B",
+   "text": "A basis point is one hundredth of a percentage point. So five basis points is zero point zero five percent. It sounds tiny, but in the bond world, a move of five basis points in one day is noticeable."
+  },
+  {
+   "speaker": "A",
+   "text": "Why should a regular person care about the ten year yield?"
+  },
+  {
+   "speaker": "B",
+   "text": "Because it's a kind of benchmark for borrowing costs across the economy. Mortgage rates, car loans and company borrowing tend to move with it. Nearly four point nine percent is a high number compared with what many people are used to, and that helps explain why investors are so nervous about rates."
+  },
+  {
+   "speaker": "A",
+   "text": "So a small drop in yield is a little breathing room, not a cure."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. Breathing room, not a cure."
+  },
+  {
+   "speaker": "A",
+   "text": "One more thing in this section. The newsletter says lawmakers managed to keep the government open. That's the headline version, and it doesn't give details on how, so we won't guess."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. What we can say is that a government shutdown is when funding runs out and parts of the government stop operating. Markets generally dislike that kind of uncertainty, so avoiding it is a relief."
+  },
+  {
+   "speaker": "A",
+   "text": "On deck. Tonight's newsletter doesn't list any upcoming data releases or earnings, so there's nothing to flag there. Weekend, remember."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, oil. This one is dramatic. Brent crude, the global benchmark for oil prices, fell about six point one five percent to eighty two dollars and seventy five cents a barrel."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, really? Six percent in one day for oil is a big move. For a sense of scale, that's like your grocery bill dropping six percent overnight."
+  },
+  {
+   "speaker": "A",
+   "text": "And it's the lowest level in four months."
+  },
+  {
+   "speaker": "B",
+   "text": "What's behind it? The newsletter points to two political events. The House voted to rein in the Iran war, and Benjamin Netanyahu lost power in Israel."
+  },
+  {
+   "speaker": "A",
+   "text": "So let's translate. Oil prices are very sensitive to conflict in the Middle East, because a lot of the world's oil comes from or passes through that region. When traders see a war possibly winding down, they expect less disruption to supply, and prices fall."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. A barrel is just a standard measure of oil, about forty two gallons. And Brent is named for a North Sea oil field, but it's used as the price reference for oil all over the world."
+  },
+  {
+   "speaker": "A",
+   "text": "Why does this matter for you? Lower oil usually means cheaper gasoline and cheaper shipping, and that can ease inflation, which is the general rise in prices."
+  },
+  {
+   "speaker": "B",
+   "text": "That's a hopeful link, but I'd be careful. The newsletter doesn't say gas prices will fall tomorrow. It only reports the oil price drop and the political news behind it."
+  },
+  {
+   "speaker": "A",
+   "text": "Fair. Two other news items from the weekend roundup. A federal appeals court ruled that the Defense Department can't punish Senator Mark Kelly over a video urging troops not to follow unlawful orders."
+  },
+  {
+   "speaker": "B",
+   "text": "And sadly, authorities said two people were killed in a shooting at a mosque in Milwaukee. The newsletter doesn't give more details, so we'll leave it there."
+  },
+  {
+   "speaker": "A",
+   "text": "Deals and capital markets. Tonight's newsletter didn't carry any mergers, IPOs or funding rounds, so this section takes a rest. The closest thing is the Netflix rights story, and we'll cover it under companies."
+  },
+  {
+   "speaker": "B",
+   "text": "Honestly, a night off sounds nice. Even bankers need a weekend."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for companies. Story one is my favorite. New York City is about to overhaul how Amazon delivers packages."
+  },
+  {
+   "speaker": "B",
+   "text": "Set it up for me."
+  },
+  {
+   "speaker": "A",
+   "text": "Mayor Zohran Mamdani and the City Council agreed on final language for a bill aimed at Amazon's last mile delivery system. Last mile just means the final leg of a package's trip, from the warehouse to your door. The bill is expected to pass next week."
+  },
+  {
+   "speaker": "B",
+   "text": "Here's the background. Amazon uses a program of smaller subcontracted delivery companies, called delivery service partners, plus gig workers. Critics say the drivers use Amazon routes, wear Amazon uniforms and deliver almost only Amazon packages, but they aren't Amazon employees."
+  },
+  {
+   "speaker": "A",
+   "text": "The new law is called the Delivery Protection Act, backed by the Teamsters union. It sets stricter safety standards for drivers and gives smaller delivery companies more independence."
+  },
+  {
+   "speaker": "B",
+   "text": "And it gives Amazon four options. One, hire delivery workers as employees. Two, work with carriers like UPS and the Postal Service. Three, use third party contractors or independent gig workers through a new Flex program. Four, keep the current partner program, but with guardrails so drivers can operate with genuine independence."
+  },
+  {
+   "speaker": "A",
+   "text": "Amazon is not happy. It spent more than ten million dollars in twenty twenty six lobbying against the bill. Lobbying means paying people to influence lawmakers."
+  },
+  {
+   "speaker": "B",
+   "text": "An Amazon spokesperson said the bill would jeopardize more than forty partner companies and their five thousand workers, and bring more congestion, longer delivery times and higher costs."
+  },
+  {
+   "speaker": "A",
+   "text": "And Amazon is taking its case to customers. It put up banners warning New Yorkers about price increases of about five dollars per order."
+  },
+  {
+   "speaker": "B",
+   "text": "The mayor's office disputes that. It said that under one scenario, costs could rise by two dollars and eighty cents per package. So both sides agree there might be a cost, they just disagree on the size."
+  },
+  {
+   "speaker": "A",
+   "text": "And New York might not be the only one. A similar ordinance was proposed in Chicago in September, so copycat laws could spread around the country."
+  },
+  {
+   "speaker": "B",
+   "text": "So if you shop online, watch this one. It's a test case for how much responsibility a giant company has for the people who deliver its boxes."
+  },
+  {
+   "speaker": "A",
+   "text": "Story two. Netflix reportedly won the US streaming rights to the twenty thirty and twenty thirty four men's World Cups, for about four billion dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "That's a lot of money to pay for two soccer tournaments. And the report says Netflix beat the next closest bidders, including Fox and Amazon, by at least seven hundred million dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "Fox is furious. It decried FIFA's decision to move the tournament to a streaming service for the first time. The National Association of Broadcasters called it a sucker punch to American sports fans."
+  },
+  {
+   "speaker": "B",
+   "text": "Netflix has a response. It plans to make games available on all of its subscription tiers, and to partner with bars and public viewing spaces. It also pushed back on the idea that broadcast TV is free. About eighty five percent of US households pay for TV, through cable or similar services, according to the Census Bureau."
+  },
+  {
+   "speaker": "A",
+   "text": "There's an ad angle too. FIFA is keeping hydration breaks, short pauses in each half, for the next two World Cups. Those generated roughly five hundred million dollars for Fox this year, so they could boost Netflix's growing advertising business."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, the hydration breaks make that much money? They're basically built in commercial breaks. Smart."
+  },
+  {
+   "speaker": "A",
+   "text": "One catch for American viewers. The twenty thirty tournament is hosted by Spain, Portugal and Morocco, and twenty thirty four by Saudi Arabia. Those time zones aren't friendly to US viewing, unlike this year's tournament in North America, which set US ratings records."
+  },
+  {
+   "speaker": "B",
+   "text": "So early mornings. Coffee sales may go up."
+  },
+  {
+   "speaker": "A",
+   "text": "Story three is a serious one. A system outage at Principal Financial, one of the country's largest four oh one k providers, has kept people out of their accounts for nine days as of Friday."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick explainer. A four oh one k is the retirement savings account many employers offer. You put in money from your paycheck and invest it. Principal runs these accounts for many companies."
+  },
+  {
+   "speaker": "A",
+   "text": "This is a new development since our earlier coverage. Employers like American Express have noted that their employees' accounts were affected. Principal said it first detected suspicious activity on December second, and took its systems offline the next day to protect customer information."
+  },
+  {
+   "speaker": "B",
+   "text": "The downside is that people can't check their balances, make changes or make withdrawals. Taking systems offline is a protective move, but nine days is a long time to be locked out of your own retirement money."
+  },
+  {
+   "speaker": "A",
+   "text": "And the newsletter doesn't give a date for when service returns, so that's one to keep an eye on."
+  },
+  {
+   "speaker": "B",
+   "text": "If you have a four oh one k, it's a reminder to know which company holds it, and to keep an eye on official notices."
+  },
+  {
+   "speaker": "A",
+   "text": "Story four. The FDA approved Eli Lilly's GLP one pill, called Foundayo, for treating type two diabetes."
+  },
+  {
+   "speaker": "B",
+   "text": "GLP one drugs are the class of medicines behind a lot of the buzz around weight loss and diabetes treatment. They mimic a hormone that helps control blood sugar. Having a pill matters, because the newsletter says this should give the drug wider reach."
+  },
+  {
+   "speaker": "A",
+   "text": "Right, pills are often easier for people than other forms of treatment. The newsletter doesn't say anything about price, so we won't speculate."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends, quick hits. First, tech and AI. SpaceX is building a sixty four foot wall around a Mississippi data center, hoping to reduce noise that has drawn complaints from neighbors."
+  },
+  {
+   "speaker": "B",
+   "text": "A data center is a giant building full of computers, and AI needs a lot of them. They're loud, mostly from cooling fans. So here's a very physical side effect of the AI boom. Someone has to build a wall."
+  },
+  {
+   "speaker": "A",
+   "text": "Also in tech, and this one is a cybersecurity story. Passports of famous people, including OpenAI's Sam Altman, Prince Harry and Meghan Markle, were published after a cybersecurity researcher hacked several countries' immigration systems."
+  },
+  {
+   "speaker": "B",
+   "text": "That's a reminder that digital systems holding sensitive data are targets, which loops back to the Principal outage. Different cause, same theme."
+  },
+  {
+   "speaker": "A",
+   "text": "Healthcare we already covered with Lilly. Financials and retirement, same with Principal. And telecom and media, Netflix. So the rest of the industries are quiet tonight."
+  },
+  {
+   "speaker": "A",
+   "text": "Now let's walk the markets table. Stock numbers are from Friday's market close, and Bitcoin is from five thirty PM Eastern."
+  },
+  {
+   "speaker": "B",
+   "text": "Nasdaq, twenty three thousand five hundred eighty eight, up one point oh nine percent. S and P five hundred, seven thousand sixty six, up zero point two eight percent. Dow, forty eight thousand nine hundred ninety four, down zero point three two percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Ten year Treasury yield, four point eight eight three percent, down five basis points. Brent crude, eighty two seventy five a barrel, down six point one five percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Bitcoin, about forty six thousand six hundred sixty three dollars, down one point four one percent."
+  },
+  {
+   "speaker": "A",
+   "text": "What's missing is gold, which the newsletter didn't include. And the comparisons with six months and a year ago? We couldn't reach a reliable source for those tonight, so the table says n a. We never guess a number."
+  },
+  {
+   "speaker": "B",
+   "text": "Good policy. If a number isn't verified, it doesn't go in."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the recap. Three things to remember. One, stocks bounced back Friday, but it was still a losing week, and the ten year yield sits near four point nine percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Two, oil fell to a four month low on Iran war and Israeli political news, and that could ease some price pressure if it lasts."
+  },
+  {
+   "speaker": "A",
+   "text": "Three, Amazon's delivery model in New York is about to be rewritten, Netflix grabbed the World Cup, and a four oh one k outage is now nine days old."
+  },
+  {
+   "speaker": "B",
+   "text": "What to watch next week. Whether New York's Council passes the Delivery Protection Act, whether Principal restores access, and whether oil keeps sliding."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the Nightly Brief. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Get some rest, and we'll see you tomorrow night."
+  }
+ ]
+}
