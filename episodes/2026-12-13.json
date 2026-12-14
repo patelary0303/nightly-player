@@ -1,0 +1,453 @@
+{
+ "id": "2026-12-13",
+ "title": "Nightly Brief - Sun, Dec 13",
+ "date": "Sun, Dec 13",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 9
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 33
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 49
+  },
+  {
+   "title": "Companies",
+   "i": 55
+  },
+  {
+   "title": "Industry Trends",
+   "i": 73
+  },
+  {
+   "title": "Markets",
+   "i": 88
+  },
+  {
+   "title": "Wrap-up",
+   "i": 94
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "A Chinese party boss gets purged, and the suspected reason is artificial intelligence. Theo, are we living in a spy thriller?"
+  },
+  {
+   "speaker": "B",
+   "text": "Maya, tonight it kind of feels that way. A powerful official in Shanghai is out, executives are being hauled in for questioning, and an entire industry just got very nervous."
+  },
+  {
+   "speaker": "A",
+   "text": "Welcome to the Nightly Brief podcast. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. It's Sunday, December thirteenth, and this is the companion to your email, with the extra context and the explainers."
+  },
+  {
+   "speaker": "A",
+   "text": "Quick heads up. Sunday newsletters are lighter and there are no fresh market closing numbers tonight, so we'll lean on the week ahead, which is stacked."
+  },
+  {
+   "speaker": "B",
+   "text": "Here's what's on tonight's show. The central bank meeting in Europe where a rate hike is expected, and a stock market that's about ten percent off its high."
+  },
+  {
+   "speaker": "A",
+   "text": "Then the world stage: a big summit in Florida, protests in Israel, and two women who could reshape European politics."
+  },
+  {
+   "speaker": "B",
+   "text": "After that, the fall of a famous investor's empire, a movie weekend with its own nickname, and a deep dive into China's AI crackdown. Ready?"
+  },
+  {
+   "speaker": "A",
+   "text": "Born ready. Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with money. The big event this week is the European Central Bank, usually shortened to the ECB, which meets on Thursday."
+  },
+  {
+   "speaker": "B",
+   "text": "And the expectation, according to The Economist, is that it will raise interest rates. Not cut them. Raise them."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, quick explainer for anyone newer to this. What does a central bank actually do when it raises rates?"
+  },
+  {
+   "speaker": "B",
+   "text": "Think of the central bank as the thermostat for the economy. Its main rate sets the price of borrowing money. When it goes up, loans, mortgages and credit cards get more expensive, people spend less, and prices cool off."
+  },
+  {
+   "speaker": "A",
+   "text": "So raising rates is the central bank hitting the brakes on purpose."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly, and the reason they'd hit the brakes is inflation. Inflation just means prices rising across the economy over time. In the euro zone, the countries that share the euro, inflation was three point seven percent in November compared with a year earlier."
+  },
+  {
+   "speaker": "A",
+   "text": "And the ECB's target is what, around two percent?"
+  },
+  {
+   "speaker": "B",
+   "text": "Right, so three point seven is almost twice the target. That's the line The Economist used, almost twice. One member of the ECB's governing council, Emmanuel Moulin, said that a further increase will probably be necessary."
+  },
+  {
+   "speaker": "A",
+   "text": "That's a pretty strong hint. Central bankers usually speak in code, and this is about as close to plain English as it gets."
+  },
+  {
+   "speaker": "B",
+   "text": "It is. And here's why a regular person should care. If you hold a European loan, travel to Europe, or own stocks of companies that sell there, higher European rates ripple outward. A stronger push on borrowing costs there can affect everything from exchange rates to company profits."
+  },
+  {
+   "speaker": "A",
+   "text": "Now let's cross the Atlantic, because the Wall Street Journal had a fun number tonight. The number is ten percent."
+  },
+  {
+   "speaker": "B",
+   "text": "That's roughly how far the S and P five hundred, the index of five hundred big American companies, sits below its peak. In stock market lingo, a drop of ten percent from the high is called a correction."
+  },
+  {
+   "speaker": "A",
+   "text": "Correction. Which sounds like your teacher grading your homework."
+  },
+  {
+   "speaker": "B",
+   "text": "Ha, a little bit. But WSJ columnist James Mackintosh makes a calming point. Drops of this size historically happen about once a year. So it's uncomfortable, but it's not unusual."
+  },
+  {
+   "speaker": "A",
+   "text": "And he says it's nowhere near enough to make even the most dovish Fed step in. Dovish means a central banker who leans toward lower rates to help growth."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, the opposite is hawkish, someone who leans toward higher rates to fight inflation. His point is that the Federal Reserve, the American central bank, won't rush to rescue the market over a ten percent dip."
+  },
+  {
+   "speaker": "A",
+   "text": "And here's the wait, really moment. The S and P is still up for the year, and it has tripled since its twenty twenty low."
+  },
+  {
+   "speaker": "B",
+   "text": "Tripled! So if you've been investing a while, a ten percent dip is a bump on a very big hill. The bigger concern for the Fed is that investors who don't feel poor keep spending, and that keeps upward pressure on inflation."
+  },
+  {
+   "speaker": "A",
+   "text": "So good news for your portfolio is, awkwardly, slightly bad news for rate cuts."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the tension. Strong spending means prices stay hot, and hot prices mean the Fed stays cautious."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's do the on deck list, the things to watch this week. Thursday is the ECB decision."
+  },
+  {
+   "speaker": "B",
+   "text": "Also Thursday, Commerce Secretary Howard Lutnick testifies at a public Senate hearing. We'll come back to why that matters. And Monday, the leaders of the world's largest economies meet for the G twenty."
+  },
+  {
+   "speaker": "A",
+   "text": "And Thursday afternoon, a certain pair of blockbuster movies arrive. But that's a Companies story."
+  },
+  {
+   "speaker": "B",
+   "text": "Patience, Maya. We're getting there."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's go to the world stage. Monday, the G twenty summit begins in Florida, at Donald Trump's Miami golf resort. It runs two days."
+  },
+  {
+   "speaker": "B",
+   "text": "The Economist says the agenda includes artificial intelligence and energy supply chains. A supply chain is just the path that materials and goods take from where they're made to where they're used."
+  },
+  {
+   "speaker": "A",
+   "text": "And the headline inside the headline is a meeting. It's the fourth this year between Mr. Trump and China's president Xi Jinping."
+  },
+  {
+   "speaker": "B",
+   "text": "Fourth. That tells you how much the relationship between the two biggest economies drives everything from chip prices to what's on store shelves. When those two leaders talk, markets pay attention."
+  },
+  {
+   "speaker": "A",
+   "text": "Now to Israel. The Economist says Binyamin Netanyahu was ousted on Thursday as prime minister after nineteen years in power. We covered that shift last night, so here's the new part."
+  },
+  {
+   "speaker": "B",
+   "text": "The Wall Street Journal reports hundreds of hard-line protesters fought with police in Tel Aviv, after Mr. Netanyahu called for a protest. Thousands took part in demonstrations Saturday night."
+  },
+  {
+   "speaker": "A",
+   "text": "And it turned violent. Some masked men set fires, police used water cannons and stun grenades, and the main highway through Tel Aviv was disrupted for hours."
+  },
+  {
+   "speaker": "B",
+   "text": "The WSJ framed it as a combative start to the former prime minister's effort to topple Israel's newly formed government. So the government is barely out of the gate and already facing a street challenge."
+  },
+  {
+   "speaker": "A",
+   "text": "Why does this matter for markets, Theo?"
+  },
+  {
+   "speaker": "B",
+   "text": "Political stability in the Middle East feeds into oil. Last night's brief had Brent crude, the global oil benchmark, at a four month low as the Iran war pressure eased. Instability can reverse that mood quickly, so it's worth watching, though tonight's newsletters didn't give an oil price."
+  },
+  {
+   "speaker": "A",
+   "text": "Good caveat. Next, a story about Europe's political future that I find genuinely fascinating. Two women: Italy's prime minister Giorgia Meloni and France's Marine Le Pen."
+  },
+  {
+   "speaker": "B",
+   "text": "The setup is this. Meloni came in with hard right views, but she has governed pragmatically and works with the European Union rather than fighting it. Now people are wondering whether Le Pen, a leading contender in France's coming presidential election, will follow that path."
+  },
+  {
+   "speaker": "A",
+   "text": "They've had a fractious relationship, but Le Pen recently visited Rome, which the WSJ says signaled a rapprochement. That's a fancy word for a warming of relations."
+  },
+  {
+   "speaker": "B",
+   "text": "The stakes are big. France and Italy are two of the largest economies in Europe. If a more hard right leaning pair works together, it could change EU policy on spending, immigration, and trade, and that has consequences for European bonds and the euro."
+  },
+  {
+   "speaker": "A",
+   "text": "One more sad one in the catch-up pile. Blasts at a Serbian arms plant killed eleven people and injured more than sixteen hundred."
+  },
+  {
+   "speaker": "B",
+   "text": "That is a heavy number. It's a reminder that defense manufacturing, which is booming in Europe, is also dangerous work. We don't have more detail from tonight's newsletter, so we'll leave it there."
+  },
+  {
+   "speaker": "A",
+   "text": "Deals tonight are quiet, which makes sense for a Sunday. Axios Pro Rata didn't land in the inbox today."
+  },
+  {
+   "speaker": "B",
+   "text": "But one capital markets headline caught my eye from the Wall Street Journal's catch-up section: AI fears are pushing Bitcoin's rebels into an unlikely alliance with Wall Street."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, for the record, we only have the headline for that one, so let's not invent a plot."
+  },
+  {
+   "speaker": "B",
+   "text": "Fair. But the headline alone is a fun idea. Bitcoin was built as an outsider alternative to big banks, and the suggestion is that worries about artificial intelligence are pulling crypto fans and traditional finance closer together."
+  },
+  {
+   "speaker": "A",
+   "text": "Bitcoin fans and bankers, holding hands. Wild."
+  },
+  {
+   "speaker": "B",
+   "text": "It is. We'll look for the details when more reporting lands. Meanwhile, in the markets segment, you'll hear why we can't give you a Bitcoin price tonight."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's talk companies, starting with a cautionary tale. Carl Icahn."
+  },
+  {
+   "speaker": "B",
+   "text": "For decades he was one of Wall Street's most feared investors, the kind of activist who buys a stake in a big company and pushes it to change. The WSJ says he spent decades outmaneuvering corporate giants."
+  },
+  {
+   "speaker": "A",
+   "text": "And now his own empire is in trouble. Icahn Enterprises, the public company that holds his stocks and a collection of businesses, is described as crumbling."
+  },
+  {
+   "speaker": "B",
+   "text": "The numbers are rough. The investment portfolio, once the financial engine, is on the verge of losing more than one billion dollars this year. And shares in the company are down nearly sixty percent this year."
+  },
+  {
+   "speaker": "A",
+   "text": "Sixty percent. And from the twenty thirteen high, a ninety eight percent drop."
+  },
+  {
+   "speaker": "B",
+   "text": "Ninety eight. If you'd put one hundred dollars in at the top, you'd have about two dollars left. That's the wait really moment of the night."
+  },
+  {
+   "speaker": "A",
+   "text": "What's the lesson for regular people?"
+  },
+  {
+   "speaker": "B",
+   "text": "Even legends get humbled. Concentrated bets and big debts can hurt anyone, and diversification, spreading your money across many things, exists for a reason."
+  },
+  {
+   "speaker": "A",
+   "text": "Now our second company story. The Economist mentions Nvidia, America's top chipmaker, in the context of a scandal."
+  },
+  {
+   "speaker": "B",
+   "text": "Here's what we know from the newsletter. Commerce Secretary Howard Lutnick testifies Thursday, and he is under fire amid claims that his department failed to enforce export controls on semiconductors to China. That issue was thrust into public view by a scandal at Nvidia."
+  },
+  {
+   "speaker": "A",
+   "text": "Export controls are rules limiting which advanced technologies can be sold to certain countries."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. The U.S. restricts sales of the most advanced chips to China because they can be used for powerful AI systems. The accusation is that those rules weren't enforced strictly enough. The newsletter doesn't give the details of the Nvidia scandal, so we'll stay with what it says."
+  },
+  {
+   "speaker": "A",
+   "text": "Which ties right into the G twenty and the Trump and Xi meeting. Chips are a major bargaining chip."
+  },
+  {
+   "speaker": "B",
+   "text": "Pun appreciated. Okay, now the fun one."
+  },
+  {
+   "speaker": "A",
+   "text": "Dunesday! That's the nickname for Thursday afternoon, when Avengers: Doomsday and Dune: Part Three both hit the big screen."
+  },
+  {
+   "speaker": "B",
+   "text": "The Wall Street Journal says movie theaters are preparing for an invasion. They're hiring new staff, testing equipment, stockpiling supplies, and getting ready for late nights and overflowing trash cans."
+  },
+  {
+   "speaker": "A",
+   "text": "Overflowing trash cans is the real sign of a hit."
+  },
+  {
+   "speaker": "B",
+   "text": "It is! And it matters for business. Theaters have struggled in recent years, so two blockbusters on the same day is a big revenue boost, and the weekend is shaping up to be a blockbuster for them too."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends, starting with tech and AI, which dominates tonight. First, that China story from the top of the show."
+  },
+  {
+   "speaker": "B",
+   "text": "Here's the story. Chen Jining, the Shanghai party chief, was placed under a corruption investigation and ousted in one of the most significant political purges in years. The full reasons aren't known."
+  },
+  {
+   "speaker": "A",
+   "text": "But people briefed on the probe told the Wall Street Journal that his handling of Shanghai's AI industry played a role."
+  },
+  {
+   "speaker": "B",
+   "text": "And party investigators have started calling in executives from some of the city's most prominent AI companies for questioning. The Journal says that is sending a chill through the Chinese AI industry."
+  },
+  {
+   "speaker": "A",
+   "text": "Why does a chill matter, Theo?"
+  },
+  {
+   "speaker": "B",
+   "text": "Because China and the United States are racing each other on AI. If executives fear that a policy misstep could land them in an investigation, they might become more cautious about taking risks. That could slow down the whole sector, or at least change how it operates."
+  },
+  {
+   "speaker": "A",
+   "text": "It also adds another layer to that Trump and Xi meeting this week."
+  },
+  {
+   "speaker": "B",
+   "text": "Definitely. Okay, a lighter AI item. Harvard's Math fifty five."
+  },
+  {
+   "speaker": "A",
+   "text": "The world's hardest math class! It packs a full college math education into one year, and it has a brutal new problem this year: AI."
+  },
+  {
+   "speaker": "B",
+   "text": "This year's students were the first to take it while math was being rewritten around them. AI is now solving problems that have stumped humans for a long time."
+  },
+  {
+   "speaker": "A",
+   "text": "So the students are thinking about the biggest open problem of all: the future of math itself."
+  },
+  {
+   "speaker": "B",
+   "text": "Which is a pretty good metaphor for lots of jobs right now. And speaking of jobs, a related political item. Vice President Vance urged AI executives to share wealth with workers."
+  },
+  {
+   "speaker": "A",
+   "text": "We only have the headline, but it shows the political conversation is shifting from whether AI will create wealth to who gets to keep it."
+  },
+  {
+   "speaker": "B",
+   "text": "Good point. Now defense and industrials. The only item tonight is the Serbian arms plant blast we mentioned, so there is no additional news there."
+  },
+  {
+   "speaker": "A",
+   "text": "No real estate, health care, or telecom news in tonight's newsletters either. A quiet Sunday."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, markets walk-through. And here's the honest part. It's Sunday, the newsletters didn't include market levels, so we can't give you today's numbers."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, and we never fill in numbers we can't verify. So the table in your email shows not available for the S and P five hundred, the Dow, the Nasdaq, the ten year Treasury yield, Brent oil, gold and Bitcoin."
+  },
+  {
+   "speaker": "A",
+   "text": "What can we say? The WSJ says the S and P five hundred is about ten percent below its peak, but still up for the year."
+  },
+  {
+   "speaker": "B",
+   "text": "And the ten year Treasury yield, a quick explainer, is the interest rate the U.S. government pays to borrow money for ten years. It influences mortgage rates and car loans. A basis point, by the way, is one one hundredth of a percentage point, so fifty basis points is half a percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Last night's brief had Friday's closes for these. We're not repeating them here, since they're not new today."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. We'll have fresh numbers when the market opens Monday."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the three point recap. One."
+  },
+  {
+   "speaker": "B",
+   "text": "One: the European Central Bank is expected to raise rates on Thursday, with euro zone inflation at three point seven percent, almost twice its target."
+  },
+  {
+   "speaker": "A",
+   "text": "Two: the S and P five hundred is about ten percent below its peak, which the WSJ says is normal roughly once a year, though it won't trigger the Fed to step in."
+  },
+  {
+   "speaker": "B",
+   "text": "Three: China's purge of the Shanghai party chief is sending a chill through its AI industry, just before Trump and Xi meet at the G twenty."
+  },
+  {
+   "speaker": "A",
+   "text": "What to watch tomorrow. The G twenty kicks off Monday in Florida, and the fresh market levels when trading opens."
+  },
+  {
+   "speaker": "B",
+   "text": "And don't forget Thursday, with the ECB decision, the Lutnick hearing, and Dunesday."
+  },
+  {
+   "speaker": "A",
+   "text": "That's it for tonight. Thanks for listening, and have a great week."
+  },
+  {
+   "speaker": "B",
+   "text": "Thanks everyone. Go get some popcorn, and we'll see you tomorrow."
+  }
+ ]
+}
