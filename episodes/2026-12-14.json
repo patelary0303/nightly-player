@@ -1,0 +1,389 @@
+{
+ "id": "2026-12-14",
+ "title": "Nightly Brief - Mon, Dec 14",
+ "date": "Mon, Dec 14",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 7
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 27
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 43
+  },
+  {
+   "title": "Companies",
+   "i": 53
+  },
+  {
+   "title": "Industry Trends",
+   "i": 63
+  },
+  {
+   "title": "Markets",
+   "i": 73
+  },
+  {
+   "title": "Wrap-up",
+   "i": 78
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Two hundred thirty-two billion dollars. That is how much money has been borrowed against computer chips, just this year. Chips! Like taking out a loan on your gaming console, except the console runs the future of artificial intelligence."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, really? People are using chips as collateral?"
+  },
+  {
+   "speaker": "A",
+   "text": "Really. Welcome to the Nightly Brief, I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. It's Monday, December fourteenth, and tonight we're turning a pile of newsletters into something you can enjoy with your evening snack."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. Central banks in three big economies are expected to raise rates this week. Then the G20 summit in Miami, a Russia cyberattack accusation, and a record fee for Goldman Sachs."
+  },
+  {
+   "speaker": "B",
+   "text": "After that, the companies in the spotlight, trends in tech, defense and housing, a quick walk through the markets, and a recap with what to watch tomorrow."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "First up, interest rates. The Bank of Japan, the European Central Bank and the Bank of England are all expected to raise rates this week, according to Morning Brew."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, quick explainer. A central bank's rate is the price of borrowing money. When it goes up, mortgages, car loans and credit cards tend to cost more, and the idea is to cool off inflation, which is how fast prices rise."
+  },
+  {
+   "speaker": "A",
+   "text": "So raising rates is like pressing the brake pedal on the economy."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. But here's a twist from the Financial Times. In Britain, falling oil prices, weak pay growth and a flat economy have made another hike less urgent, even though the Bank of England raised rates last month."
+  },
+  {
+   "speaker": "A",
+   "text": "So the brake is being pressed more gently, because the car is already slowing down."
+  },
+  {
+   "speaker": "B",
+   "text": "Nice. That's the whole debate in one sentence."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the bond market. The ten-year US Treasury yield was about four point nine percent this morning, according to the Financial Times."
+  },
+  {
+   "speaker": "B",
+   "text": "A Treasury is a loan you make to the US government. The yield is the interest rate you earn on it. And the ten-year yield matters because it sets the tone for mortgage rates and for what stocks are worth."
+  },
+  {
+   "speaker": "A",
+   "text": "Morning Brew adds a surprising number. The ten-year yield is up seventy-two basis points since the start of the year."
+  },
+  {
+   "speaker": "B",
+   "text": "A basis point is one hundredth of a percentage point. So seventy-two basis points is almost three quarters of a percentage point. That sounds small, but for a government that borrows trillions, it adds up to a lot of extra interest."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, the Federal Reserve. Today the White House holds a hearing on mortgage fraud allegations against Fed Governor Lisa Cook."
+  },
+  {
+   "speaker": "B",
+   "text": "Background: President Trump first tried to fire Cook in August twenty twenty-five. The allegations say she listed two different homes as her primary residence on mortgage paperwork. In the fifteen months since, she has not been charged with a crime."
+  },
+  {
+   "speaker": "A",
+   "text": "And the plot thickens, because if Trump tries to remove her again, Fed Chair Kevin Warsh has to choose. Go along with the president, or stick with his predecessor's position that Cook can stay while her legal challenges play out."
+  },
+  {
+   "speaker": "B",
+   "text": "Why should you care? Because the Fed is supposed to be independent from politics. If people think the president can fire its members, investors worry about how interest rates get decided."
+  },
+  {
+   "speaker": "A",
+   "text": "Now some happier news for stock fans. The Financial Times says Wall Street banks are forecasting double-digit gains for US stocks next year."
+  },
+  {
+   "speaker": "B",
+   "text": "Double-digit means ten percent or more. The catch, according to the same report, is that higher interest rates and a possible slowdown in AI investment could puncture the tech bull market."
+  },
+  {
+   "speaker": "A",
+   "text": "And right now traders are hoping for a so-called Santa rally, a bump in stocks at the end of the year. They're also watching for cracks in the AI trade that carried stocks to records."
+  },
+  {
+   "speaker": "B",
+   "text": "So what's on deck? Tomorrow brings the producer price index, which measures what businesses pay for goods and services. It's an early hint about inflation."
+  },
+  {
+   "speaker": "A",
+   "text": "Wednesday is November retail sales, a read on how willing shoppers are to spend. Morning Brew says both could shape Fed expectations for next year."
+  },
+  {
+   "speaker": "B",
+   "text": "Also tonight, Oracle reports earnings. Nike follows on Thursday, and Carnival on Friday. Earnings are just a company's quarterly report card."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for geopolitics. The G20 summit is happening today and tomorrow in Miami, at President Trump's Doral resort."
+  },
+  {
+   "speaker": "B",
+   "text": "It's the first G20 on US soil since two thousand nine. Leaders are expected to talk about AI, deregulation and energy supply chains. And then, apparently, drive to Mar-a-Lago for steak."
+  },
+  {
+   "speaker": "A",
+   "text": "The headline event is a private dinner tomorrow night between Trump and China's President Xi Jinping. They're expected to discuss extending the US-China trade truce, which is currently set to expire in January."
+  },
+  {
+   "speaker": "B",
+   "text": "A trade truce is a pause on escalating tariffs, which are taxes on imported goods. If it lapses, prices on electronics and other goods could rise for shoppers."
+  },
+  {
+   "speaker": "A",
+   "text": "Also on the agenda, Trump is expected to sign a long-awaited trade deal with Vietnam, a major source of US electronics and consumer goods. It's meant to shrink the trade imbalance and stop Chinese goods being routed through Vietnam to dodge tariffs."
+  },
+  {
+   "speaker": "B",
+   "text": "And in a preview of the Xi meeting, the Financial Times reports that Xi warned European Union leaders at the G20 that their effort to reduce risk in trade with China should not turn into what he called de-Sinicising the bloc's economy."
+  },
+  {
+   "speaker": "A",
+   "text": "Guest list drama, too. South Africa's president was barred over a diplomatic rift, Ukraine isn't a G20 member and Zelensky wasn't invited, and Vladimir Putin is expected to join by Zoom."
+  },
+  {
+   "speaker": "B",
+   "text": "Related, the Financial Times cites a newly declassified assessment from UK intelligence. It says Putin is likely to step up attacks on Ukraine next year and escalate hybrid warfare against NATO countries."
+  },
+  {
+   "speaker": "A",
+   "text": "Hybrid warfare means attacks that fall short of open war, like cyberattacks, sabotage and disinformation. And speaking of cyberattacks, the Wall Street Journal reports that Britain has accused Russia of a cyberattack on its energy sector in June."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the first time London has directly blamed Moscow for targeting the UK as part of its campaign against European supporters of Ukraine. Western officials also link Russia to fires and explosions at weapons plants in Germany, Poland and Estonia. The Kremlin denies it."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times also says Britain is negotiating with other NATO members to broaden what counts as military spending, as it tries to hit a demanding twenty thirty-five defense target."
+  },
+  {
+   "speaker": "B",
+   "text": "Translation: if you can count more things as defense, it's easier to hit the number."
+  },
+  {
+   "speaker": "A",
+   "text": "Over in the Middle East, Israel's new prime minister, Gadi Eisenkot, has been in office about a week and is already breaking with Benjamin Netanyahu. His government approved a state commission to investigate the failures behind the October seventh, twenty twenty-three attack, which Netanyahu long opposed."
+  },
+  {
+   "speaker": "B",
+   "text": "But the Journal notes the new government hasn't embraced Palestinian statehood or stopped attacks on Hamas in Gaza. Morning Brew adds that Eisenkot is expected to visit Trump at Mar-a-Lago next week."
+  },
+  {
+   "speaker": "A",
+   "text": "One more trade headline. Canada landed a major deal with India that reduced or eliminated tariffs on ninety-five percent of trade between the two."
+  },
+  {
+   "speaker": "B",
+   "text": "And on oil, Brent crude, the global benchmark, was up about one point three percent this morning at roughly eighty-six dollars a barrel, per the Financial Times. That's still part of a story where falling oil has taken pressure off inflation."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the money. The Wall Street Journal's number of the day is one hundred thirty-four million dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the record fee Goldman Sachs is set to earn advising the drugmaker Insmed on its forty-one billion dollar sale to the French pharmaceutical giant Sanofi. It's the largest disclosed merger fee ever for a single bank, according to the data provider LSEG."
+  },
+  {
+   "speaker": "A",
+   "text": "Why so big? Goldman was the only bank on the deal, which is rare at this size. Usually several banks split the job and the fee."
+  },
+  {
+   "speaker": "B",
+   "text": "Also in pharma, Morning Brew, citing the Financial Times, says AstraZeneca is close to buying the obesity drugmaker Rhythm for more than ten billion dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "Back to our cold open. The Financial Times says deals where borrowers raise debt to buy chips from Nvidia and Google, often leasing those chips to AI companies, reached two hundred thirty-two billion dollars by December. Almost all of it this year."
+  },
+  {
+   "speaker": "B",
+   "text": "That's on top of the hundreds of billions already raised for the data centers that house the chips. JPMorgan analysts expect chip financing to grow so fast that by twenty thirty-one it's four times what's needed for data centers."
+  },
+  {
+   "speaker": "A",
+   "text": "The risk? Chips lose value as newer ones come out. If demand for computing power falls short, lenders could be left holding debt backed by aging hardware."
+  },
+  {
+   "speaker": "B",
+   "text": "It's like a car loan where the car gets less valuable every year, except the car costs billions."
+  },
+  {
+   "speaker": "A",
+   "text": "Related, the FT says SoftBank founder Masayoshi Son is on the defensive, with collapsing share prices and a credit market flashing warning signs for investors."
+  },
+  {
+   "speaker": "B",
+   "text": "And one more deal trend. Defense dealmaking hit a record this year, as large arms makers use cash piles to buy smaller companies with specialist technology, and mid-sized European groups look to merge to compete with US rivals."
+  },
+  {
+   "speaker": "A",
+   "text": "Company news. Starting with the Wall Street Journal's look at Warren Buffett's will. It spreads millions among friends, family, Berkshire Hathaway employees and one CNBC anchor."
+  },
+  {
+   "speaker": "B",
+   "text": "Buffett left his Omaha home and one hundred million dollars to his wife, Astrid, and twenty million dollars to each child. He also set up a twenty million dollar trust for medical costs or a personal finance disaster, covering more than two dozen people, including CNBC's Rebecca Quick."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, Chewy. Morning Brew says the pet retailer has had a rough year as consumers cut back on discretionary pet purchases. But it announced a fifteen billion dollar plan to push into pet healthcare."
+  },
+  {
+   "speaker": "B",
+   "text": "The stock is down about nineteen percent this year, to around twenty-seven dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "In aviation, the Journal reports Boeing's 777X has hit another setback. A fix for its GE9X engine failed testing."
+  },
+  {
+   "speaker": "B",
+   "text": "Setbacks on a long delayed airplane are a big deal. Airlines plan routes and spending years in advance around delivery dates."
+  },
+  {
+   "speaker": "A",
+   "text": "In tech, Google unveiled a redesigned personal agent for Gemini, its AI assistant, and the Journal says Meta and Microsoft suffered outages across services."
+  },
+  {
+   "speaker": "B",
+   "text": "Both quick but useful signals. AI products are racing out the door, and the cloud systems underneath still break sometimes."
+  },
+  {
+   "speaker": "A",
+   "text": "And a chip politics story. The Senate Banking Committee grills Commerce Secretary Howard Lutnick on Thursday, after questioning Nvidia's Jensen Huang."
+  },
+  {
+   "speaker": "B",
+   "text": "They'll ask how eight hundred thousand Nvidia chips ended up in China, and why a company called Megaspeed wasn't blacklisted until eighteen months after an initial probe. Some senators are already pushing for his removal."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends. First, tech and AI. The Financial Times says forty US states have passed one hundred eighty-one AI-related laws this year, defying the Trump administration and tech lobbyists."
+  },
+  {
+   "speaker": "B",
+   "text": "So instead of one national rulebook, companies could face a patchwork of state rules, which makes compliance harder."
+  },
+  {
+   "speaker": "A",
+   "text": "California's new rule, starting January first, requires employers with seventy-five or more employees to say when a mass layoff is substantially caused by AI. It applies when fifty or more workers are affected within thirty days."
+  },
+  {
+   "speaker": "B",
+   "text": "Another California law, starting in July, bars AI from being the sole decision maker in disciplining or firing workers."
+  },
+  {
+   "speaker": "A",
+   "text": "And The Economist has two AI stories. One says anonymity online is ending, because AI lets scammers piece together a target's identity from digital breadcrumbs, cheaply and quickly."
+  },
+  {
+   "speaker": "B",
+   "text": "The other asks whether AI will soon build its own successors. That's called recursive self-improvement, and researchers at the field's biggest conference are divided. Some say it could start in twenty twenty-seven."
+  },
+  {
+   "speaker": "A",
+   "text": "Real estate now. Zillow's twenty twenty-seven trends report says mentions of AI in listings are up one hundred nineteen percent. References to app-controlled homes and to spaces to unplug are each up thirty-four percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Also, assumable mortgage was a top search term. That's where a buyer takes over the seller's existing loan, often at a lower rate, but must pay more cash up front."
+  },
+  {
+   "speaker": "A",
+   "text": "In financials, The Economist says European banks lack continental scale, and consolidation is happening only country by country."
+  },
+  {
+   "speaker": "B",
+   "text": "And Morning Brew spots a food trend. Golden kiwis are the fastest-growing fruit in America, with sales up forty percent this year to about eight hundred fifty-two million dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "Markets walk-through, with a caution. The S&P 500 was about seven thousand sixty-six, up point two eight percent, per the Financial Times. Morning Brew puts it up three point two two percent for the year."
+  },
+  {
+   "speaker": "B",
+   "text": "The Dow was around forty-eight thousand nine hundred ninety-four, and the Nasdaq composite about twenty-three thousand five hundred eighty-eight. The Financial Times says the Nasdaq one hundred rose one point two eight percent, so tech led."
+  },
+  {
+   "speaker": "A",
+   "text": "Ten-year yield, about four point nine percent. Brent oil, about eighty-six dollars a barrel, up one point three percent. Gold, about thirty-six hundred seventy-seven dollars an ounce, down one point one seven percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Bitcoin was about forty-seven thousand three hundred sixty-three dollars at nine p.m. Eastern Sunday, down about forty-six percent for the year, per Morning Brew."
+  },
+  {
+   "speaker": "A",
+   "text": "We couldn't verify prices from six months or a year ago tonight, so those columns say not available in the email. We never guess."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the recap. Three takeaways."
+  },
+  {
+   "speaker": "B",
+   "text": "One. Central banks in Japan, Europe and Britain are expected to raise rates this week, even as Britain's case looks softer."
+  },
+  {
+   "speaker": "A",
+   "text": "Two. The G20 in Miami puts the US-China trade truce on the table at tomorrow night's Trump and Xi dinner."
+  },
+  {
+   "speaker": "B",
+   "text": "Three. AI is being financed with debt backed by chips, now at two hundred thirty-two billion dollars, and that is the thing to watch."
+  },
+  {
+   "speaker": "A",
+   "text": "Tomorrow, watch producer prices, the Trump and Xi dinner, and Oracle's earnings reaction."
+  },
+  {
+   "speaker": "B",
+   "text": "Then retail sales on Wednesday and the Lutnick hearing on Thursday."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the Nightly Brief. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Thanks for listening, and sleep well."
+  }
+ ]
+}
