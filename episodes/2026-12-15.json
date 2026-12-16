@@ -1,0 +1,373 @@
+{
+ "id": "2026-12-15",
+ "title": "Nightly Brief - Tue, Dec 15",
+ "date": "Tue, Dec 15",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 6
+  },
+  {
+   "title": "Energy & Geopolitics",
+   "i": 26
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 42
+  },
+  {
+   "title": "Companies",
+   "i": 50
+  },
+  {
+   "title": "Industry Trends",
+   "i": 60
+  },
+  {
+   "title": "Markets",
+   "i": 72
+  },
+  {
+   "title": "Wrap-up",
+   "i": 76
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "The Dow Jones just gave back every single point it earned this year. Every one. And it did that in December, which is supposed to be the good month."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, really? December is the month stocks are supposed to party."
+  },
+  {
+   "speaker": "A",
+   "text": "Not this year. Welcome to Nightly Brief, I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Tonight we've got a market wobble driven by fear of higher interest rates, a fight between the United States and the Netherlands over chipmaking machines, a big bank eyeing pieces of UBS, and a chip giant that is basically letting its customers buy now and pay later."
+  },
+  {
+   "speaker": "A",
+   "text": "On tonight's show: Macro and rates, then energy and geopolitics, deals, companies, a quick tour of industry trends, and the markets scoreboard. Also, a quick note. Most market numbers tonight are Monday's closing levels, and I'll tell you when something is from Tuesday."
+  },
+  {
+   "speaker": "B",
+   "text": "Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "First up, stocks. The Wall Street Journal says the Dow is now down roughly one percent for the year, while the Nasdaq briefly slipped below where it started the year. Both are down about six percent this December."
+  },
+  {
+   "speaker": "B",
+   "text": "And the S&P five hundred, which is the broad index of five hundred big American companies, is clinging to a gain of about one percent for the year. Clinging is the key word."
+  },
+  {
+   "speaker": "A",
+   "text": "So what's the worry? Investors are afraid the Federal Reserve, our central bank, may raise interest rates again, and that could slow the economy."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick translation. An interest rate is the price of borrowing money. When rates go up, loans for houses, cars and companies get more expensive, so people and businesses spend less. That's the cooling effect."
+  },
+  {
+   "speaker": "A",
+   "text": "And here's the twist. Oracle reported better than expected results, with cloud revenue up eighty percent to fourteen point three billion dollars, and the market still shrugged."
+  },
+  {
+   "speaker": "B",
+   "text": "Because the companies building the giant computer centers for artificial intelligence are carrying a lot of debt. Higher rates make that debt more expensive. Good earnings can't fully fix that."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's look at Monday's close, from Morning Brew. The S&P five hundred closed at six thousand nine hundred eighty-four point five eight, down one point one six percent. The Dow closed at forty-eight thousand four hundred ninety-nine point five five, down one percent. The Nasdaq, which is heavy on tech, fell one point one eight percent to twenty-three thousand three hundred eight point seven five."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the bond market. The ten-year Treasury yield ended Monday at four point eight five nine percent, down two basis points."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, basis point time. A basis point is one hundredth of one percentage point. So two basis points is a tiny nudge, zero point zero two percent."
+  },
+  {
+   "speaker": "B",
+   "text": "And the yield is basically the interest rate the government pays to borrow for ten years. It matters to you because mortgage rates and car loan rates tend to follow it. When it sits near four point nine percent, borrowing stays pricey for everybody."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, a story about the Fed itself. A three-person panel met at the White House on Monday to look at whether there's a case for firing Fed Governor Lisa Cook over mortgage paperwork allegations."
+  },
+  {
+   "speaker": "B",
+   "text": "Here's the new part. Before the meeting even started, the administration acknowledged there is no active criminal investigation into her. And Cook skipped the hearing, with her lawyer calling it a possible ambush."
+  },
+  {
+   "speaker": "A",
+   "text": "Why should you care? Because the law says the president needs cause to fire a Fed governor. The courts are still working out what cause means. That fight is really about whether the Fed can make rate decisions without political pressure."
+  },
+  {
+   "speaker": "B",
+   "text": "And Cook's side argues the whole thing is a pretext over disagreements about interest rates. If the panel recommends removal, Trump can try again, and it likely lands back in court."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's hop over to China. The Financial Times says China's borrowing costs have sunk to a record low of one point five percent, as weak growth and persistent deflation make it an outlier in global bond markets."
+  },
+  {
+   "speaker": "B",
+   "text": "Deflation is when prices fall across the economy. Sounds nice, but it's a warning sign, because people delay buying things and companies make less. While much of the world worries about rates going up, China's are heading down."
+  },
+  {
+   "speaker": "A",
+   "text": "And one more from The Economist's look ahead to 2027. A headline says bond markets will test free-spending governments, and that everyone is still talking about a reckoning. We only have the headline tonight, so I won't put words in their mouth."
+  },
+  {
+   "speaker": "B",
+   "text": "Fair. But the theme matters. Governments that run big deficits, meaning they spend more than they collect, have to sell bonds to cover the gap, and investors can demand higher yields."
+  },
+  {
+   "speaker": "A",
+   "text": "On deck. The Financial Times flagged that the US November producer price index, which measures what businesses get paid for their goods, was due out Tuesday. The European Parliament was also set to vote on Pablo Hernández de Cos as the next head of the European Central Bank. Tonight's newsletters don't have the outcomes of either."
+  },
+  {
+   "speaker": "B",
+   "text": "And tonight, President Trump and China's Xi Jinping are expected to have dinner. We'll get to why that matters."
+  },
+  {
+   "speaker": "A",
+   "text": "Geopolitics now, and it's a busy one. The G20 summit is happening in Florida, and the war in Ukraine overshadowed it."
+  },
+  {
+   "speaker": "B",
+   "text": "The FT says Vladimir Putin joined by video and struck a hard line, complaining about European sanctions on his economy, and European leaders traded barbs with him."
+  },
+  {
+   "speaker": "A",
+   "text": "Meanwhile, Trump said the United States is negotiating to sell F-35 fighter jets to Turkey, after Ankara agreed to dispose of its Russian S-four hundred missile system."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Wall Street Journal reports Canada, Mexico and Brazil agreed to form a group to strengthen trade and security ties. All three have faced American tariffs. Canada and Mexico still send more than seventy percent of their exports to the US, so this is more a hedge than a breakup."
+  },
+  {
+   "speaker": "A",
+   "text": "There's also a diplomatic scrap. The UK's Prime Minister Andy Burnham reportedly plans to lobby world leaders to oppose the Emirati diplomat Lana Nusseibeh's bid to lead the United Nations."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, now the one I find fascinating. The Dutch and the Americans are fighting over chip machines."
+  },
+  {
+   "speaker": "A",
+   "text": "Set the scene, Theo."
+  },
+  {
+   "speaker": "B",
+   "text": "Congress is getting ready to pass something called the MATCH Act. It would add older chipmaking machines to the list of technology that can't be shipped to China, and require a license even to service machines already there."
+  },
+  {
+   "speaker": "A",
+   "text": "And the Dutch prime minister, Rob Jetten, is at the G20 and plans to tell Trump to oppose it. Why? Because ASML, the Dutch pride of Europe's tech industry, makes one-of-a-kind chipmaking machines."
+  },
+  {
+   "speaker": "B",
+   "text": "ASML relied on China for about twenty percent of its business in 2026. JPMorgan estimates the rules could cost it as much as eight point five billion dollars in sales, about ten percent of its projected twenty twenty-eight revenue. Japan's Tokyo Electron would be hit too."
+  },
+  {
+   "speaker": "A",
+   "text": "Jetten argues it would make chips more expensive and actually boost China's own innovation. Analysts add China could hit back by limiting exports of critical minerals that chipmaking needs."
+  },
+  {
+   "speaker": "B",
+   "text": "And the timing is spicy, because the US-China trade truce expires in January. Trump and Xi are expected to have dinner tonight. So this fight lands right in the middle of those talks."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the Middle East. The Economist reports that Houthi attacks are hitting Saudi Arabia, with strikes on an airport and on towers in central Riyadh. Crown Prince Muhammad bin Salman has barely been seen since October."
+  },
+  {
+   "speaker": "B",
+   "text": "The magazine asks whether the war threatens his grip on power, and says Saudi Arabia wants Iran to call off the Houthis and make a deal with America. Saudi Arabia is a giant oil producer, so instability there is something energy markets watch closely."
+  },
+  {
+   "speaker": "A",
+   "text": "Last in this section, a surprisingly expensive story. About a year ago America's Coast Guard seized a tanker carrying Venezuelan crude oil. The administration tried to take ownership but has hit trouble in court, and the government holds at least three similar tankers."
+  },
+  {
+   "speaker": "B",
+   "text": "The Economist says crewing, insuring, maintaining and fueling them could cost hundreds of millions of dollars. Grabbing the ships turns out to be the easy part."
+  },
+  {
+   "speaker": "A",
+   "text": "Deals. The Financial Times has an exclusive. State Street is working with advisers on potential deals involving parts of UBS's business, including joint ventures involving UBS's US banking subsidiary or its asset management division."
+  },
+  {
+   "speaker": "B",
+   "text": "It's early. No formal approach has been made. But the backdrop is that Swiss lawmakers backed a proposal that would force UBS to hold an extra sixteen billion dollars of capital."
+  },
+  {
+   "speaker": "A",
+   "text": "Capital means the cushion a bank holds to absorb losses. The plan would require UBS to cover ninety percent of the value of its foreign subsidiaries with capital at the parent bank, and that hits its American operations hardest."
+  },
+  {
+   "speaker": "B",
+   "text": "So UBS may be looking at ways to shrink or share the American business, and State Street is sniffing around. Keep an eye on this one."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, a creative financing twist. Nvidia has given Amazon up to a year to pay for tens of billions of dollars of its artificial intelligence chips, according to the FT."
+  },
+  {
+   "speaker": "B",
+   "text": "Think of it like buying a car on a very generous payment plan. It lets Nvidia's largest customers avoid huge upfront costs, and helps Nvidia defend its dominance. Meta also got ninety days to pay for Nvidia's graphics chips."
+  },
+  {
+   "speaker": "A",
+   "text": "Which loops back to the debt worry we talked about earlier. Chips bought on credit is part of why investors care about interest rates and AI spending at the same time."
+  },
+  {
+   "speaker": "B",
+   "text": "One more. The Wall Street Journal says the DoorDash merger is attracting scrutiny from congressional Democrats. That's only a headline in tonight's newsletter, so we don't have details."
+  },
+  {
+   "speaker": "A",
+   "text": "Companies. Let's start with Oracle. Cloud revenue jumped eighty percent to fourteen point three billion dollars. Sounds amazing."
+  },
+  {
+   "speaker": "B",
+   "text": "But The Economist asks whether Oracle is betting the house on OpenAI, and says investors worry about Larry Ellison's expensive push into cloud computing. Big growth, big spending, big nerves."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, Stellantis, the company behind Jeep and Chrysler. Its stock closed at a record low on Monday, down more than eight percent, after it said it would temporarily idle nine North American plants to reduce inventories and costs."
+  },
+  {
+   "speaker": "B",
+   "text": "Idling a plant means pausing production. Companies do that when cars are piling up on lots faster than they sell. That's a signal of weak demand or too much supply."
+  },
+  {
+   "speaker": "A",
+   "text": "Staying with cars, the Journal says Tesla's future hangs on self-driving, and Europe is about to test that bet."
+  },
+  {
+   "speaker": "B",
+   "text": "Again, that's a headline we only have, so we'll keep an eye out for details."
+  },
+  {
+   "speaker": "A",
+   "text": "Apple delayed the public release of artificial intelligence features that would have let its watches always listen, saying it would address feedback from customers and the broader community."
+  },
+  {
+   "speaker": "B",
+   "text": "A polite way of saying people had feelings about a watch that's always listening."
+  },
+  {
+   "speaker": "A",
+   "text": "And in telecom, the chief of Spain's Telefónica attacked Britain's antitrust watchdog for regulating a world which doesn't exist any more. That came after the regulator blocked a two billion pound deal to create the UK's second-largest broadband network."
+  },
+  {
+   "speaker": "B",
+   "text": "Antitrust regulators block deals when they worry a merger would reduce competition. The Telefónica boss says the rules are stuck in the past."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends. Tech and AI first. Morning Brew reports on an AI consulting firm called Section that analyzed three thousand two hundred eight calls with executives. In twenty-nine hundred of them, an executive raised at least one worry about AI."
+  },
+  {
+   "speaker": "B",
+   "text": "And thirty percent cited return on investment as a concern, up from twenty-four percent around this time last year. Return on investment means whether the money you spend actually pays you back."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's the funny part. Another survey said sixty-three percent of AI decision-makers told Dataiku that AI exceeded their expectations, yet sixty-two percent said disclosing the true return would damage their credibility."
+  },
+  {
+   "speaker": "B",
+   "text": "So everyone is excited, nobody can quite prove the payoff, and some are afraid to say it out loud."
+  },
+  {
+   "speaker": "A",
+   "text": "Also in tech, South Korea launched a free, government-backed AI service for its citizens called Modu AI, or AI for All. And the FT reports a senior executive at the UK cloud firm Nscale is accused in a lawsuit of stealing trade secrets from a rival."
+  },
+  {
+   "speaker": "B",
+   "text": "And OpenAI unveiled an interface called Skydive that lets you control a computer by talking to it."
+  },
+  {
+   "speaker": "A",
+   "text": "Healthcare. The Food and Drug Administration approved Grail's Galleri, the first blood test to screen for dozens of cancers, about one hundred types, in people fifty and older."
+  },
+  {
+   "speaker": "B",
+   "text": "Big deal, but with caveats. It hasn't been shown to help people live longer, and it's unclear whether Medicare and private insurers will cover it."
+  },
+  {
+   "speaker": "A",
+   "text": "Real estate. Thanks to a tax incentive passed in July of last year, car wash investors can write off all of their depreciable assets right away, like machinery. Car wash property sales rose thirty percent in the twelve months after the tax bill passed, per the Journal."
+  },
+  {
+   "speaker": "B",
+   "text": "And car washes are lucrative. Monthly membership plans often account for about half of a company's annual revenue, and automated washes can have profit margins of at least fifty percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Defense. The FT says a Europe-wide ammunition shortage is getting worse after a blast at a Serbian arms factory cut off a key supplier of European explosives."
+  },
+  {
+   "speaker": "B",
+   "text": "Financials. The FT reports a string of company failures in Dubai has left thousands of investors fighting for their savings, casting a pall over its emergence as a wealth hub."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the scoreboard. These are Monday's closing levels from Morning Brew, with Bitcoin as of six thirty in the evening Eastern."
+  },
+  {
+   "speaker": "B",
+   "text": "S&P five hundred, six thousand nine hundred eighty-four, down one point one six percent. Dow, forty-eight thousand five hundred, down one percent. Nasdaq, twenty-three thousand three hundred nine, down one point one eight percent. The ten-year yield, four point eight five nine percent, down two basis points."
+  },
+  {
+   "speaker": "A",
+   "text": "And Bitcoin fell four point seven seven percent to about forty-five thousand three hundred dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "Brent oil and gold were not in tonight's newsletters, and I couldn't verify historical comparisons for any of these, so the table in the email shows not available. We never guess numbers."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, three-point recap. One: stocks stumbled on fear of higher interest rates, and the Dow wiped out its twenty twenty-six gains."
+  },
+  {
+   "speaker": "B",
+   "text": "Two: the United States and the Netherlands are clashing over chipmaking machine rules, right as Trump and Xi sit down to dinner with a trade truce expiring in January."
+  },
+  {
+   "speaker": "A",
+   "text": "Three: AI is being financed on credit, from Nvidia's payment terms to Oracle's spending, and executives are getting nervous about the payoff."
+  },
+  {
+   "speaker": "B",
+   "text": "For tomorrow, watch for what came out of the Trump and Xi dinner, any move on the MATCH Act, and more on State Street and UBS. Also keep an ear out for rate news, since that's what's driving everything."
+  },
+  {
+   "speaker": "A",
+   "text": "That's Nightly Brief. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "I'm Theo. Thanks for listening, and see you tomorrow night."
+  }
+ ]
+}
