@@ -1,0 +1,369 @@
+{
+ "id": "2026-12-16",
+ "title": "Nightly Brief - Wed, Dec 16",
+ "date": "Wed, Dec 16",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 7
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 21
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 35
+  },
+  {
+   "title": "Companies",
+   "i": 44
+  },
+  {
+   "title": "Industry Trends",
+   "i": 56
+  },
+  {
+   "title": "Markets",
+   "i": 71
+  },
+  {
+   "title": "Wrap-up",
+   "i": 75
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Two point nine trillion dollars. That's roughly how much market value Nvidia has lost since early October. Trillion. With a T."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, really? That's more than the whole economy of most countries. And that's just one company?"
+  },
+  {
+   "speaker": "A",
+   "text": "One company, Theo. Welcome to Nightly Brief, I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. It's Wednesday, December sixteenth, and tonight we've got stocks sliding again, a messy world leaders' summit, and a Dodgers owner in legal hot water."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, rates and the bond market. Then oil, gold and geopolitics. Then deals, companies, and a tour through five industries. Then we'll walk the markets board and wrap up."
+  },
+  {
+   "speaker": "B",
+   "text": "And we'll explain every piece of jargon on the way, so if you've ever nodded along to a finance term you didn't really know, you are in the right place."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "We start with interest rates, because they're behind almost everything today. Wall Street is worried that the Federal Reserve, the central bank that sets the cost of borrowing in the United States, will keep raising rates into the new year to fight inflation."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick translation for anyone new. Inflation is prices rising over time. A central bank fights it by making borrowing more expensive, which cools spending. Higher rates are like pressing the brake pedal on the economy."
+  },
+  {
+   "speaker": "A",
+   "text": "And markets hate a brake pedal when they were hoping for gas. Yesterday the Dow Jones Industrial Average dropped one point six two percent. The S and P five hundred fell one point three percent, and the Nasdaq slid about point nine percent."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the second rough day in a row. Last night we told you the Dow had erased its entire twenty twenty-six gain, and tonight's drop pushes it further the wrong way."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the bond market. A bond is basically an I O U. You lend money to a government, and it pays you interest. The yield is the return you earn, and it moves opposite to the bond's price."
+  },
+  {
+   "speaker": "B",
+   "text": "The ten-year Treasury yield, the benchmark for mortgages and loans across the country, ended yesterday at four point eight three nine percent, down two basis points."
+  },
+  {
+   "speaker": "A",
+   "text": "A basis point is one hundredth of one percent. So two basis points is tiny. Think of it like a thermostat moving two clicks."
+  },
+  {
+   "speaker": "B",
+   "text": "Here's the interesting part from the Financial Times. Investors are loading up on bonds from Norway and Australia. They're trying to guess which central banks will be fastest to reverse this year's painful rate rises, because bonds gain value when rates come down."
+  },
+  {
+   "speaker": "A",
+   "text": "So it's a bet on who blinks first. If you own a bond paying today's high rate, and rates later drop, your bond suddenly looks like a bargain and its price goes up."
+  },
+  {
+   "speaker": "B",
+   "text": "For a regular person, this matters because the same forces set your mortgage rate, your car loan and the interest on your credit card. When bond investors expect cuts, borrowing eventually gets cheaper."
+  },
+  {
+   "speaker": "A",
+   "text": "One more macro note from the Wall Street Journal. The dollar is on what they call an A I fueled bull run. Money chasing American A I companies has been pulling cash into dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "A strong dollar makes imports cheaper and your overseas vacation easier, but it squeezes American companies that sell abroad."
+  },
+  {
+   "speaker": "A",
+   "text": "And here's what's on deck. Today brings flash purchasing managers' index readings for the Eurozone, France, Germany, the United Kingdom and the United States. That's a quick survey of purchasing managers that tells us whether factories and service firms are growing or shrinking."
+  },
+  {
+   "speaker": "B",
+   "text": "On the earnings calendar: ABM Industries, Heico, Jabil, MillerKnoll, and a trading update from Porvair. And tomorrow, Commerce Secretary Howard Lutnick faces lawmakers. We'll come back to why."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, the world stage. President Trump hosted a two-day summit of the G twenty, the group of the world's largest economies, at his Doral resort in Florida. He billed it as a celebration of A I, energy and ending wars."
+  },
+  {
+   "speaker": "B",
+   "text": "But the Financial Times says his apparent sympathy toward Russia and hostility toward Ukraine dominated the whole thing. Putin joined by video link on Monday and denied that Russia invaded Ukraine. European leaders pushed back hard."
+  },
+  {
+   "speaker": "A",
+   "text": "Trump also attacked Ukrainian President Zelenskyy, criticizing him for losing twenty-eight percent of his country. And he said the United States doesn't need any of the things it trades with the countries he invited."
+  },
+  {
+   "speaker": "B",
+   "text": "The Wall Street Journal adds a different angle. U.S. envoys Jared Kushner and Steve Witkoff traveled to Belarus and Ukraine to oversee the largest prisoner swap of the war. U.S. officials say another thirty-four hundred prisoners could be released by the end of the year."
+  },
+  {
+   "speaker": "A",
+   "text": "They call it a stepping stone toward broader talks, not peace around the corner. And both envoys have drawn criticism for declining to say Russia invaded Ukraine. Morning Brew noted the same thing."
+  },
+  {
+   "speaker": "B",
+   "text": "Then there's the main event for markets: China. After most leaders left, Chinese President Xi Jinping stayed for a private dinner with Trump. And according to Chinese state media, as reported by the F T, the two agreed to cooperate on semiconductors."
+  },
+  {
+   "speaker": "A",
+   "text": "Remember last night's story? The United States and the Netherlands are fighting over export limits on chipmaking tools, and the trade truce between Washington and Beijing runs out in January. So the chip cooperation comment is the new development."
+  },
+  {
+   "speaker": "B",
+   "text": "The F T also reports that Japan's Prime Minister Sanae Takaichi and Xi had a ninety-second conversation, their longest encounter since relations froze last year. Ninety seconds. That's the longest."
+  },
+  {
+   "speaker": "A",
+   "text": "Which tells you how cold it's been. Also from the summit, Britain's Prime Minister Andy Burnham vowed to use his G twenty presidency to build a global framework for regulating A I, but he faces a struggle to get any worldwide agreement."
+  },
+  {
+   "speaker": "B",
+   "text": "And at the United Nations, diplomats are scrambling to settle on a possible caretaker leader as world powers fight over who should be the next secretary-general."
+  },
+  {
+   "speaker": "A",
+   "text": "On commodities, as of about six-thirty this morning Eastern, Brent crude, the global oil benchmark, was up one point one percent at eighty-four dollars and ten cents a barrel. Gold, on the Comex exchange, was down about point seven percent at thirty-six hundred eighty-nine dollars an ounce."
+  },
+  {
+   "speaker": "B",
+   "text": "And there's an oil story hiding in a steel pipe. The Wall Street Journal profiled Tenaris, a Luxembourg-based steelmaker. It has spent roughly ten billion dollars over two decades to become America's biggest supplier of steel pipe and fittings for oil and gas drillers."
+  },
+  {
+   "speaker": "A",
+   "text": "Its shares are up forty-seven percent this year, while the S and P five hundred is up less than two percent. Two things are helping: more U.S. drilling since the Iran war disrupted Middle East oil supplies, and Trump's fifty percent tariff on steel, which keeps imports out."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the shovel seller in a gold rush. Everyone rushes to drill, and the company selling the pipes wins. And Tenaris plans to put hundreds of millions more into U.S. manufacturing."
+  },
+  {
+   "speaker": "A",
+   "text": "Now deals. Big one from the Wall Street Journal. Mark Walter, owner of the Los Angeles Dodgers, and his holding company, TWG Global, are in talks with U.S. authorities to resolve a criminal fraud investigation and avoid federal indictments."
+  },
+  {
+   "speaker": "B",
+   "text": "The government has been looking at whether Walter or his businesses committed fraud by hiding financial connections while borrowing billions from insurers that he controls."
+  },
+  {
+   "speaker": "A",
+   "text": "But here's the twist. Guggenheim Partners and three insurers controlled by Walter were told they're no longer subjects or targets of the probe. Prosecutors stress the investigation is still ongoing."
+  },
+  {
+   "speaker": "B",
+   "text": "Why should a regular person care? Insurers hold the premiums of everyday policyholders. If a company's borrowing from its own insurers looks tangled, regulators worry about whether that money is safe."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, a media-meets-nuclear deal. Morning Brew reports that Trump Media is merging with a nuclear fusion company. A merger just means two companies combine into one."
+  },
+  {
+   "speaker": "B",
+   "text": "And the stock has already fallen more than seventy-five percent this year. So investors aren't exactly cheering."
+  },
+  {
+   "speaker": "A",
+   "text": "One more capital-markets nugget, from Morning Brew's stock of the week. Shares of Veradermics, which is developing a hair loss pill, jumped fourteen percent after a rival's early test results disappointed. Veradermics is up seven hundred sixty-five percent from its February I P O price."
+  },
+  {
+   "speaker": "B",
+   "text": "An I P O, or initial public offering, is when a private company first sells shares to the public. Up seven hundred sixty-five percent since February. Good timing for early buyers. The company hopes for F D A approval in twenty twenty-seven."
+  },
+  {
+   "speaker": "A",
+   "text": "Axios Pro Rata didn't land in the inbox today, so that's the deal flow for tonight."
+  },
+  {
+   "speaker": "A",
+   "text": "Now, individual companies, starting with the one from our cold open. Nvidia. The Financial Times says its shares have halved in a little more than two months."
+  },
+  {
+   "speaker": "B",
+   "text": "It's lost about two point nine trillion dollars of market value since peaking at two hundred forty-three dollars a share in early October. The F T ties it to a leadership and national security scandal, plus growing scrutiny of A I spending."
+  },
+  {
+   "speaker": "A",
+   "text": "And the national security part brings us back to Howard Lutnick. He faces lawmakers tomorrow demanding to know why he let advanced A I chips reach Chinese companies."
+  },
+  {
+   "speaker": "B",
+   "text": "Also in A I, the F T says a global network of bootleggers has sprung up to let Chinese companies reach Anthropic's Claude, getting around the company's attempts to bar people in China from using it."
+  },
+  {
+   "speaker": "A",
+   "text": "On the other side of the ledger, Oracle. We told you last night about its big earnings. Today's new part is the market reaction: Oracle's stock jumped nearly ten percent, to about one hundred eight dollars, according to Morning Brew."
+  },
+  {
+   "speaker": "B",
+   "text": "A nine point eight six percent gain in one day for a company that size. And yet the broader market still fell. That tells you how heavy the worries about A I and the Fed were."
+  },
+  {
+   "speaker": "A",
+   "text": "Now a mood check on luxury. The Economist's Schumpeter column went on a Madison Avenue safari and called owning luxury stocks the most masochistic thing an investor can do."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Financial Times says a decline in big-spending Chinese tourists is forcing Europe's upmarket department stores to rethink their businesses. Rich shoppers aren't spending like they used to, and it shows up in the stocks."
+  },
+  {
+   "speaker": "A",
+   "text": "Also from the Economist, Disney. A business correspondent visited Disney World and found its lines keep getting longer. The paradox is that people believe the economy is worse than it really is, much like they think the park is worse. The paper also says Disney's new boss must rekindle its creative magic."
+  },
+  {
+   "speaker": "B",
+   "text": "And speaking of Disney, the entertainment headline is a movie weekend. Morning Brew says Avengers: Doomsday and Dune: Part Three, together nicknamed Dunesday, are projected to earn about one billion dollars globally in their opening weekend."
+  },
+  {
+   "speaker": "A",
+   "text": "That would be a record, nearly double what Barbie and Oppenheimer pulled in back in twenty twenty-three. AMC says it has already booked one hundred million dollars of advance sales, and theaters are ordering five to ten times their usual popcorn and candy."
+  },
+  {
+   "speaker": "B",
+   "text": "Domestic box office is up sixteen percent from last year, and could pass ten billion dollars for the first time since twenty nineteen."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for our industry tour. First, tech and A I. The headline is Google. The Wall Street Journal reports Google agreed to a record one billion dollar settlement with the Federal Trade Commission, restricting A I features for children."
+  },
+  {
+   "speaker": "B",
+   "text": "Under the deal, schools and parents can use Google Search without A I overviews or A I mode. The Journal says it's the largest penalty ever for violating the Children's Online Privacy Protection Rule, and it follows a Journal investigation into Google's Chromebooks in classrooms."
+  },
+  {
+   "speaker": "A",
+   "text": "Separately, four states sued OpenAI, Anthropic, Meta, Google and other A I developers over what they call increasingly dangerous models. So regulators are circling."
+  },
+  {
+   "speaker": "B",
+   "text": "Meanwhile OpenAI launched Skydive, a voice tool that lets you tell ChatGPT to do tasks on your computer. It sees your screen, jumps between apps, and can finish actions up to twenty-six times faster than OpenAI's other models."
+  },
+  {
+   "speaker": "A",
+   "text": "Sam Altman compares it to the touchscreen revolution. It's on Mac for Pro users for now, and a hundred-dollar-a-month plan gets just five hours a week."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, financials. This one connects back to rates. Morning Brew says eight of the ten largest U.S. banks have fallen into a bear market, meaning down twenty percent from recent highs."
+  },
+  {
+   "speaker": "A",
+   "text": "JPMorgan is down about six percent over five days, Bank of America about five, and Wells Fargo more than seven. The worry is twofold: expected Fed rate hikes, and cybersecurity fears as A I makes cyberattacks more sophisticated."
+  },
+  {
+   "speaker": "B",
+   "text": "Geoffrey Hinton, the so-called godfather of A I, said he doesn't think the banking system is safe. Cloudflare's chief executive compared it to Y two K every single day. And the Economist notes that cyberattacks surged in a month it called Black October, and November was worse."
+  },
+  {
+   "speaker": "A",
+   "text": "To be fair, JPMorgan said it found no evidence of a data breach that an unverified account claimed, and some experts say part of the slide is investors reacting to weaker odds of bank deregulation after the midterms."
+  },
+  {
+   "speaker": "B",
+   "text": "Why care? Banks supply the loans behind mortgages and small businesses. Morning Brew says bank stocks and the S and P have moved in opposite directions only nine times in thirty-four years."
+  },
+  {
+   "speaker": "A",
+   "text": "Healthcare's nugget, Veradermics, came up in our deals segment, so let's go to real estate. The Wall Street Journal says Manhattan's trophy office market is in a new golden age. This year alone, eleven companies agreed to pay three hundred dollars a square foot for premium space, more than the previous four years combined."
+  },
+  {
+   "speaker": "B",
+   "text": "The vacancy rate in the top seventy or so buildings is four point nine percent, below the pre-pandemic level. But beyond the trophy towers, the Journal also points to distress. Moody's says six point seven billion dollars of office loans maturing in twenty twenty-seven, fifty-one percent of the total, are already distressed or at risk."
+  },
+  {
+   "speaker": "A",
+   "text": "And a quirky tax story. Investors who sold apartment buildings or offices are rushing to buy car washes. Under last year's tax law, they can immediately write off a hundred percent of qualifying equipment, which helps offset their capital gains."
+  },
+  {
+   "speaker": "B",
+   "text": "A capital gain is the profit you make from selling an asset. So a car wash becomes a tax shelter. Also, New York rental listings fell nearly fifteen percent in November to about twenty-three thousand four hundred, the lowest for the month since twenty thirteen, which points to more rent growth next year."
+  },
+  {
+   "speaker": "A",
+   "text": "And that's the tour. Tenaris covered energy and industrials earlier, and Veradermics was our healthcare story."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's walk the markets board. Yesterday's closes, from Morning Brew. The S and P five hundred closed at sixty-eight ninety-three, down one point three percent. The Dow at forty-seven thousand seven hundred fourteen, down one point six percent. The Nasdaq at twenty-three thousand one hundred six, down point nine percent."
+  },
+  {
+   "speaker": "B",
+   "text": "The ten-year Treasury yield was four point eight three nine percent. And Bitcoin was around forty-five thousand one hundred ninety dollars, down two and a half percent. Early this morning, Brent was eighty-four ten and gold was thirty-six eighty-nine, both from the F T."
+  },
+  {
+   "speaker": "A",
+   "text": "We don't have reliable numbers for six months or a year ago tonight, because our data sources were not reachable, so we'll leave those comparisons blank rather than guess."
+  },
+  {
+   "speaker": "B",
+   "text": "Honesty over fake precision."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for our three-point recap. One: rate-hike worries pushed stocks lower again, hitting banks and the Dow hard."
+  },
+  {
+   "speaker": "B",
+   "text": "Two: the G twenty ended with Ukraine tensions, a Trump and Xi dinner, and talk of chip cooperation, with the trade truce still expiring in January."
+  },
+  {
+   "speaker": "A",
+   "text": "Three: A I is both the hero and the villain. Oracle soared, Nvidia has lost nearly three trillion dollars, and Google just paid a billion over kids."
+  },
+  {
+   "speaker": "B",
+   "text": "What to watch tomorrow: Howard Lutnick's hearing on chips reaching China, those flash purchasing managers' numbers and whether banks stabilize."
+  },
+  {
+   "speaker": "A",
+   "text": "That's Nightly Brief for Wednesday. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Thanks for listening, and we'll see you tomorrow night."
+  }
+ ]
+}
