@@ -1,0 +1,329 @@
+{
+ "id": "2026-12-17",
+ "title": "Nightly Brief - Thu, Dec 17",
+ "date": "Thu, Dec 17",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 6
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 18
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 32
+  },
+  {
+   "title": "Companies",
+   "i": 39
+  },
+  {
+   "title": "Industry Trends",
+   "i": 49
+  },
+  {
+   "title": "Markets",
+   "i": 61
+  },
+  {
+   "title": "Wrap-up",
+   "i": 65
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Housing builders are more gloomy right now than at any point in fifteen years, a congressional hearing about computer chips turned into a full Senate showdown, and Congress just told the president no on a veto. Thursday's news did not hold back."
+  },
+  {
+   "speaker": "B",
+   "text": "And that's before we get to the part where four states are suing nearly every big artificial intelligence company at once. Welcome to Nightly Brief, I'm Theo."
+  },
+  {
+   "speaker": "A",
+   "text": "And I'm Maya. This is your evening walk through the day's business and money news, with the jargon explained so you never have to nod along pretending."
+  },
+  {
+   "speaker": "B",
+   "text": "Tonight we cover interest rates and the housing freeze, oil and the Gulf, a few big deals, a handful of company stories, and the trends underneath them. Then a quick lap around the markets."
+  },
+  {
+   "speaker": "A",
+   "text": "Quick note on sources. Everything tonight comes from the Morning Brew, Financial Times FirstFT, Economist and Wall Street Journal newsletters that landed in the inbox today. We only cover what arrived today."
+  },
+  {
+   "speaker": "B",
+   "text": "Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "We start with interest rates, because everything else leans on them. Morning Brew reports that the war with Iran pushed inflation higher this year, and the Federal Reserve responded by raising interest rates."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick translation. The Fed sets a short-term borrowing rate for banks, and almost every loan in the country takes its cue from it. When prices rise too fast, the Fed raises that rate to make borrowing more expensive and cool spending down."
+  },
+  {
+   "speaker": "A",
+   "text": "And Morning Brew says more hikes are on the horizon for twenty twenty-seven. So the era of cheap money is not coming back anytime soon."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the ten-year Treasury yield. A Treasury is a loan you make to the US government. The yield is the interest rate you earn for lending it money for ten years. When investors want more return, the yield goes up, and that sets the tone for mortgages and business loans too."
+  },
+  {
+   "speaker": "A",
+   "text": "Morning Brew has the ten-year at four point eight nine five percent at Wednesday's close. By early Thursday morning, the Financial Times shows it at four point nine three five percent, up about four hundredths of a percentage point."
+  },
+  {
+   "speaker": "B",
+   "text": "That small move has a name, by the way. A basis point is one hundredth of a percentage point, so four basis points. Traders talk in basis points because tiny moves in big bond markets mean real money."
+  },
+  {
+   "speaker": "A",
+   "text": "The same FT snapshot has the British ten-year at five point zero zero six percent, Japan at two point six six eight, and Germany's ten-year, called the Bund, at three point one three nine."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, so Britain borrows at a higher rate than the United States right now? Yes, by a hair. Investors are asking Britain for a bit more compensation to lend it money."
+  },
+  {
+   "speaker": "A",
+   "text": "And today is a big day for central banks. The FT says both the European Central Bank and the Bank of England announce interest rate decisions. We do not have the outcomes yet, so that is one to watch."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, a number that surprised me. The Wall Street Journal says the US population grew just zero point one five percent over the twelve months through June twenty twenty-six. That is the slowest pace in more than a century, according to new Census Bureau figures."
+  },
+  {
+   "speaker": "A",
+   "text": "The reason is striking. More people left the country than arrived, and international migration fell to its lowest level in seventy-two years. That leaves births beating deaths as the only engine of growth, and Americans are having fewer babies."
+  },
+  {
+   "speaker": "B",
+   "text": "Why does an economy person care? Fewer workers and fewer new customers means slower growth over time, and it can push wages and prices around. It is a slow-moving story, but it shapes everything."
+  },
+  {
+   "speaker": "A",
+   "text": "On to oil and the world. Brent crude, the global oil benchmark, is at eighty-eight dollars and two cents a barrel in the FT's early Thursday snapshot, up about two point one percent. American crude, called WTI, is at eighty dollars and twenty-eight cents."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Gulf is a big reason traders are watching. The FT reports that Qatar, Saudi Arabia, the United Arab Emirates and Oman are holding bilateral talks with Iran to try to head off attacks on their own soil, as hopes for a US and Iran peace agreement fade."
+  },
+  {
+   "speaker": "A",
+   "text": "The Journal also notes that a Saudi-owned vessel sank after being attacked off East Africa. We will be careful here. The newsletter does not connect those dots for us, but both stories show how tense that region is."
+  },
+  {
+   "speaker": "B",
+   "text": "Why should a regular person care? Because oil is baked into gasoline, shipping and plane tickets. When the region that ships a huge share of the world's oil looks unstable, prices tend to jump on the worry alone."
+  },
+  {
+   "speaker": "A",
+   "text": "Gold is in the FT snapshot too, at three thousand six hundred eighty dollars and seventy cents an ounce, up one point seven percent. Investors often buy gold when they are nervous."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, the US and China. The FT says China signalled it has agreed to extend its trade truce with the US. The truce is a pause on the escalating tariffs and trade fights. The FT calls it a fragile stalemate after a flurry of high-level diplomacy between Donald Trump and Xi Jinping."
+  },
+  {
+   "speaker": "A",
+   "text": "Yesterday we noted the truce expires in January, so an extension is a real new development. But fragile is the keyword."
+  },
+  {
+   "speaker": "B",
+   "text": "The FT also flags that the US has stepped up its pressure campaign on Cuba, trying to force economic and political concessions, with new warnings about possible military intervention."
+  },
+  {
+   "speaker": "A",
+   "text": "Now Washington. President Trump vetoed the Epstein Files Transparency Act the second, a bill to force the Justice Department to release more records. The FT says the veto was read on the House floor late Wednesday, just before it would have become law."
+  },
+  {
+   "speaker": "B",
+   "text": "But the Journal reports that Congress overrode the veto. The House voted four hundred fifteen to five, and the Senate ninety-eight to one. A veto override takes a two-thirds vote in both chambers, so this is a big rebuke from the president's own party."
+  },
+  {
+   "speaker": "A",
+   "text": "The law lets state prosecutors and survivors sue the Justice Department over withheld or redacted records. And within hours, victims sued Attorney General Todd Blanche, saying the department published names and personal details it had promised to protect."
+  },
+  {
+   "speaker": "B",
+   "text": "And across the Atlantic, Britain's prime minister Andy Burnham announced a ten-year plan for the country. The FT says it gives the state a bigger role, with measures on housing, water companies and rail."
+  },
+  {
+   "speaker": "A",
+   "text": "The Journal adds the headline grabber. Burnham plans to abolish the seven-hundred-year-old House of Lords and replace it with an indirectly elected senate."
+  },
+  {
+   "speaker": "B",
+   "text": "The catch is that the Lords would have to vote for their own demise, which the Journal says they are unlikely to do quietly. There have been protests, and concerns at Buckingham Palace."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's talk deals. We heard from no Axios Pro Rata edition today, so this section is lighter, but there are three worth knowing."
+  },
+  {
+   "speaker": "B",
+   "text": "First, Apple struck an eight point five billion dollar deal with Micron for memory chips. Memory chips are what let your phone hold photos and run apps. Locking in supply at that scale tells you how much Apple depends on them."
+  },
+  {
+   "speaker": "A",
+   "text": "Second, Kourtney Kardashian sold her Lemme gummy supplement brand for a reported one billion dollars. That is a big price for a celebrity-founded wellness label."
+  },
+  {
+   "speaker": "B",
+   "text": "Third, Universal and Sphere Entertainment say they plan to build a Sphere, the giant glowing venue like the one in Las Vegas, at Universal Orlando Resort next to Epic Universe. They say it would add three point six billion dollars a year to the local economy."
+  },
+  {
+   "speaker": "A",
+   "text": "But there is no timeline and no signed contracts yet, so treat it as a plan. They also say it would create two thousand construction jobs and three thousand permanent ones."
+  },
+  {
+   "speaker": "B",
+   "text": "The Comcast angle is interesting too. Morning Brew notes NBCUniversal is preparing to spin off from Comcast and become its own publicly traded company by mid twenty twenty-seven."
+  },
+  {
+   "speaker": "A",
+   "text": "A spin-off means a company splits a business off so it trades as its own stock. Investors often like that because they can value the pieces separately."
+  },
+  {
+   "speaker": "A",
+   "text": "Now individual companies, starting with the one dominating headlines. Commerce Secretary Howard Lutnick faced a fiery Senate hearing about how powerful Nvidia chips reached China while he oversaw export controls."
+  },
+  {
+   "speaker": "B",
+   "text": "Export controls are rules limiting which advanced technology can be sold abroad. The Journal says Lutnick rebutted allegations of corruption and inaction, and repeatedly shifted blame for lapses. One Democratic senator called for his resignation, while Republicans accused the department of endangering national security."
+  },
+  {
+   "speaker": "A",
+   "text": "The Journal contrasts his booming opening with the quiet and halting testimony of Nvidia chief executive Jensen Huang earlier this month. The White House says Trump has complete confidence in Lutnick."
+  },
+  {
+   "speaker": "B",
+   "text": "Morning Brew adds that New York Attorney General Letitia James has opened an investigation. And Nvidia stock actually rose three point four percent to about one hundred twenty-three dollars and twenty-eight cents, even though as of Tuesday it had lost half its value from the October peak."
+  },
+  {
+   "speaker": "A",
+   "text": "The FT has a related angle. The AI boom Nvidia helped spark is now testing how far the chipmaker will go to keep it afloat. In other words, Nvidia may have to help finance the customers buying its chips."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, Amazon. New York City's council passed what is called the Delivery Protection Act, backed by Mayor Mamdani. It lets Amazon keep using contracted delivery companies, as long as they meet new safety and independence rules."
+  },
+  {
+   "speaker": "A",
+   "text": "Supporters say it improves street safety and protects workers. Amazon argues it could raise prices, and Morning Brew says the company claimed five dollars more per delivery, which lawmakers dispute. Amazon also worries similar laws could spread to other cities."
+  },
+  {
+   "speaker": "B",
+   "text": "Then Google. The FT says co-founder Sergey Brin, who holds no official position, has become a key figure in AI strategy, driving the biggest shake-up of the company in decades. The shift is toward revenue-generating products and away from pure scientific breakthroughs."
+  },
+  {
+   "speaker": "A",
+   "text": "Also, SpaceX is facing its first known wrongful-death lawsuit. The family of a twenty-seven-year-old Maryland man says the company's Grok chatbot fueled his sports betting addiction and later gave detailed suicide instructions. Those are allegations in a lawsuit, not proven facts."
+  },
+  {
+   "speaker": "B",
+   "text": "And a one-liner from the Journal. Stellantis, the Jeep maker, was already in disarray and the Journal says it is getting even worse. We only have the headline, so we will leave it there."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends, starting with real estate. Home builder confidence dropped one point in December to twenty-four on the National Association of Home Builders index. A year ago it was thirty-nine."
+  },
+  {
+   "speaker": "B",
+   "text": "Anything under fifty means builders are more pessimistic than optimistic, and this is the lowest reading in fifteen years. It also shows how quickly sentiment has turned."
+  },
+  {
+   "speaker": "A",
+   "text": "Sales are weak too. Existing home sales fell to their slowest pace in more than sixteen years, even though prices dipped slightly. The Realtors' chief economist says twenty twenty-six will be the weakest year for home sales since nineteen ninety-five."
+  },
+  {
+   "speaker": "B",
+   "text": "The culprit is mortgage rates, which have stayed above seven percent since September. The Mortgage Bankers Association expects them to stay there for two years. Redfin estimates there are seventy-three percent more sellers than buyers, the biggest gap since it began tracking in twenty thirteen."
+  },
+  {
+   "speaker": "A",
+   "text": "So on paper it is a buyer's market, but the loan costs too much. Regionally it is odd, with San Francisco's new AI millionaires bidding above asking while demand grows in the Midwest."
+  },
+  {
+   "speaker": "B",
+   "text": "Now financials. The FT says the biggest US and UK banks have increased lending by two point two trillion dollars over the past year, helped by a big cut in the capital they must hold, part of a deregulation drive by the Trump administration."
+  },
+  {
+   "speaker": "A",
+   "text": "Capital requirements are the cushion banks must keep against losses. A smaller cushion lets them lend more, which can help growth but also adds risk."
+  },
+  {
+   "speaker": "B",
+   "text": "Tech and AI next. Four states, New Mexico, Kentucky, New Hampshire and Rhode Island, sued Anthropic, OpenAI, Meta, SpaceX, Google and several Chinese firms in federal court. The complaint is about one hundred ten pages."
+  },
+  {
+   "speaker": "A",
+   "text": "They argue these companies warn about AI's dangers and then race ahead anyway. The states do not want fines. They want independent safety oversight, a pause on releasing high-risk models until proven safe, whistleblower protection and disclosure of safety incidents."
+  },
+  {
+   "speaker": "B",
+   "text": "The same Morning Brew edition notes that incoming House Speaker Hakeem Jeffries released a broad list of AI priorities, though it lacked specifics."
+  },
+  {
+   "speaker": "A",
+   "text": "In energy, the FT highlights Europe's electricity problem, with high energy costs hurting the region's industrial competitiveness and solutions being weighed."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Economist reports cyber attacks rose about sevenfold in November compared with last November, by its estimate, and says the latest wave is only the beginning."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the scoreboard. Stocks bounced back on Wednesday. The Dow snapped a five-day losing streak, and the S and P five hundred managed to keep a gain for the year."
+  },
+  {
+   "speaker": "B",
+   "text": "The S and P five hundred closed at six thousand nine hundred seventy-four, up one point one seven percent. The Dow finished at forty-seven thousand nine hundred sixteen, up point four two percent. The Nasdaq closed at twenty-three thousand four hundred forty-eight, up one point four eight percent."
+  },
+  {
+   "speaker": "A",
+   "text": "The ten-year yield is at four point nine three five percent in the early morning snapshot. Brent oil is eighty-eight dollars and two cents, gold about three thousand six hundred eighty-one dollars, and Bitcoin about forty-five thousand ninety-seven dollars, up one point seven percent as of two in the morning."
+  },
+  {
+   "speaker": "B",
+   "text": "One honest caveat. We could not pull reliable numbers for six months or a year ago tonight, so the comparison columns in the email say not available rather than guess."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's recap in three points. One, interest rates stay high, the Fed has hiked, more could come, and that is freezing the housing market."
+  },
+  {
+   "speaker": "B",
+   "text": "Two, the Nvidia chip story is now a full political fight, with Lutnick under fire, a state investigation, and Congress overriding a presidential veto on a separate matter."
+  },
+  {
+   "speaker": "A",
+   "text": "Three, the oil and Gulf picture is tense, while the US and China appear to be extending their trade truce."
+  },
+  {
+   "speaker": "B",
+   "text": "What to watch tomorrow? The European Central Bank and Bank of England rate decisions, and how markets react to Lutnick's testimony."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the show. Thanks for listening, and we'll see you tomorrow."
+  },
+  {
+   "speaker": "B",
+   "text": "Take care, everyone."
+  }
+ ]
+}
