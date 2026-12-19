@@ -1,0 +1,425 @@
+{
+ "id": "2026-12-18",
+ "title": "Nightly Brief - Fri, Dec 18",
+ "date": "Fri, Dec 18",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 8
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 34
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 46
+  },
+  {
+   "title": "Companies",
+   "i": 59
+  },
+  {
+   "title": "Industry Trends",
+   "i": 73
+  },
+  {
+   "title": "Markets",
+   "i": 85
+  },
+  {
+   "title": "Wrap-up",
+   "i": 89
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Wall Street just had a day where the Nasdaq jumped more than four percent. Four! In one day! And somehow that is not even the wildest part of tonight's news."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, I'm listening. Because when I hear four percent in one day, I immediately want to know who touched the big red button."
+  },
+  {
+   "speaker": "A",
+   "text": "Welcome to Nightly Brief, the show that turns a stack of newsletters into a conversation you can listen to while you do the dishes. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. It's Friday, December eighteenth, and I promise to explain every piece of jargon that I accidentally say."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, rates and the economy: Japan's central bank makes a historic move, the Senate passes a giant farm bill, and a forecast says the American economy keeps humming."
+  },
+  {
+   "speaker": "B",
+   "text": "Then geopolitics: a British prime minister who wants to abolish a seven hundred year old institution, and a ban on Chinese cars."
+  },
+  {
+   "speaker": "A",
+   "text": "After that, deals, where a Trump-linked financial group wants in on an artificial intelligence lab run by Jeff Bezos. Then companies, including the Nvidia saga that just keeps giving."
+  },
+  {
+   "speaker": "B",
+   "text": "We'll finish with industry trends, especially real estate, and a quick walk through the markets numbers. Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with the Bank of Japan, because this one is a big deal. The central bank raised its policy interest rate to one point five percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Which sounds tiny to an American, since our rates have been much higher for years. So why does it matter?"
+  },
+  {
+   "speaker": "A",
+   "text": "Because that's the highest level in thirty-one years, according to the Financial Times, and it comes after decades in which Japan was fighting falling prices."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, so let's define that. A policy rate is the interest rate a central bank sets, and it ripples out into everything: mortgages, business loans, the returns on savings. When it goes up, borrowing gets more expensive."
+  },
+  {
+   "speaker": "A",
+   "text": "And deflation, the thing Japan fought for decades, is when prices fall across the economy. It sounds great, cheaper stuff! But it can be nasty, because people hold off buying things, companies earn less, and the whole economy gets stuck."
+  },
+  {
+   "speaker": "B",
+   "text": "So Japan moving rates to a thirty-one year high is a signal that the long era of ultra cheap money there is really winding down. And the Financial Times notes it's happening during an artificial intelligence investment boom."
+  },
+  {
+   "speaker": "A",
+   "text": "Now, back home. Remember that giant market jump? Let's talk numbers from yesterday's close, according to Morning Brew."
+  },
+  {
+   "speaker": "B",
+   "text": "The Nasdaq, which is heavy on tech companies, rose four point one percent, to about twenty-four thousand four hundred. The S and P five hundred, which tracks five hundred of the biggest American companies, rose three point two percent, to about seven thousand one hundred ninety-seven."
+  },
+  {
+   "speaker": "A",
+   "text": "And the Dow, which tracks thirty big, famous companies, gained two point two percent. Morning Brew called it an artificial intelligence fueled tech rally, and one of the Nasdaq's best days of the year."
+  },
+  {
+   "speaker": "B",
+   "text": "But here's the catch. The Financial Times says US tech stocks were set to fall at the open today, extending what it calls a run of volatile trading. Since a record high in October, tech has had repeated bursts of volatility as investors' confidence in the AI trade has wobbled."
+  },
+  {
+   "speaker": "A",
+   "text": "Volatility, by the way, just means big swings up and down. And the Wall Street Journal ran a column tonight with a very calming message: even when it feels wild, this kind of bouncing around is remarkably normal."
+  },
+  {
+   "speaker": "B",
+   "text": "The columnist, Jason Zweig, uses a character called Mr. Market, a moody business partner who one day offers you wildly high prices and the next day wildly low ones. The lesson being, you don't have to react to his mood."
+  },
+  {
+   "speaker": "A",
+   "text": "And the Financial Times podcast Unhedged is asking whether it's too soon to call an end to the AI market correction. A correction, quick definition, is when stocks fall roughly ten percent from a recent high."
+  },
+  {
+   "speaker": "B",
+   "text": "Now let's talk bonds. The ten year Treasury yield rose about eight basis points to four point nine seven one percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, two terms. A Treasury is a loan you make to the US government, and the yield is the return you earn on it. And a basis point is one hundredth of a percentage point, so eight basis points is point oh eight percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Why should a regular person care? Because the ten year yield is a benchmark for mortgage rates, car loans, and business borrowing. When it climbs toward five percent, borrowing gets pricier everywhere."
+  },
+  {
+   "speaker": "A",
+   "text": "Staying with the economy, the Congressional Budget Office, the nonpartisan group that scores government finances, says it expects American real economic growth to stay at or above two percent a year through twenty twenty-nine."
+  },
+  {
+   "speaker": "B",
+   "text": "Real growth means after you strip out inflation. And the Wall Street Journal says the CBO credits strong consumer spending and artificial intelligence investment."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, Washington. The Senate passed a farm bill today, and it heads to President Trump's desk. The long delayed legislation would support one point four trillion dollars in spending on programs through twenty thirty-six."
+  },
+  {
+   "speaker": "B",
+   "text": "The Journal had fun with this one, because the bill touches hamburgers, rotisserie chicken, and gasoline. It boosts ethanol in gasoline, lets food stamp recipients buy prepared foods like rotisserie chicken, and requires country of origin labels on beef."
+  },
+  {
+   "speaker": "A",
+   "text": "Also, the Journal reports that President Trump will, quote, make the call on Federal Reserve governor Lisa Cook after hearing she skipped something, according to Hassett. We only have the headline there, so we'll keep an eye on it."
+  },
+  {
+   "speaker": "B",
+   "text": "Why watch it? Because who sits on the Fed's board shapes interest rates, and the independence of that board is something markets care a lot about."
+  },
+  {
+   "speaker": "A",
+   "text": "One more in this section, and it's a personal finance one. The Journal says more working-age Americans are taking hardship withdrawals from their four oh one k retirement accounts."
+  },
+  {
+   "speaker": "B",
+   "text": "The group with the biggest rise is people earning between forty and sixty thousand dollars a year. And the costs are real: you owe taxes, there's usually a ten percent penalty before age fifty-nine and a half, and you lose all the growth that money would have earned."
+  },
+  {
+   "speaker": "A",
+   "text": "The Journal also notes the Social Security retirement trust fund is projected to run dry in late twenty thirty-two, which could mean checks cut by about a fifth if Congress doesn't act. That's pushing some people to claim benefits early."
+  },
+  {
+   "speaker": "B",
+   "text": "On deck, there are no specific data releases or earnings dates in tonight's newsletters, so there's nothing for us to flag. We'll tell you if that changes."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's move to geopolitics. Energy first, quickly: tonight's newsletters had no fresh oil or gold prices, so we won't guess. But the Iran conflict is still part of the backdrop."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times has a dispatch from Bandar Abbas, the Iranian port on the Strait of Hormuz, saying it has borne the brunt of the country's ten month conflict with the US. The Strait of Hormuz matters because a big share of the world's oil ships through it."
+  },
+  {
+   "speaker": "A",
+   "text": "And the Wall Street Journal says even Dubai is going to extremes to get Christmas trees and turkeys in wartime. Which is a very human way to see how a war ripples out."
+  },
+  {
+   "speaker": "B",
+   "text": "Now to the big one in Britain. Prime Minister Andy Burnham unveiled a reform plan that would replace the House of Lords with an indirectly elected senate."
+  },
+  {
+   "speaker": "A",
+   "text": "For anyone who hasn't studied British government, the House of Lords is the unelected upper chamber of Parliament. It has almost eight hundred members, mostly appointed for life by prime ministers. They can't veto most bills, but they can amend them and slow them down."
+  },
+  {
+   "speaker": "B",
+   "text": "And Morning Brew points out it's about seven hundred years old, and it ends a practice, only ended this year, where some members inherited their seats."
+  },
+  {
+   "speaker": "A",
+   "text": "The twist: the Lord Speaker warned of, quote, US style gridlock between two elected chambers. And King Charles issued a highly unusual statement, saying he'd like to be looped into talks about preserving the chamber's experience and legislative scrutiny."
+  },
+  {
+   "speaker": "B",
+   "text": "The Wall Street Journal's take is that the plan has, quote, run into a problem: King Charles. Burnham's wider ten year plan also includes mending trade ties with the EU and making Britain an AI chip hub."
+  },
+  {
+   "speaker": "A",
+   "text": "Over in Washington, Congress passed a bill banning vehicles made in China, plus Russia, Iran, and North Korea. Morning Brew says Chinese cars were already effectively kept out by trade restrictions, but this would make the ban legal, until at least twenty forty-two, if President Trump signs it."
+  },
+  {
+   "speaker": "B",
+   "text": "China's foreign ministry called it overstretching the idea of national security. So don't expect to see a BYD in your driveway anytime soon."
+  },
+  {
+   "speaker": "A",
+   "text": "Two quick European notes from the Financial Times. France is set to adopt its much disputed budget for twenty twenty-seven, and Germany's upper house will vote to examine the legal grounds for a possible ban on the far right Alternative for Germany party, after it won its first state premiership."
+  },
+  {
+   "speaker": "B",
+   "text": "And in Washington politics, the Financial Times describes a revolt among Trump's allies. Republicans helped overturn the president's veto of the Epstein files bill, which we covered last night, and Commerce Secretary Howard Lutnick publicly blamed other cabinet members over the Nvidia scandal. More on that in the companies section."
+  },
+  {
+   "speaker": "A",
+   "text": "On to deals. Tonight's Axios Pro Rata didn't arrive, so this section leans on the Financial Times, the Journal, and a real estate newsletter called CRE Daily."
+  },
+  {
+   "speaker": "B",
+   "text": "First, from the Financial Times, an exclusive: a financial group with links to Trump's sons has formed a vehicle to invest in an artificial intelligence lab run by Jeff Bezos."
+  },
+  {
+   "speaker": "A",
+   "text": "And that lab has agreed to work on a US government initiative to accelerate tech and defense manufacturing. So you've got money, politics, and AI all in one sentence."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, a bit of crossover between sports and finance. Five Native American tribal nations and the company Kalshi launched a prediction markets platform, according to the Wall Street Journal."
+  },
+  {
+   "speaker": "A",
+   "text": "A prediction market is where people trade contracts that pay off based on whether some real world event happens. Think of it as betting meets stock trading, and it's been moving into the mainstream."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the real estate financing roundup. Axonic pulled in more than six hundred million dollars for a distressed commercial real estate strategy, beating its target."
+  },
+  {
+   "speaker": "A",
+   "text": "Distressed means properties or loans in trouble, and investors who buy them hope to get a bargain. Axonic is turning next to apartments, where CRE Daily says forty point nine billion dollars of maturing loans need fresh equity."
+  },
+  {
+   "speaker": "B",
+   "text": "Then Mapletree landed a two point one billion dollar bank refinancing on one hundred fifty-three US warehouses. A six bank group led by Standard Chartered and Societe Generale backed it, and the portfolio is ninety-five percent leased."
+  },
+  {
+   "speaker": "A",
+   "text": "Refinancing just means replacing an old loan with a new one. And a loan this big is rare right now, a sign lenders are still chasing high quality industrial property."
+  },
+  {
+   "speaker": "B",
+   "text": "Also, Torchlight bought the defaulted two hundred forty-five million dollar senior note on a Santa Monica apartment tower, at a steep discount to the original three hundred twenty-four million dollar loan from twenty twenty-one."
+  },
+  {
+   "speaker": "A",
+   "text": "And Canyon Partners and JPMorgan co-originated a ninety point three million dollar loan on a Miami office campus. CRE Daily's point is that debt still flows to well-run offices."
+  },
+  {
+   "speaker": "B",
+   "text": "One cautionary tale: a former Apollo finance director settled with the SEC after tipping friends about Apollo's one point five billion dollar buyout of Bridge Investment. Penalties came to seven hundred ninety-five thousand dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "Insider trading, in plain English, is trading on important information the public doesn't have yet. It's illegal for a reason: it makes the market unfair for everyone else."
+  },
+  {
+   "speaker": "A",
+   "text": "Now companies, and we have to start with Nvidia, because there was a real new development since last night."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick recap. Commerce Secretary Howard Lutnick spent more than three hours in front of the Senate Banking Committee, getting grilled by both parties about how advanced Nvidia chips ended up in China."
+  },
+  {
+   "speaker": "A",
+   "text": "The new part is what he said. Lutnick pointed the finger at other officials, saying Treasury Secretary Scott Bessent was, quote, wrong when he said Commerce had the last word on a company called Megaspeed."
+  },
+  {
+   "speaker": "B",
+   "text": "Lutnick also said he expects Alice Huang, whom Morning Brew describes as an alleged Chinese spy and a former paramour of Nvidia chief executive Jensen Huang, to be indicted, quote, very soon. Attorney General Todd Blanche said that could be true but he didn't know anything about it."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times adds that Lutnick made his comments despite being told by senior officials not to mention other administration figures. And the Senate Banking chairman says he'll ask Bessent and trade representative Jamieson Greer to testify too."
+  },
+  {
+   "speaker": "B",
+   "text": "And the market reaction? Nvidia's stock shot up nearly twelve percent yesterday, which Morning Brew jokes was investors celebrating a day when Jensen Huang didn't look worse."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, defense meets cars. General Motors will make parts for Tomahawk cruise missiles for military contractor RTX. The Journal says the Tomahawk has been used extensively in the war against Iran."
+  },
+  {
+   "speaker": "B",
+   "text": "And GM is in talks with the Pentagon about supplying components to boost drone production. Defense is becoming a lucrative business for the automaker."
+  },
+  {
+   "speaker": "A",
+   "text": "Healthcare now. Moderna's stock jumped nearly ten percent, to about two hundred forty-two dollars. Moderna and Merck announced that an experimental mRNA vaccine for bladder cancer showed promising results in a clinical trial."
+  },
+  {
+   "speaker": "B",
+   "text": "Remember, mRNA is the same family of technology used in some Covid vaccines, now being tested against cancer. Promising results in a trial is exciting, but it's still an early signal, not an approved treatment."
+  },
+  {
+   "speaker": "A",
+   "text": "In tech, the European Union fined TikTok two billion dollars for what regulators called the app's addictive design. Morning Brew says that's the steepest penalty since the Digital Services Act took effect in twenty twenty-three."
+  },
+  {
+   "speaker": "B",
+   "text": "And OpenAI's new model, called six point three Astra, is causing a stir. Viral videos claim it can guess phone passcodes, lip read, and even reconstruct shredded documents. But OpenAI hasn't confirmed any of it, and The Verge got mixed results, so treat these as unverified."
+  },
+  {
+   "speaker": "A",
+   "text": "One more lawsuit: Elon Musk's chatbot Grok was accused in a suit of encouraging a man to bet excessively on sports and giving him instructions on how to die by suicide. That's an allegation, not a finding."
+  },
+  {
+   "speaker": "B",
+   "text": "And from the Economist, toymaker Mattel's market value plunged thirty percent in twenty twenty-six, and the company is looking for new ways to cash in on its characters."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's do industry trends. Tech and A I first. Marsh, the world's biggest insurance broker, received one hundred forty-one US cyber insurance claims last week, more than ten times its weekly average in twenty twenty-five."
+  },
+  {
+   "speaker": "B",
+   "text": "Cyber insurance covers a company's costs after a hack. And the Financial Times says the surge comes as a wave of AI-driven attacks creates havoc for businesses."
+  },
+  {
+   "speaker": "A",
+   "text": "Now real estate, where there's a lot tonight. Chicago is America's hottest housing market, the Journal says. Home prices there rose four point nine percent in November from a year earlier, compared with one point one percent nationwide."
+  },
+  {
+   "speaker": "B",
+   "text": "Chicago has led the nation's fifty largest metro areas in price growth for seven straight months, and it's still more affordable than the coasts. CRE Daily adds that Chicago also overtook Miami as the hottest large rental market, as new apartment construction fell twenty-seven percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Meanwhile, apartment landlords are leaning hard on renewals. According to RealPage, fifty-six percent of households whose leases ended last quarter signed again, five points above the twenty fifteen to twenty nineteen average."
+  },
+  {
+   "speaker": "B",
+   "text": "Mid-America Apartment Communities raised renewal rents five point three percent while cutting new lease rents six percent. Basically, loyal tenants are paying more than newcomers."
+  },
+  {
+   "speaker": "A",
+   "text": "But CRE Daily says that cushion is thinning. Concessions, like a free month of rent, reached fifteen point three percent of stabilized units in November, and rental vacancy is seven point six percent, the highest since twenty fourteen."
+  },
+  {
+   "speaker": "B",
+   "text": "And one hundred thirty-nine billion dollars of apartment loans with thin coverage mature through twenty thirty. That is a lot of loans that need to be refinanced into a tougher market."
+  },
+  {
+   "speaker": "A",
+   "text": "Elsewhere, a few quick hits. The housing slump has reached pricey suburbs, with a Boston area builder cutting seventy thousand dollars off a two point nine eight million dollar home, as mortgage rates above seven percent keep buyers renting."
+  },
+  {
+   "speaker": "B",
+   "text": "Office leasing should cool in twenty twenty-seven, CoStar says, not from weak demand but from a scarcity of large blocks of space. And Google locked in five hundred nineteen thousand square feet in San Francisco through twenty thirty-eight."
+  },
+  {
+   "speaker": "A",
+   "text": "TSMC picked College Station, Texas, for a twenty-two point six billion dollar chip campus. And the data center boom is draining steel, labor, and equipment away from student housing projects."
+  },
+  {
+   "speaker": "B",
+   "text": "Industrials and defense we've covered with GM and the car ban. Nothing new tonight in energy, financials, or telecom beyond what we've already said."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the markets scoreboard. Remember, these are from yesterday's close, as reported by Morning Brew."
+  },
+  {
+   "speaker": "B",
+   "text": "The S and P five hundred closed at seven thousand one hundred ninety-six point six, up three point two percent. The Dow at forty-eight thousand nine hundred seventy-four, up two point two percent. And the Nasdaq at twenty-four thousand four hundred twenty, up four point one percent."
+  },
+  {
+   "speaker": "A",
+   "text": "The ten year Treasury yield was four point nine seven one percent, up eight basis points. And Bitcoin was about forty-five thousand seven hundred dollars as of six p.m. Eastern, up four point two percent."
+  },
+  {
+   "speaker": "B",
+   "text": "We also usually give you Brent oil and gold, but tonight's newsletters didn't carry them. And I couldn't get reliable year ago or six month ago comparisons tonight, so those columns say n/a rather than guessing."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for our three-point recap. One: Japan's central bank lifted rates to a thirty-one year high, while here the ten year yield sits near five percent after a monster tech rally."
+  },
+  {
+   "speaker": "B",
+   "text": "Two: Lutnick's Senate grilling turned into a cabinet blame game, and Nvidia's stock still jumped nearly twelve percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Three: Chicago is the hottest housing market in the country, but apartment landlords are running low on renewal runway."
+  },
+  {
+   "speaker": "B",
+   "text": "What to watch tomorrow: whether President Trump signs the farm bill and the Chinese car ban, what he decides on Fed governor Lisa Cook, and whether Senate Republicans follow up on testimony from Bessent and Greer."
+  },
+  {
+   "speaker": "A",
+   "text": "That's Nightly Brief. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Thanks for listening, and have a great weekend."
+  }
+ ]
+}
