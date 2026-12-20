@@ -1,0 +1,417 @@
+{
+ "id": "2026-12-19",
+ "title": "Nightly Brief - Sat, Dec 19",
+ "date": "Sat, Dec 19",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 9
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 36
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 46
+  },
+  {
+   "title": "Companies",
+   "i": 56
+  },
+  {
+   "title": "Industry Trends",
+   "i": 67
+  },
+  {
+   "title": "Markets",
+   "i": 82
+  },
+  {
+   "title": "Wrap-up",
+   "i": 86
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Quick question. What do a two trillion dollar artificial intelligence company, a movie with a forty percent critics score, and a farm bill have in common?"
+  },
+  {
+   "speaker": "B",
+   "text": "Honestly, I have no idea, but I am already hooked."
+  },
+  {
+   "speaker": "A",
+   "text": "They are all on tonight's show. Welcome to the Nightly Brief podcast. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. It's Saturday, December nineteenth, and we are walking through everything that landed in the newsletters today."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, macro and rates: a big stock market rebound and that one point four trillion dollar farm bill."
+  },
+  {
+   "speaker": "B",
+   "text": "Then energy and geopolitics, which tonight means a surprise president in Haiti's headlines and a threat about American troops in South Korea."
+  },
+  {
+   "speaker": "A",
+   "text": "After that, deals and capital markets, where one company just hit a milestone nobody has hit before. Then companies, industry trends, a quick tour of the markets, and our wrap up."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick note: today is a weekend edition, so it's a lighter news day. Two newsletters, Morning Brew and The Economist, and we've skipped anything we already covered last night."
+  },
+  {
+   "speaker": "A",
+   "text": "Which is exactly why we can go a little deeper on the stuff that's new. Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "We start with the stock market, which just finished a winning week. On Friday's close, stocks rose for a third day in a row."
+  },
+  {
+   "speaker": "B",
+   "text": "Give me the numbers, Maya."
+  },
+  {
+   "speaker": "A",
+   "text": "The S and P five hundred, which tracks about five hundred of the biggest American companies, closed at seven thousand three hundred and one, up one point four six percent. The Dow, which is thirty big blue chip companies, ended near forty nine thousand six hundred, up one point two three percent."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Nasdaq, the tech heavy one, jumped one point nine two percent to about twenty four thousand eight hundred eighty eight."
+  },
+  {
+   "speaker": "A",
+   "text": "Morning Brew says investors have been waffling on artificial intelligence lately, but this week the market still rebounded."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the bond market. The ten year Treasury yield, that's the interest rate the government pays when it borrows money for ten years, finished at four point nine seven nine percent. That's up one basis point."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, basis point. Explain it for people who have never heard it."
+  },
+  {
+   "speaker": "B",
+   "text": "A basis point is one hundredth of one percentage point. So a one basis point move is tiny. It's like your phone battery dropping from fifty to forty nine point nine nine percent."
+  },
+  {
+   "speaker": "A",
+   "text": "So why do we care about a ten year yield that is almost at five percent?"
+  },
+  {
+   "speaker": "B",
+   "text": "Because it's the benchmark for a lot of everyday borrowing. Mortgage rates, car loans, business loans, they all tend to follow it. When that yield is high, borrowing costs more for pretty much everyone."
+  },
+  {
+   "speaker": "A",
+   "text": "And the yield barely moved even while stocks rallied. That's worth noticing, because it means the rally wasn't driven by a big drop in borrowing costs."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, and that's our read, not something the newsletter claims. Just a way to think about it."
+  },
+  {
+   "speaker": "A",
+   "text": "One more beginner note on why the stock market's winning week matters to regular people. Most workplace retirement accounts and index funds are tied to exactly these indexes."
+  },
+  {
+   "speaker": "B",
+   "text": "So when the S and P five hundred climbs, a lot of people's savings climb with it. That's why three straight up days after a rocky stretch is worth a little smile, even if nobody should read too much into a few days."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, onto Washington. The Senate passed a huge bipartisan farm bill. It already cleared the House last week, and President Trump is expected to sign it shortly."
+  },
+  {
+   "speaker": "B",
+   "text": "We mentioned the passage briefly last night, so tonight let's get into what's actually inside, because there are some real surprises."
+  },
+  {
+   "speaker": "A",
+   "text": "First, the size. It's a five year bill, and Morning Brew says it supports an estimated one point four trillion dollars of spending on programs through twenty thirty six. It's the first farm bill to pass in eight years."
+  },
+  {
+   "speaker": "B",
+   "text": "Eight years! That's longer than most people keep a phone."
+  },
+  {
+   "speaker": "A",
+   "text": "The headline item is SNAP, the Supplemental Nutrition Assistance Program, which is basically food stamps. A provision in Trump's twenty twenty five tax bill would have forced many states to pay part of the cost of SNAP, starting this October."
+  },
+  {
+   "speaker": "B",
+   "text": "And the bill delays that by two years. This was a concession to Democrats."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's the detail. Most states would have been on the hook unless they cut the share of benefits that get paid out by mistake, either overpaid or underpaid. Some cash strapped states might have had to scale back SNAP or cut other services."
+  },
+  {
+   "speaker": "B",
+   "text": "So why does a regular person care? If your state suddenly has to find extra money for food aid, it either raises taxes, cuts something else, or trims benefits. The delay pushes that problem down the road."
+  },
+  {
+   "speaker": "A",
+   "text": "Hunger groups cheered. They also noted that stricter work requirements from that twenty twenty five tax bill have already led to nearly six million Americans losing food benefits, according to Agriculture Department data."
+  },
+  {
+   "speaker": "B",
+   "text": "There's also a gas pump twist. The bill allows year round sale of gasoline blended with fifteen percent ethanol, which is made from corn."
+  },
+  {
+   "speaker": "A",
+   "text": "The idea is to help drivers and corn farmers at the same time, at a moment when oil is tight because of the Iran war. Lawmakers from corn states backed it, and many from oil producing states opposed it."
+  },
+  {
+   "speaker": "B",
+   "text": "And for farmers, the bill is relief after being squeezed by war linked fertilizer supply problems and trade disputes, while running on outdated aid programs from extensions of the old farm bill."
+  },
+  {
+   "speaker": "A",
+   "text": "The on deck item for this section: the newsletters didn't list any big economic data releases for next week, so the main thing to watch is that bill getting signed."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's go to geopolitics. President Trump met South Korea's president, Lee Jae Myung, at Mar a Lago yesterday."
+  },
+  {
+   "speaker": "B",
+   "text": "And two headlines came out of it. Trump said he will meet North Korean leader Kim Jong Un next year."
+  },
+  {
+   "speaker": "A",
+   "text": "And he threatened to pull American troops out of South Korea over the cost of keeping them there."
+  },
+  {
+   "speaker": "B",
+   "text": "Why does that matter for markets? South Korea is a major technology and manufacturing economy, and American troops there are a big part of the region's security. Any talk of changing that makes investors pay attention, even if it's only a threat for now."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, a story from The Economist that's a long way from Wall Street. Haiti."
+  },
+  {
+   "speaker": "B",
+   "text": "Here's the surprising part. Since October, El Salvador's president, Nayib Bukele, has sent two thousand five hundred troops to Port au Prince, Haiti's capital, to fight the gangs that kill civilians and loot homes."
+  },
+  {
+   "speaker": "A",
+   "text": "A local told the Economist's reporter he is probably the most popular person in Haiti right now."
+  },
+  {
+   "speaker": "B",
+   "text": "The troops are working alongside a United Nations backed Gang Suppression Force, the Haitian police and private security contractors. Their joint efforts seem to be working at repelling the gangs, but local people are paying a price. The Economist is calling this a rare chance to rescue Haiti from gang rule, and says the country and its backers must seize it."
+  },
+  {
+   "speaker": "B",
+   "text": "And in plain terms, a gang suppression force is an international team of police and soldiers sent in to take back neighborhoods that criminal groups control. The hard part is doing that without hurting the people who live there, which is the tension the Economist keeps coming back to."
+  },
+  {
+   "speaker": "A",
+   "text": "It's a good reminder that the geopolitics that moves markets isn't the only geopolitics that matters."
+  },
+  {
+   "speaker": "A",
+   "text": "Now to the one that made my jaw drop. Anthropic."
+  },
+  {
+   "speaker": "B",
+   "text": "The stock was up twelve point seven eight percent on Friday to one hundred fifty five dollars and seven cents, and it closed with a total value above two trillion dollars for the first time."
+  },
+  {
+   "speaker": "A",
+   "text": "Two trillion! Theo, how do we even picture that?"
+  },
+  {
+   "speaker": "B",
+   "text": "That's what the whole company is worth, if you multiply the share price by all the shares."
+  },
+  {
+   "speaker": "A",
+   "text": "And there's a second piece. After the market closed Friday, Anthropic joined the Nasdaq one hundred, which is an index of the hundred biggest non financial companies on the Nasdaq exchange."
+  },
+  {
+   "speaker": "B",
+   "text": "Why does an index matter? Lots of funds simply buy whatever is in a given index. So when a company joins, those funds have to buy its stock, which Morning Brew says is likely to fuel demand."
+  },
+  {
+   "speaker": "A",
+   "text": "Let me make sure I have that right. An index fund is a fund that copies a list of stocks, instead of a person picking winners."
+  },
+  {
+   "speaker": "B",
+   "text": "Yes, and the fund has to hold whatever is on the list, in roughly the right amounts. So when the list changes, the fund trades."
+  },
+  {
+   "speaker": "A",
+   "text": "So a regular person with a retirement account in an index fund may now own a slice of it without even trying."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. Also, it's worth noting the newsletter pairs this with the idea that investors have been waffling on AI. This was a very loud counterexample."
+  },
+  {
+   "speaker": "A",
+   "text": "Company news is a fun one. Disney, and a movie called Avengers: Doomsday."
+  },
+  {
+   "speaker": "B",
+   "text": "The movie opens this weekend and the reviews are rough. It has a forty percent critics score on Rotten Tomatoes, the lowest in the history of the Marvel movies."
+  },
+  {
+   "speaker": "A",
+   "text": "An analyst at TD Cowen, Doug Creutz, wrote to clients on Tuesday that the panning puts Disney in a tough spot for the next installment, Avengers: Secret Wars."
+  },
+  {
+   "speaker": "B",
+   "text": "His argument: Doomsday was shot without a finished script, and rushing the next one could lead to another bad movie and more negativity around the whole brand."
+  },
+  {
+   "speaker": "A",
+   "text": "But delaying the movie wouldn't necessarily fix it either, he says. It could cause a cascade of timing problems for the Marvel slate that follows."
+  },
+  {
+   "speaker": "B",
+   "text": "And here's the twist. He still kept a hold rating, which basically means neither buy nor sell, with a price target of one hundred twenty three dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "Quick vocabulary check for anyone new to this. A price target is an analyst's guess at where a stock will trade in about a year. A hold rating means the analyst isn't telling you to buy or to sell."
+  },
+  {
+   "speaker": "B",
+   "text": "So it's a lukewarm note, not a doom note, even though the movie is called Doomsday."
+  },
+  {
+   "speaker": "A",
+   "text": "Meanwhile, Disney stock actually rose more than two percent to about one hundred twenty nine dollars as of four p m yesterday."
+  },
+  {
+   "speaker": "B",
+   "text": "And the movie set a record seventy five million dollars in United States previews. It's on track to be the first movie to earn four hundred million dollars domestically in an opening weekend."
+  },
+  {
+   "speaker": "A",
+   "text": "So the critics and the box office are telling two very different stories."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's do industries. First, industrials and autos. The Economist has a pair of pieces on Europe and China."
+  },
+  {
+   "speaker": "B",
+   "text": "The headline: Europe dreams of forcing China to compromise on trade. There's a new China and European Union deal on imports of hybrid cars."
+  },
+  {
+   "speaker": "A",
+   "text": "But the Economist's take is that the deal is probably a one off, not the start of a pattern."
+  },
+  {
+   "speaker": "B",
+   "text": "Translation for normal people: a single car deal doesn't mean the broader trade tension is solved."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, aerospace. SpaceX is going to try again tomorrow for a historic double catch."
+  },
+  {
+   "speaker": "B",
+   "text": "Picture a giant robotic chopstick arm catching a falling rocket booster, and then also catching the upper stage, the Starship itself."
+  },
+  {
+   "speaker": "A",
+   "text": "Its last attempt only got half way there. The booster catch failed, even though SpaceX had caught that part in earlier tests."
+  },
+  {
+   "speaker": "B",
+   "text": "Why try? Fully reusing rockets is how the company plans to save millions of dollars on each mission."
+  },
+  {
+   "speaker": "A",
+   "text": "Now healthcare. Luigi Mangione was sentenced to more than thirty five years in federal prison for killing UnitedHealthcare chief executive Brian Thompson. Prosecutors had asked for life."
+  },
+  {
+   "speaker": "B",
+   "text": "Mangione apologized to Thompson's family before the sentence. His widow said, and I'm paraphrasing, that the killer did not murder a symbol, he murdered Brian. He still faces a state murder trial that's slated to start in February."
+  },
+  {
+   "speaker": "A",
+   "text": "And finally financials, with a wild one. A jury found Gannon Ken Van Dyke, a Special Forces soldier, guilty of one count of wire fraud, but cleared him on four other charges."
+  },
+  {
+   "speaker": "B",
+   "text": "He helped plan the capture of former Venezuelan leader Nicolas Maduro, and he made more than four hundred thousand dollars betting on it on Polymarket, a site where people bet on real world events."
+  },
+  {
+   "speaker": "A",
+   "text": "Prosecutors said he used secret government knowledge to win those bets. He testified he believed they were legal. Sentencing is set for June twenty fifth."
+  },
+  {
+   "speaker": "A",
+   "text": "In plain terms, wire fraud is using electronic communications as part of a scheme to cheat. The jury decided one count stuck and the other four did not."
+  },
+  {
+   "speaker": "B",
+   "text": "It's a sign that prediction markets are now landing in the courtroom."
+  },
+  {
+   "speaker": "A",
+   "text": "Quick tour of the markets, using Friday's closes from Morning Brew. The Nasdaq, twenty four thousand eight hundred eighty eight, up one point nine two percent."
+  },
+  {
+   "speaker": "B",
+   "text": "S and P five hundred, seven thousand three hundred one, up one point four six. Dow, forty nine thousand five hundred seventy five, up one point two three."
+  },
+  {
+   "speaker": "A",
+   "text": "Ten year yield, four point nine seven nine percent, up one basis point. And Bitcoin, about forty five thousand five hundred sixty eight dollars, up one point seven eight percent, as of six thirty p m Eastern."
+  },
+  {
+   "speaker": "B",
+   "text": "We don't have today's numbers for Brent oil or gold, and the six month and one year comparisons aren't available tonight, so we're leaving those out rather than guessing."
+  },
+  {
+   "speaker": "B",
+   "text": "Before the recap, a thought. On a quiet weekend like this, the story under the stories is that money is flowing toward artificial intelligence and big names, while ordinary budgets, like food aid and gas prices, are being nudged by Washington."
+  },
+  {
+   "speaker": "A",
+   "text": "That's a nice way to put it. Okay, three point recap. One: stocks finished a winning week, with a third straight day of gains, and the ten year yield sits near five percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Two: the farm bill delays state SNAP costs by two years and allows year round E fifteen gasoline. And three: Anthropic closed above two trillion dollars and joined the Nasdaq one hundred."
+  },
+  {
+   "speaker": "A",
+   "text": "What to watch tomorrow: SpaceX's double catch attempt, and the Avengers: Doomsday opening weekend."
+  },
+  {
+   "speaker": "B",
+   "text": "And later, Mangione's state trial in February and Van Dyke's sentencing in June."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the Nightly Brief. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Have a great weekend, and we'll see you next time."
+  }
+ ]
+}
