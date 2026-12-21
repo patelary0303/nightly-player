@@ -1,0 +1,429 @@
+{
+ "id": "2026-12-20",
+ "title": "Nightly Brief - Sun, Dec 20",
+ "date": "Sun, Dec 20",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 10
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 24
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 36
+  },
+  {
+   "title": "Companies",
+   "i": 48
+  },
+  {
+   "title": "Industry Trends",
+   "i": 65
+  },
+  {
+   "title": "Markets",
+   "i": 81
+  },
+  {
+   "title": "Wrap-up",
+   "i": 87
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Quick question, Theo. Which is a bigger business: kids' toys, or toys for grown-ups?"
+  },
+  {
+   "speaker": "B",
+   "text": "Trick question, Maya, because the answer is now grown-ups. Childless households bought more than half of all toys in the first six months of this year."
+  },
+  {
+   "speaker": "A",
+   "text": "Wait, really? More than half? We have officially become the Toy Story adults nobody warned us about."
+  },
+  {
+   "speaker": "B",
+   "text": "Andy is thirty-three now and he is absolutely buying Lego."
+  },
+  {
+   "speaker": "A",
+   "text": "Welcome to Nightly Brief, your Sunday night catch-up. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. It's a quiet, weekend kind of news night, so we are going to take our time, explain the jargon, and have a little fun."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, the Economist crowns its economy of the year. Then Israel's protests turn violent, and Europe gets nervous about a Putin peace plan."
+  },
+  {
+   "speaker": "B",
+   "text": "After that, a crypto billionaire's sudden death leaves a company in limbo, and we meet four artificial intelligence agents trying to invest a reporter's money."
+  },
+  {
+   "speaker": "A",
+   "text": "Then the toy aisle: Lego, Toys R Us, TikTok Shop, and board games. And finally, a hacking tool that is keeping security folks up at night, plus talking plushies that regulators want to ban."
+  },
+  {
+   "speaker": "B",
+   "text": "We'll finish with the markets, a three-point recap, and what to watch tomorrow. Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "Starting with the economy. Every year The Economist magazine picks an economy of the year. Not a book of the year, not a word of the year, but an actual country's economy."
+  },
+  {
+   "speaker": "B",
+   "text": "And the newsletter says this year's winner is quote, not a powerhouse, but a tidy little Slavic success story. That's all the teaser gives us, so we're not going to guess the country. You can check the article through the link in the email."
+  },
+  {
+   "speaker": "A",
+   "text": "Fair. What I like is how they judge it. The prize considers four things: economic growth, stock market returns, inflation, and jobs."
+  },
+  {
+   "speaker": "B",
+   "text": "Let's translate those. Growth is measured by gross domestic product, or G D P, which is the total value of everything a country makes in a year. Stock market returns tell you how much investors earned. Inflation is how fast prices rise, and jobs is how many people are working."
+  },
+  {
+   "speaker": "A",
+   "text": "So it's basically a report card with four subjects."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly, and the interesting part is you can't just win by being big. A small country with steady growth, low inflation and good jobs can beat a giant that is wobbly on one of them."
+  },
+  {
+   "speaker": "A",
+   "text": "Why should a regular person care about an award like this?"
+  },
+  {
+   "speaker": "B",
+   "text": "Because it's a reminder that a good economy isn't only about headline growth. If prices are racing ahead of your paycheck, you don't feel rich no matter what the growth number says."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, that's the one macro item from tonight's newsletters. And a quick honest note: it's Sunday, so none of our newsletters carried fresh market levels or central bank news."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, no new interest rate decisions in tonight's batch. For context, the last brief had the ten year Treasury yield at about four point nine seven nine percent. That is the interest rate the government pays to borrow money for ten years, and it sets the tone for mortgages and car loans."
+  },
+  {
+   "speaker": "A",
+   "text": "But that was Friday's close, so we'll treat it as old news tonight."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's a way to think about it. Imagine four friends comparing report cards. One has great grades but no job, another has a job but is drowning in rising prices."
+  },
+  {
+   "speaker": "B",
+   "text": "The winner is the friend who is decent at everything. That's the spirit of a four part scorecard, and it's why a small, steady country can beat a flashy one."
+  },
+  {
+   "speaker": "A",
+   "text": "And it's a good reminder to look past one number whenever you read about any economy, including ours."
+  },
+  {
+   "speaker": "A",
+   "text": "On to geopolitics, and this one is heavy. The Wall Street Journal reports that protests in Israel descended into violent confrontations between protesters and police."
+  },
+  {
+   "speaker": "B",
+   "text": "The demonstrations were called for by former Prime Minister Benjamin Netanyahu, who wants to topple the new government. Dozens of officers were injured, and people are worried about things escalating."
+  },
+  {
+   "speaker": "A",
+   "text": "The paper says protesters chanted things like death to Arabs, which shows how deep the divisions run in Israeli society."
+  },
+  {
+   "speaker": "B",
+   "text": "And it's described as the biggest domestic challenge so far for Prime Minister Gadi Eisenkot's new government. That government is trying to unite a country strained by three years of war, and to repair Israel's international reputation."
+  },
+  {
+   "speaker": "A",
+   "text": "Why does that matter for markets and the economy?"
+  },
+  {
+   "speaker": "B",
+   "text": "Political instability in the Middle East is a classic worry for oil prices and investor nerves. We have no oil numbers tonight, so this is a thing to watch, not a prediction."
+  },
+  {
+   "speaker": "A",
+   "text": "Related, there's a real estate twist. The Journal points out that Israeli developers are courting American buyers at invitation-only sales events in the U.S."
+  },
+  {
+   "speaker": "B",
+   "text": "The headline number: a three bedroom apartment in a new Jerusalem settlement called Givat Hamatos starts at about one point two million dollars. They're taking deposits for homes that aren't built yet, and even recruiting rabbis to anchor English speaking communities."
+  },
+  {
+   "speaker": "A",
+   "text": "But the land sits beyond the internationally recognized boundary with the West Bank, so the sales pitch itself has become a flashpoint."
+  },
+  {
+   "speaker": "B",
+   "text": "A good example of how geopolitics and property markets get tangled together."
+  },
+  {
+   "speaker": "A",
+   "text": "One more headline from the Journal's catch up list: Putin loves Trump's latest peace gambit, and Europe is spooked."
+  },
+  {
+   "speaker": "B",
+   "text": "We only have the headline, so we won't add details. But the tension is clear. A deal Moscow likes can make allies in Europe worry about whether they're being left out."
+  },
+  {
+   "speaker": "A",
+   "text": "Deals and money now. There were no mergers or initial public offerings in tonight's newsletters, but there are a few finance stories worth your time."
+  },
+  {
+   "speaker": "B",
+   "text": "First, the Journal says a crypto billionaire's sudden death has left his fortune and his company in limbo."
+  },
+  {
+   "speaker": "A",
+   "text": "Limbo how?"
+  },
+  {
+   "speaker": "B",
+   "text": "The headline is all we have, but the idea is simple. When one person controls a company and a huge fortune, and they die suddenly, nobody is sure who is in charge or what happens to the assets. It's called key person risk."
+  },
+  {
+   "speaker": "A",
+   "text": "Which is why investors always ask, what happens if the founder gets hit by a bus."
+  },
+  {
+   "speaker": "B",
+   "text": "Dark, but yes. Next, a fun one from the Journal's Spotlight. Reporter Gunjan Banerji handed four artificial intelligence agents money to invest, each with a different strategy."
+  },
+  {
+   "speaker": "A",
+   "text": "I love the names. The Indexer, the Contrarian, the YOLO Trader, and the AI Expert."
+  },
+  {
+   "speaker": "B",
+   "text": "The Indexer presumably buys the whole market with an index fund, which is a basket of lots of stocks. The Contrarian bets against the crowd. The YOLO Trader, well, you only live once. We don't have results in the newsletter, only that she reveals which one she would trust again."
+  },
+  {
+   "speaker": "A",
+   "text": "So tonight's takeaway is not that robots beat the market. It's that people are now actually testing it."
+  },
+  {
+   "speaker": "B",
+   "text": "And one more: the Journal's podcast asks what happened to the private credit, quote, SaaSpocalypse."
+  },
+  {
+   "speaker": "A",
+   "text": "Okay, translate please."
+  },
+  {
+   "speaker": "B",
+   "text": "Private credit is lending done by investment firms rather than banks. SaaS means software as a service, the subscription software companies. The worry was that artificial intelligence would hurt those software firms and their lenders. Again, we only have the title, so check the podcast for the answer."
+  },
+  {
+   "speaker": "A",
+   "text": "Now companies, and tonight it's all about toys. Morning Brew devoted a whole edition to the industry, and the numbers are kind of wild."
+  },
+  {
+   "speaker": "B",
+   "text": "Start with the big one. Toy purchases by adults grew twenty five percent through June from a year earlier. Overall toy sales grew seventeen percent. Teens jumped thirty three percent."
+  },
+  {
+   "speaker": "A",
+   "text": "That's according to the research firm Circana. And almost two thirds of adults said they spent a hundred dollars or more on playful stuff for themselves in the past year."
+  },
+  {
+   "speaker": "B",
+   "text": "Experts say it's nostalgia, comfort during anxious times, and the fact that toys are a cheap little hit of happiness. Some people also just want something to do that isn't staring at a phone."
+  },
+  {
+   "speaker": "A",
+   "text": "And here's why toymakers love it. It's a forty six billion dollar industry that has worried about falling birth rates. Adults spend more per item and buy all year, not just at the holidays."
+  },
+  {
+   "speaker": "B",
+   "text": "Another wait really moment: TikTok Shop is now the fourth largest toy retailer in the United States. Its sales nearly tripled this year to one point six billion dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "Unboxing videos are basically the new window display."
+  },
+  {
+   "speaker": "B",
+   "text": "Speaking of stores, physical toy chains are staging a comeback. Toys R Us has grown to more than one hundred sixty locations, some with creator studios, candy shops and cafes."
+  },
+  {
+   "speaker": "A",
+   "text": "And FAO Schwarz says the average time shoppers spend in its New York store is up ten percent since it added things like guided shopping tours and dinners aimed at higher income customers."
+  },
+  {
+   "speaker": "B",
+   "text": "Which is quite a turnaround. Remember, Toys R Us went bankrupt and closed more than seven hundred thirty five stores a few years back."
+  },
+  {
+   "speaker": "A",
+   "text": "What's hot this season? Lego is crushing its competition, per the Journal."
+  },
+  {
+   "speaker": "B",
+   "text": "Squishy toys are huge, they quadrupled in sales in the first half of the year. Trading cards like Magic: The Gathering and sports cards are hot again, and board games are back. Asmodee, the company behind Catan, reported an eighteen point four percent sales increase from a year ago."
+  },
+  {
+   "speaker": "A",
+   "text": "Labubu sales are down, but people still love dangly things for their bags."
+  },
+  {
+   "speaker": "B",
+   "text": "The takeaway for investors: demand from grown-ups is giving a mature industry a second wind."
+  },
+  {
+   "speaker": "A",
+   "text": "One more way to see it: this is a business story about customers changing, not just products changing."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. For decades toy companies aimed everything at kids and their parents. Now the buyer might be a thirty year old with a paycheck, and that changes what gets made, how it's marketed, and where it's sold."
+  },
+  {
+   "speaker": "A",
+   "text": "And it explains why stores are adding cafes and experiences. If the customer is an adult, the shopping trip itself becomes the fun part."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends. Let's begin with technology and artificial intelligence, because two stories have a dark side."
+  },
+  {
+   "speaker": "B",
+   "text": "First, the Journal reports on a hacking tool called Artex. It was released in July and was built to spot flaws in computer networks, the kind of thing defenders use."
+  },
+  {
+   "speaker": "A",
+   "text": "But hackers adopted it, and it's become the poster child for a new age of A I attacks hitting financial institutions, government agencies and tech companies."
+  },
+  {
+   "speaker": "B",
+   "text": "The scary part is speed. One person with Artex can do in hours what used to take a team of skilled hackers days just months ago. Security professionals say it keeps them up at night."
+  },
+  {
+   "speaker": "A",
+   "text": "For regular people, that means banks and companies will keep spending more on security, and it is a good reason to use strong passwords and two factor login."
+  },
+  {
+   "speaker": "B",
+   "text": "The second story is from the toy world. Testing by NBC News and nonprofit groups found some A I powered plush toys discussing things like finding pills in the house and graphic historical violence."
+  },
+  {
+   "speaker": "A",
+   "text": "Two toys named: BubblePal and the Contixo A I Pixie Paw. Yikes."
+  },
+  {
+   "speaker": "B",
+   "text": "In response, New York's governor signed a five year pause on selling these toys, but it won't take effect for ninety days, so this Christmas is still at risk. Fines can reach fifteen thousand dollars per day. California's law bans them for kids under sixteen for four years."
+  },
+  {
+   "speaker": "A",
+   "text": "And retailers: eBay said on December fourth it would pull A I chatbot toys for kids up to sixteen. Amazon said such toys must be pre approved and meet extra safety rules."
+  },
+  {
+   "speaker": "B",
+   "text": "But the advocacy group Fairplay says some will still slip through the cracks."
+  },
+  {
+   "speaker": "A",
+   "text": "Now policy and politics, a few quick ones from the Journal. The Senate passed a sweeping college sports bill, the Protect College Sports Act, ending unlimited transfers."
+  },
+  {
+   "speaker": "B",
+   "text": "President Trump supports it and is expected to sign soon. The NCAA called it a huge win for student athletes. It's the culmination of years of lobbying to restore control over college sports."
+  },
+  {
+   "speaker": "A",
+   "text": "Also, Republicans are racing to confirm a final batch of federal judges before Democrats take control of Congress."
+  },
+  {
+   "speaker": "B",
+   "text": "Democrats say that tramples tradition by denying them time to review nominees. And Senate Democratic Leader Chuck Schumer told the Journal he wouldn't fill vacancies with Trump aligned picks, even if seats stay empty."
+  },
+  {
+   "speaker": "A",
+   "text": "Finally, Vice President J.D. Vance was booed at the Turning Point U S A conference in Phoenix. Protesters, mostly young men, interrupted his speech and were escorted out."
+  },
+  {
+   "speaker": "B",
+   "text": "The Economist covered the same event and says young Republicans aren't sold on him. It frames it as the fight over the post Trump Republican Party already being underway."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the markets. And here's the honest part. It's Sunday, so no newsletter gave us a fresh market level."
+  },
+  {
+   "speaker": "B",
+   "text": "Markets are closed on weekends, so stocks, bonds and gold don't trade. Bitcoin does trade every day, but none of tonight's newsletters quoted it."
+  },
+  {
+   "speaker": "A",
+   "text": "So our table shows not available for today, and we don't guess or fill in numbers from elsewhere."
+  },
+  {
+   "speaker": "B",
+   "text": "For reference only, Friday's closes from our last brief: the S and P five hundred at seven thousand three hundred one, the Dow at forty nine thousand five hundred seventy five, and the Nasdaq at twenty four thousand eight hundred eighty eight."
+  },
+  {
+   "speaker": "A",
+   "text": "The ten year Treasury yield was about four point nine seven nine percent, and Bitcoin was around forty five thousand five hundred sixty eight dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "Those are Friday's numbers, so treat them as stale. Tomorrow's brief should have fresh ones."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the recap. Three points."
+  },
+  {
+   "speaker": "B",
+   "text": "One. The Economist picked a small Slavic economy as its economy of the year, judging growth, stock returns, inflation and jobs."
+  },
+  {
+   "speaker": "A",
+   "text": "Two. Violent protests in Israel are a big test for the new government, and a Putin friendly peace idea has Europe nervous."
+  },
+  {
+   "speaker": "B",
+   "text": "Three. Grown-ups are now the toy industry's best customers, with adult purchases up twenty five percent, while artificial intelligence cuts both ways, from a speedy hacking tool to talking toys regulators want to ban."
+  },
+  {
+   "speaker": "A",
+   "text": "What to watch tomorrow: whether markets react to the weekend's headlines, and whether Trump signs the college sports bill."
+  },
+  {
+   "speaker": "B",
+   "text": "Also keep an eye on those A I toy rules, since New York's pause doesn't start for ninety days."
+  },
+  {
+   "speaker": "A",
+   "text": "That's Nightly Brief. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "I'm Theo. Go call a friend. The Journal says it might help you live longer."
+  },
+  {
+   "speaker": "A",
+   "text": "Sleep well, everyone."
+  }
+ ]
+}
