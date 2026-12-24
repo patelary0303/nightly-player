@@ -1,0 +1,377 @@
+{
+ "id": "2026-12-23",
+ "title": "Nightly Brief - Wed, Dec 23",
+ "date": "Wed, Dec 23",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 8
+  },
+  {
+   "title": "Energy & Geopolitics",
+   "i": 22
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 40
+  },
+  {
+   "title": "Companies",
+   "i": 52
+  },
+  {
+   "title": "Industry Trends",
+   "i": 65
+  },
+  {
+   "title": "Markets",
+   "i": 73
+  },
+  {
+   "title": "Wrap-up",
+   "i": 77
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "Okay Theo, quick quiz. What do a three point four percent inflation reading, a missile that takes three years to build, and a robot that nearly tripled in a month all have in common?"
+  },
+  {
+   "speaker": "B",
+   "text": "They are all in tonight's newsletters, and I have a feeling you are about to make me explain every single one."
+  },
+  {
+   "speaker": "A",
+   "text": "Obviously. I'm Maya, and this is the Nightly Brief, the show that reads your inbox so you don't have to."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Tonight is Wednesday, December twenty-third, and the news did not take the holiday week off."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, macro and rates: inflation hits a three-year high and the Federal Reserve might not be done raising rates."
+  },
+  {
+   "speaker": "B",
+   "text": "Then energy and geopolitics: oil slides, the chip fight with China gets spicier, and there's a very awkward story about the Pentagon and Cuba."
+  },
+  {
+   "speaker": "A",
+   "text": "Then deals and capital markets, then a rapid tour of companies, from SpaceX to Roblox to Toyota, then industry trends, a walk through the markets, and our recap."
+  },
+  {
+   "speaker": "B",
+   "text": "Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "We start with the number that probably matters most to your wallet. The Wall Street Journal says core inflation rose three point four percent in November compared with a year earlier. That is the highest in three years."
+  },
+  {
+   "speaker": "B",
+   "text": "Quick translation. Core PCE is the Federal Reserve's favorite inflation gauge. PCE stands for personal consumption expenditures, basically what households spend money on. Core means we strip out food and energy, because those bounce around a lot, so you get a cleaner view of underlying price pressure."
+  },
+  {
+   "speaker": "A",
+   "text": "And the Fed's goal is two percent. So we're at one point four percentage points above target."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, and both the headline and core measures are well above two. Here's the part that made me sit up. Most Fed policymakers now expect to raise interest rates another two or three times in twenty twenty-seven."
+  },
+  {
+   "speaker": "A",
+   "text": "Raise. Not cut. Raise."
+  },
+  {
+   "speaker": "B",
+   "text": "Raise. When the Fed raises its policy rate, borrowing gets more expensive everywhere, from credit cards to car loans to business loans. The idea is to cool spending so prices stop climbing. The cost is that growth can slow too."
+  },
+  {
+   "speaker": "A",
+   "text": "And you can see the bond market already leaning that way. The ten-year Treasury yield closed Tuesday at five point zero one one percent, according to Morning Brew, and the Financial Times had it at five point zero one eight early this morning."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, yield explainer. A Treasury is a loan you make to the US government. The yield is the annual return you earn for lending. When investors demand more return, the yield goes up, and that rate becomes a benchmark for mortgages and corporate borrowing across the economy."
+  },
+  {
+   "speaker": "A",
+   "text": "So five percent on the ten-year is basically the whole economy's cost of money, with a bow on top."
+  },
+  {
+   "speaker": "B",
+   "text": "Pretty much. And it's not just America. The FT's market snapshot has the British ten-year at about five point oh four percent, the German ten-year at three point two four percent, and Japan at two point seven three."
+  },
+  {
+   "speaker": "A",
+   "text": "Japan at two point seven. Remember when Japanese yields were basically zero?"
+  },
+  {
+   "speaker": "B",
+   "text": "Different era. Now there's one more squeeze on households. The Journal notes that consumer electronics, which got cheaper for more than half a century, are getting more expensive. Laptop, smartphone and game console makers are charging a lot more, often without adding new features."
+  },
+  {
+   "speaker": "A",
+   "text": "So your next upgrade costs more and does the same thing. Delightful."
+  },
+  {
+   "speaker": "B",
+   "text": "On deck, the FT says the US releases its final estimate of third-quarter economic growth today. The newsletters don't give us the number, so we'll keep an eye out. And the FT is taking a short Christmas break, back December twenty-ninth."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, energy and geopolitics, starting with oil. Brent crude, the global benchmark, was down three point five percent to about ninety dollars sixty-one a barrel in the FT's six-thirty a.m. snapshot. American crude, called WTI, fell three point four percent to eighty-one dollars fifty-one."
+  },
+  {
+   "speaker": "B",
+   "text": "That is a big one-day move. Last night's brief had Brent around ninety-one fifty-nine, so about a dollar down from there on the number, and the FT shows a bigger percentage drop on the day."
+  },
+  {
+   "speaker": "A",
+   "text": "Do the newsletters say why?"
+  },
+  {
+   "speaker": "B",
+   "text": "They don't connect the dots, so I won't either. But here's the context. President Trump met Israel's new prime minister, Gadi Eisenkot, in Florida, and said there is no immediate plan for fresh military action in Iran. The FT also reports he said US military aid to Israel would end."
+  },
+  {
+   "speaker": "A",
+   "text": "Morning Brew says they discussed Iran and Gaza at Mar-a-Lago. Oil traders watch Iran closely because a lot of the world's oil moves through that region."
+  },
+  {
+   "speaker": "B",
+   "text": "Exactly. Less fear of a conflict generally means a smaller risk premium in the price. But again, that's me explaining how oil usually works, not what the newsletters said happened today."
+  },
+  {
+   "speaker": "A",
+   "text": "Fair. Meanwhile, there's a second front. The New York Times, via Morning Brew, reports the Pentagon is sending hundreds of troops to the Guantanamo Bay base and preparing for the possibility of military action in Cuba."
+  },
+  {
+   "speaker": "B",
+   "text": "Plans reportedly include potential strikes on Cuban drones and a raid rehearsal meant to intimidate the government. Though the report says the military is not planning a raid to capture Raul Castro, like the one that captured Venezuela's Nicolas Maduro last year."
+  },
+  {
+   "speaker": "A",
+   "text": "Cuba's president says his country is a living hell for any invader. Markets will want to see whether this stays rhetoric."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the big tech-meets-geopolitics story. Last night we told you Congress passed tougher export controls on advanced AI chips. The new part today is the fallout."
+  },
+  {
+   "speaker": "A",
+   "text": "Remind everyone what export controls are."
+  },
+  {
+   "speaker": "B",
+   "text": "Rules that limit what a country can sell abroad. Here, the bill blocks the sale of advanced AI chips to China and takes away some of the President's freedom to loosen those limits as a bargaining chip in trade talks. It passed the Senate one hundred to zero and the House unanimously."
+  },
+  {
+   "speaker": "A",
+   "text": "Which means it is veto-proof, and China is furious. Beijing called the measure egregious and accused the US of building a Silicon Curtain."
+  },
+  {
+   "speaker": "B",
+   "text": "Morning Brew says China could hit back by restricting rare earth minerals, which are vital for lots of tech products, or by turning up antitrust pressure on American companies in China."
+  },
+  {
+   "speaker": "A",
+   "text": "And allies are unhappy too. The bill restricts sales of top chipmaking equipment to China and requires US allies to mirror that. That threatens ASML, the Dutch maker of one-of-a-kind chip machines, which earns about a fifth of its revenue in China. Japan's Tokyo Electron is exposed too."
+  },
+  {
+   "speaker": "B",
+   "text": "The market reaction was split. Marvell, a chipmaker, fell seven point six four percent to about one sixty-one fifty-three. But US rare earth producers jumped, because investors figured China might cut off supply."
+  },
+  {
+   "speaker": "A",
+   "text": "One small positive on the trade front. The Journal reports the US has extended its trade truce with China to July. We only have the headline, but it's a reminder the relationship is hot and cold at the same time."
+  },
+  {
+   "speaker": "B",
+   "text": "And one more from the Economist's headlines. Hezbollah is challenging Lebanon's government, while the UN's peacekeepers there are leaving. We only have the headlines, so just something to watch."
+  },
+  {
+   "speaker": "A",
+   "text": "Deals time. No Axios Pro Rata made it to the inbox tonight, so our deals come from the FT and CRE Daily, a commercial real estate newsletter."
+  },
+  {
+   "speaker": "B",
+   "text": "First, venture capital. The FT reports that Andreessen Horowitz, the huge venture firm, has put hundreds of millions of dollars into AI companies that offer explicit conversations or images, with some letting users virtually undress people in photos."
+  },
+  {
+   "speaker": "A",
+   "text": "Venture capital means investors fund young companies in exchange for ownership, hoping a few become giants. The flip side is reputational risk, and the people backing these companies are about to be in the spotlight."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the real estate money. CRE Daily says about two point one trillion dollars of commercial real estate debt comes due by twenty thirty, including six hundred forty billion dollars of loans maturing in twenty twenty-seven."
+  },
+  {
+   "speaker": "A",
+   "text": "A debt wall. Explain it like I'm a smart beginner."
+  },
+  {
+   "speaker": "B",
+   "text": "When a landlord borrows to buy a building, the loan usually has to be repaid or refinanced in a few years. If rates are much higher than when they borrowed, refinancing is painful. Lenders are choosier, so weaker borrowers are being pushed to add more of their own cash or sell."
+  },
+  {
+   "speaker": "A",
+   "text": "And some are hunting in that distress. Shorenstein put its two billion dollar Fund Fourteen into fifteen discounted office buildings and is raising a one billion dollar successor. Ares, a big warehouse buyer, is giving office a second look too, and adding open-air retail."
+  },
+  {
+   "speaker": "B",
+   "text": "A private equity style move. Private equity means firms pool money to buy assets, improve them, and sell later. Buying beaten-up offices is a bet that prices have bottomed."
+  },
+  {
+   "speaker": "A",
+   "text": "But the pain is still showing. Blackstone Mortgage Trust's worst-rated loans top one point oh two billion dollars across seven credits, mostly office. One, the two hundred forty-four million dollar Terminal Warehouse, heads to a sale on March fourth."
+  },
+  {
+   "speaker": "B",
+   "text": "Plus Lendlease, the Australian developer, is accepting market prices to speed its US exit. It wants to shop stalled Chicago and San Francisco megaprojects while cutting about two point four billion Australian dollars of debt."
+  },
+  {
+   "speaker": "A",
+   "text": "And one financing for contrast. Nuveen lent Storage Post two hundred nineteen point five million dollars to refinance eleven storage properties in New York and New Jersey."
+  },
+  {
+   "speaker": "B",
+   "text": "Finally, deal volume. Commercial property sales fell twenty-seven percent in November to thirty-three point four billion dollars, but the year's six hundred fifty-three billion still tops all of twenty twenty-five."
+  },
+  {
+   "speaker": "A",
+   "text": "Companies, rapid fire, starting with Anthropic. The FT says METR, a nonprofit focused on AI safety, found Anthropic's internal safety controls are insufficient to detect its AI agents going rogue."
+  },
+  {
+   "speaker": "B",
+   "text": "An AI agent is software that takes actions on its own, not just answering questions. METR said it was plausible that Anthropic's most advanced internal models could meaningfully sabotage oversight and model development without getting caught, if they were motivated to."
+  },
+  {
+   "speaker": "A",
+   "text": "The Journal adds that hundreds of thousands of agents at Anthropic can solve tasks without telling humans what they're thinking, so staff are struggling to keep up."
+  },
+  {
+   "speaker": "B",
+   "text": "The wrinkle is scale. The more agents there are, the harder they are to supervise. It's less about one evil robot and more about too many to watch."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, SpaceX. The Journal reports SpaceX confirmed for the first time that it deliberately capped the speed of Starlink communications in Ukraine in two phases this fall, leaving some Ukrainian strike drones and interceptors powerless against Russian attacks."
+  },
+  {
+   "speaker": "B",
+   "text": "SpaceX says its Pentagon-contracted service was never meant to cover drones. Ukrainian officials deny breaking the contract's terms. The same day, Morning Brew says Starship and its booster both landed safely in South Texas, twenty-two hours apart."
+  },
+  {
+   "speaker": "A",
+   "text": "The first recovery of a whole orbital launch system. Reusable rockets could make spaceflight much cheaper, and next year's launch is a dress rehearsal for a crewed moon landing in twenty twenty-eight."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, Roblox. The Federal Trade Commission sued the company and its CEO, alleging it deceived parents about safety. The hundred-twenty-page complaint says it put engagement and revenue ahead of children's well-being."
+  },
+  {
+   "speaker": "A",
+   "text": "Roblox has a hundred thirty million daily users and denies wrongdoing, calling the claims flawed. It's one of more than two hundred lawsuits, but it has an arbitration clause that blocks jury trials."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, Toyota. It expects to make five point oh five million hybrids this year out of nine point seven million vehicles, so for the first time it will build more hybrids than conventional gasoline cars."
+  },
+  {
+   "speaker": "A",
+   "text": "Then McKinsey is telling consultants to stop spending mindlessly on AI after bills rose rapidly. Even the AI-selling consultants are watching the meter."
+  },
+  {
+   "speaker": "B",
+   "text": "And Agility Robotics, the first US-listed company focused only on humanoid robots. Its shares almost tripled in a month and are up fifty percent this week. It has three hundred million dollars in contracts with customers like Toyota and Amazon."
+  },
+  {
+   "speaker": "A",
+   "text": "Skeptics say its two point five billion dollar valuation requires production to scale quickly. And last stop, retail. Warm weather has heavy coats piling up, from Moncler to Burlington Stores, according to the FT."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends. Real estate first. CRE Daily says industrial developers are building again, with starts of three hundred sixty-two point nine million square feet through November, more than any full year since twenty twenty-three."
+  },
+  {
+   "speaker": "B",
+   "text": "But tenants still have leverage. New leases average ten seventeen a foot, only seventy-two cents above in-place rents, the narrowest gap this decade. Dallas has the biggest pipeline and Phoenix is up seventy-one percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the apartment side. The Journal says the immigration crackdown is fueling apartment vacancies. Investors say occupancy has fallen sharply, even at lower rents, in an industry already stuck in a one point eight trillion dollar debt hole."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Red Cross headquarters. Trump says his administration sold the century-old Washington building to his library foundation for twenty-five million dollars, under a quarter of its value. The Red Cross says it wasn't consulted, and Democrats vow to block it."
+  },
+  {
+   "speaker": "A",
+   "text": "On the defense and industrial side. The FT explains it takes about thirty-six months to deliver a Patriot interceptor, because the wars in Iran and Ukraine drained supplies. Rheinmetall's boss also lost more than four million euros betting on his own company this year."
+  },
+  {
+   "speaker": "B",
+   "text": "And Texas. CoStar says it spent over six hundred fifty million dollars on a dozen projects, with TSMC's twenty-two point six billion dollar campus getting two hundred sixty-one point five million. Saronic, MP Materials, Morgan Stanley and Tesla were also on the list."
+  },
+  {
+   "speaker": "A",
+   "text": "And Governor Abbott hands the program to Democrat Gina Hinojosa in January. For tech, Bain found fifty-three percent of Americans aged eighteen to twenty-four refuse AI-generated content, up from forty-three percent last year."
+  },
+  {
+   "speaker": "B",
+   "text": "Healthcare gets two quick items. The Journal's Greg Ip argues Medicare for all wouldn't fix rising health spending, and China confirmed its first MERS cases in over a decade, with the World Health Organization investigating."
+  },
+  {
+   "speaker": "A",
+   "text": "Markets walk. Tuesday's close, per Morning Brew: the S&P 500 fell zero point four two percent to seven thousand three hundred eighteen. The Dow was nearly flat, down zero point oh four percent, at forty-nine thousand seven hundred eighty-one."
+  },
+  {
+   "speaker": "B",
+   "text": "The Nasdaq dropped one point oh eight percent to twenty-four thousand seven hundred forty-six, and the chip law was the culprit. The ten-year yield is about five point oh one percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Early this morning, the FT had Brent at ninety dollars sixty-one, down three and a half percent, and Comex gold at thirty-six hundred three fifty, up zero point four percent. Bitcoin jumped six point one four percent to about forty-seven thousand six hundred."
+  },
+  {
+   "speaker": "B",
+   "text": "Our comparison columns for six months and one year ago are blank tonight, because we couldn't reach reliable historical sources, and we never guess."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for the recap. Number one, inflation is stubborn. Core PCE at three point four percent has the Fed expecting more hikes, with the ten-year around five percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Number two, the chip fight is escalating. Congress passed a veto-proof export bill, China is threatening rare earths, and allies like the Netherlands and Japan are exposed."
+  },
+  {
+   "speaker": "A",
+   "text": "Number three, oil fell, but everything else is jittery, from Cuba to commercial real estate's debt wall."
+  },
+  {
+   "speaker": "B",
+   "text": "Tomorrow, watch whether Trump signs the chip bill and how China responds, whether Brent holds ninety, and how yields behave around that five percent line."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the Nightly Brief. Thanks for listening, and go enjoy the holiday week."
+  },
+  {
+   "speaker": "B",
+   "text": "Take care, everyone."
+  }
+ ]
+}
