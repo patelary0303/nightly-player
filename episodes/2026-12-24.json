@@ -1,0 +1,381 @@
+{
+ "id": "2026-12-24",
+ "title": "Nightly Brief - Thu, Dec 24",
+ "date": "Thu, Dec 24",
+ "hosts": {
+  "A": "Maya",
+  "B": "Theo"
+ },
+ "chapters": [
+  {
+   "title": "Cold open",
+   "i": 0
+  },
+  {
+   "title": "Macro & Rates",
+   "i": 7
+  },
+  {
+   "title": "Energy, Commodities & Geopolitics",
+   "i": 18
+  },
+  {
+   "title": "Deals & Capital Markets",
+   "i": 35
+  },
+  {
+   "title": "Companies",
+   "i": 51
+  },
+  {
+   "title": "Industry Trends",
+   "i": 60
+  },
+  {
+   "title": "Markets",
+   "i": 74
+  },
+  {
+   "title": "Wrap-up",
+   "i": 78
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "A",
+   "text": "A wizard franchise carrying eighty-seven billion dollars of debt on its back. A thirteen billion dollar basketball team in the desert. And a chip law the president hates but is about to sign anyway."
+  },
+  {
+   "speaker": "B",
+   "text": "Wait, he's signing a law he thinks could start a trade war? That is a plot twist worth staying up for, even on Christmas Eve."
+  },
+  {
+   "speaker": "A",
+   "text": "Welcome to Nightly Brief, the show that turns a pile of newsletters into a conversation. I'm Maya."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Theo. Quick note before we start: it's Thursday, December twenty-fourth, and the stock market closed early today and stays shut tomorrow, so we've got a holiday-sized show."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's what's on tonight's show. First, the economy and interest rates, including a surprisingly weak housing number. Then geopolitics, with that chip law and a new Europe-versus-Russia worry. After that, deals, from basketball to bankrupt burger franchises. Then companies, then a tour of the real estate market, and finally the markets scoreboard."
+  },
+  {
+   "speaker": "B",
+   "text": "And I promise to explain every piece of jargon as we go. If I say something that sounds like a Wall Street secret handshake, Maya will make me translate."
+  },
+  {
+   "speaker": "A",
+   "text": "Absolutely. Let's go."
+  },
+  {
+   "speaker": "A",
+   "text": "We start with the economy. Morning Brew reports that new home sales in the United States dropped to their lowest level in over four years, according to Census Bureau data released yesterday."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, so let's decode that. New home sales just counts how many newly built houses actually got sold. When it falls to a four-year low, it usually means buyers are struggling, either because prices are high or because borrowing money is expensive."
+  },
+  {
+   "speaker": "A",
+   "text": "And borrowing is expensive. The ten-year Treasury yield, which is basically the interest rate the government pays to borrow money for ten years, closed at five point oh two eight percent. That's up two basis points on the day."
+  },
+  {
+   "speaker": "B",
+   "text": "Basis point is one of those terms that sounds fancier than it is. One basis point is one hundredth of one percentage point. So two basis points is a tiny nudge, point oh two of a percentage point."
+  },
+  {
+   "speaker": "A",
+   "text": "Why should a regular person care about the ten-year yield?"
+  },
+  {
+   "speaker": "B",
+   "text": "Because it's like the anchor for a lot of other interest rates, especially mortgages. When the ten-year sits around five percent, a thirty-year mortgage tends to cost a lot more than it did when that yield was three or four percent. That's a big reason fewer people are buying new homes."
+  },
+  {
+   "speaker": "A",
+   "text": "There's more pressure from the Federal Reserve too. The newsletter CRE Daily, which covers commercial real estate, says the Fed raised rates in December and signaled more increases in 2027."
+  },
+  {
+   "speaker": "B",
+   "text": "Let me explain that. The Fed is the United States central bank. It sets a short-term rate that banks charge each other, and that ripples out to credit cards, car loans and business loans. Raising it makes borrowing more expensive, which is how the Fed tries to cool inflation."
+  },
+  {
+   "speaker": "A",
+   "text": "So higher for longer is the mood. And that's the backdrop for everything else tonight."
+  },
+  {
+   "speaker": "B",
+   "text": "One more macro detail from Morning Brew. Overall inflation eased last month and consumer spending picked up. But we covered the core inflation reading last night, so we won't rerun it. Nothing new on that front today."
+  },
+  {
+   "speaker": "A",
+   "text": "On deck, there's not much hard data because of the holiday. The big thing to know is the market calendar: stocks closed early today and are closed all day Friday."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the chip story, and this one has a new twist since last night. Quick recap: Congress unanimously passed a law restricting exports of advanced AI chips to America's adversaries. It was a response to the Nvidia scandal we've been following."
+  },
+  {
+   "speaker": "B",
+   "text": "Last night the question was whether the president would sign it. Morning Brew reported that Trump hinted at a veto, telling the Wall Street Journal the bill would likely cause quote a large-scale trade war, and worse."
+  },
+  {
+   "speaker": "A",
+   "text": "But the Wall Street Journal's What's News newsletter now says Trump plans to sign it anyway, reluctantly. The package was championed by lawmakers of both parties, including some of his own political allies."
+  },
+  {
+   "speaker": "B",
+   "text": "And here's why a veto wouldn't have mattered much. Morning Brew points out that the new Congress, which will be run by Democrats, would be poised to override a veto. So the president is basically picking his battles."
+  },
+  {
+   "speaker": "A",
+   "text": "Meanwhile, the United States and China renewed their trade truce for six months yesterday."
+  },
+  {
+   "speaker": "B",
+   "text": "Think of a trade truce like a ceasefire on tariffs. It keeps things calm for now. But Morning Brew also says China is reportedly weighing restrictions on rare earth exports as payback for the chip limits."
+  },
+  {
+   "speaker": "A",
+   "text": "Rare earths, for anyone new, are a group of minerals that go into everything from phone speakers to electric car motors and missile guidance systems. China dominates their supply, so even the threat of export limits can move markets."
+  },
+  {
+   "speaker": "B",
+   "text": "The scandal thread continues too. The Journal says Singapore is bringing criminal charges against Megaspeed International, a company where Alice Huang, Nvidia chief executive Jensen Huang's former romantic partner and a suspected Chinese intelligence asset, was an executive."
+  },
+  {
+   "speaker": "A",
+   "text": "A hearing is set for Monday. The filing says Megaspeed was suspected of violating a law involving the handling of proceeds of criminal conduct, among other offenses. Separately, the United States is investigating the company over alleged smuggling of Nvidia chips to China."
+  },
+  {
+   "speaker": "B",
+   "text": "So, to sum up: the chips are the new oil in this geopolitical fight, and everyone is arguing over who gets access."
+  },
+  {
+   "speaker": "A",
+   "text": "Speaking of oil. A piece from The Economist looks at Iraq, which it calls oil-rich and deeply divided. It profiles Ali al-Zaidi, the new prime minister, whom the magazine names the region's leader to watch in 2027."
+  },
+  {
+   "speaker": "B",
+   "text": "The headline is that Iraq's new strongman is gaining from America's war with Iran, and Iran wants to puncture his clout. Iraq matters to energy markets because it has huge oil reserves, so stability there affects how much oil the world can count on."
+  },
+  {
+   "speaker": "A",
+   "text": "One more security story, from Europe. The Journal reports that, facing an increasingly aggressive Russia, Europe is racing to protect critical systems from attacks that fall short of outright war, with energy supplies at the top of the list."
+  },
+  {
+   "speaker": "B",
+   "text": "Think of it as hardening the power grid against sabotage and hackers. The European Union is pressing energy operators to coordinate stockpiles of spare parts, in case grids need urgent repairs. And NATO experts are training governments and energy companies to protect equipment and respond to cyberattacks."
+  },
+  {
+   "speaker": "A",
+   "text": "And there's a hopeful note at the very end. The Journal says Ukraine and Russia have begun a fragile Christmas truce."
+  },
+  {
+   "speaker": "B",
+   "text": "Fragile is the key word there. We only have the headline, so we'll keep watching."
+  },
+  {
+   "speaker": "A",
+   "text": "A quick oil note: tonight's newsletters didn't give us a fresh price for Brent crude, the global oil benchmark, so we'll mark that as not available in the markets section."
+  },
+  {
+   "speaker": "A",
+   "text": "Time for deals, and we begin with the biggest check of the night. The NBA's owners voted unanimously this week to award a thirty-first franchise to Las Vegas."
+  },
+  {
+   "speaker": "B",
+   "text": "The buyers are Walmart heiress Nancy Walton Laurie and her husband Bill Laurie, for a total of thirteen billion dollars. Wait, really? Thirteen billion for a team that doesn't have a name yet?"
+  },
+  {
+   "speaker": "A",
+   "text": "Here's the math, per Morning Brew. The Lauries pay a ten point five billion dollar expansion fee, split evenly among existing owners, which works out to three hundred fifty million dollars each. On top of that, they've committed two point five billion dollars to build a new arena."
+  },
+  {
+   "speaker": "B",
+   "text": "Compare that to two thousand two, when the Charlotte Bobcats joined for three hundred million dollars. The whole team then cost less than what each current owner is getting as a rebate now."
+  },
+  {
+   "speaker": "A",
+   "text": "And Seattle is expected to return as the league's thirty-second team, for the same twenty twenty-nine, twenty thirty season, after an estimated eight billion dollar deal with new ownership early next year. Yes, the SuperSonics name is expected to come back."
+  },
+  {
+   "speaker": "B",
+   "text": "Now a very different deal. Morning Brew says an entity tied to a United Arab Emirates royal ditched its investment in World Liberty Financial, a crypto venture co-owned by President Trump, and donated its forty-nine percent stake to a charitable trust."
+  },
+  {
+   "speaker": "A",
+   "text": "That's happening as Democrats gear up to investigate the company. So, one to watch."
+  },
+  {
+   "speaker": "B",
+   "text": "Okay, to commercial real estate deals from CRE Daily. In Georgia, Kayne Anderson took a three hundred fifty-four unit apartment complex, the Reserve at Peachtree Corners, through a November foreclosure for forty-one point eight million dollars. That's nearly thirty-four million dollars below its twenty twenty-one price."
+  },
+  {
+   "speaker": "A",
+   "text": "A foreclosure is when a lender takes a property because the owner stopped paying the loan. It's a vivid example of how far apartment values have fallen, which we'll come back to."
+  },
+  {
+   "speaker": "B",
+   "text": "Other deals. Montage International is buying Sensei, the wellness hotel brand Larry Ellison helped launch in twenty eighteen, set to close by the end of the month."
+  },
+  {
+   "speaker": "A",
+   "text": "In New York, Banco Inbursa gave Gencom a two hundred seventy-five million dollar loan to refinance the Thompson Central Park hotel, up from a two hundred thirty million dollar purchase loan."
+  },
+  {
+   "speaker": "B",
+   "text": "Refinancing just means replacing an old loan with a new one, often to get better terms or pull out more cash."
+  },
+  {
+   "speaker": "A",
+   "text": "And in a less happy refinancing story, KBS REIT Three extended its three hundred seventeen point four million dollar Accenture Tower loan by just six weeks, to late January, and accepted a higher rate of SOFR plus four hundred, its seventh modification."
+  },
+  {
+   "speaker": "B",
+   "text": "SOFR is a benchmark short-term interest rate, and plus four hundred means four full percentage points on top. A six-week extension is like a landlord begging the bank for a little more time."
+  },
+  {
+   "speaker": "A",
+   "text": "Also, KBS sold about five hundred twenty-four thousand square feet of Class A Dallas office towers, continuing its exit from that city."
+  },
+  {
+   "speaker": "B",
+   "text": "Last deal. Wendy's is taking over one hundred sixty-three restaurants from Meritage, its largest franchisee, which went bankrupt, in a deal worth more than fifty-three million dollars. Two other operators are buying fifty-two more."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's talk companies, starting with the one with a wand. Skydance, the owner of Warner Bros. after its merger, needs the new Harry Potter series on HBO Max to be a hit. The first two episodes stream on Christmas Day."
+  },
+  {
+   "speaker": "B",
+   "text": "The stakes are big. Morning Brew says Skydance is sitting on eighty-seven billion dollars of debt following the merger. It spent two hundred million dollars on the first eight episodes, and if the series keeps going, total cost could top two billion dollars, which would likely make it the most expensive TV show ever."
+  },
+  {
+   "speaker": "A",
+   "text": "It's a safe bet in some ways. The franchise has sold more than six hundred million books. But the newsletter flags risks too, like angering longtime fans with a reimagining, and the controversy around author J. K. Rowling's views."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, a legal fight over sports on TV. The Journal says Charter Communications, the cable company, is suing the Los Angeles Lakers over TV rights. We only have the headline, so no more details tonight."
+  },
+  {
+   "speaker": "A",
+   "text": "A sneaky stock market story, too. The Journal's headline says your thousand-dollar-a-night hotel bill is the stock market's new winning trade. We only have the headline there too."
+  },
+  {
+   "speaker": "B",
+   "text": "And Nike. The Journal says its grip on elite youth basketball is starting to slip."
+  },
+  {
+   "speaker": "A",
+   "text": "Back to AI companies. Morning Brew's markets table lists Anthropic at about one hundred fifty-two dollars and ninety-one cents, up ten point nine three percent, and says Nvidia and Anthropic both jumped as tech led stocks higher."
+  },
+  {
+   "speaker": "B",
+   "text": "Also, SpaceX acknowledged throttling Ukraine's Starlink internet access, saying it had not agreed to support drone warfare."
+  },
+  {
+   "speaker": "A",
+   "text": "And the Wall Street Journal reports a court ordered Chey Tae-won, the chairman of South Korea's SK conglomerate, to pay his ex-wife about seven hundred seven million dollars. That's one of the largest publicly disclosed divorce settlements of the past decade."
+  },
+  {
+   "speaker": "A",
+   "text": "Industry trends, and tonight it's really about real estate. CRE Daily says commercial property prices are climbing again across almost every type of building, except apartments."
+  },
+  {
+   "speaker": "B",
+   "text": "The numbers are striking. From January through November, apartment prices fell seven point nine percent, while every other property type gained about five percent. Warehouses led the pack."
+  },
+  {
+   "speaker": "A",
+   "text": "Why are apartments the odd one out?"
+  },
+  {
+   "speaker": "B",
+   "text": "A construction glut. Developers built a lot of apartments, so there's more supply, which keeps rents and values down. And high interest rates make things worse for owners who borrowed to buy near the twenty twenty-one peak."
+  },
+  {
+   "speaker": "A",
+   "text": "The index data is interesting. One measure, which leans on typical smaller deals, rose three point five percent over the year and sits just below August's record. The version tilted toward pricey assets slipped zero point four percent and remains sixteen point seven percent below its twenty twenty-two peak."
+  },
+  {
+   "speaker": "B",
+   "text": "Other signs: about twenty percent of office resales and nearly thirty-one percent of hotel resales still lost money, though values for larger office buildings look like they've bottomed."
+  },
+  {
+   "speaker": "A",
+   "text": "Starting with industrial, Southern California industrial sales hit nine point five billion dollars through November, with Los Angeles County volume doubling to four point five three billion dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "On the retail side, retail vacancy is projected to ease toward four point three percent in twenty twenty-seven, though oversized stores and weaker malls near seven percent will stay hard to fill. And holiday spending grew about five percent by Visa's tally, the fastest pace since twenty twenty-one."
+  },
+  {
+   "speaker": "A",
+   "text": "Hotels and travel. AAA expects one hundred twenty-one point five million Americans to travel over the year-end holidays, essentially matching last year's record. Though the Journal says rain and gusty winds disrupted travel, with about six hundred flights canceled and more than five thousand delayed."
+  },
+  {
+   "speaker": "B",
+   "text": "Offices are splitting by region. AI demand pushed Silicon Valley asking rents up eighteen point four percent and San Francisco up eight point four percent in the third quarter, while Los Angeles slipped three percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Now tech and AI infrastructure. Steel beams collapsed at Nscale's paused West Virginia data center for Anthropic, a fresh blow to a campus that was already stalled over financing."
+  },
+  {
+   "speaker": "B",
+   "text": "And developers frustrated by power shortages and local pushback in the United States are eyeing Canada, which offers open land and cheap energy."
+  },
+  {
+   "speaker": "A",
+   "text": "Two quick niche notes. Delaware statutory trusts, a way for owners to swap into passive real estate income, raised nine point two seven billion dollars through November, topping twenty twenty-two's full-year record."
+  },
+  {
+   "speaker": "B",
+   "text": "And in Phoenix, apartment vacancy fell seventy basis points to six point five percent as years of oversupply burn off."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's check the scoreboard, using Morning Brew's figures from yesterday's close. The S and P five hundred rose point eight two percent to seven thousand three hundred seventy-eight."
+  },
+  {
+   "speaker": "B",
+   "text": "The Dow gained point six five percent to just above fifty thousand one hundred. The Nasdaq, heavy with tech, led the way, up one point one four percent to about twenty-five thousand twenty-nine."
+  },
+  {
+   "speaker": "A",
+   "text": "The ten-year yield is at five point oh two eight percent, up two basis points. Bitcoin, measured at five p.m. Eastern, was about forty-six thousand eight hundred eighty dollars, down two point three percent."
+  },
+  {
+   "speaker": "B",
+   "text": "What about Brent crude and gold? Tonight's newsletters didn't give us those levels, so we're leaving them blank rather than guessing. And the comparisons to six months and one year ago aren't available either, because we couldn't reach the history sources tonight."
+  },
+  {
+   "speaker": "A",
+   "text": "Time to wrap up with three takeaways. One: Trump is expected to sign the chip export law despite his doubts, while China weighs retaliation and the trade truce got extended."
+  },
+  {
+   "speaker": "B",
+   "text": "Two: money is still expensive. The ten-year yield sits above five percent, the Fed has signaled more hikes, and new home sales hit a four-year low."
+  },
+  {
+   "speaker": "A",
+   "text": "Three: big checks are still flowing, from a thirteen billion dollar Las Vegas basketball team to a Harry Potter bet that Skydance needs to pay off."
+  },
+  {
+   "speaker": "B",
+   "text": "What to watch next: Harry Potter's Christmas Day debut, Monday's Singapore hearing for Megaspeed, and the market reopening on Monday after the long holiday weekend."
+  },
+  {
+   "speaker": "A",
+   "text": "Markets are closed tomorrow, so we'll be back with the next brief when newsletters return. Happy holidays, everyone."
+  },
+  {
+   "speaker": "B",
+   "text": "Happy holidays! Thanks for listening. Go enjoy some time off."
+  }
+ ]
+}
